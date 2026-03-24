@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BOM Tool</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <div class="page-container">
+    <div class="app-shell">
+      <div class="app-nav">
+        <div class="app-brand">BOM Tool</div>
+
+        <div class="app-menu">
+          <a class="menu-link" href="/">Home</a>
+          <a class="menu-link" href="#upload">Upload BOM</a>
+          <a class="menu-link" href="#features">Features</a>
+          <a class="menu-link" href="#tips">Tips</a>
+        </div>
+      </div>
+
+      <div class="hero">
+        <div class="hero-card">
+          <h1>BOM review and classification made easier</h1>
+          <p>
+            Upload Excel or CSV BOM files, review detected columns, classify parts,
+            edit key fields, and export a clean BOM ready for the next step.
+          </p>
+
+          <ul id="features" class="hero-list">
+            <li>Reads .xlsx and .csv BOM files</li>
+            <li>Detects flexible column names</li>
+            <li>Autofills Part Class based on rules</li>
+            <li>Lets you review and correct data before export</li>
+            <li>Exports the reviewed BOM to Excel</li>
+          </ul>
+        </div>
+
+        <div class="side-card" id="tips">
+          <h2>Suggested workflow</h2>
+          <p class="muted">
+            Upload the BOM, review the detected columns, check the auto-classified
+            rows, adjust Part Class, Install, Purchase, and Number of Leads, then export.
+          </p>
+        </div>
+      </div>
+
+      <div class="upload-card" id="upload">
+        <h3>Upload a BOM file</h3>
+        <p class="muted">Supported formats: .xlsx and .csv</p>
+
+        <form class="upload-form" action="/upload" method="POST" enctype="multipart/form-data">
+          <input class="file-input" type="file" id="bomFile" name="bomFile" accept=".xlsx,.csv" required>
+          <button class="primary-btn" type="submit">Upload BOM</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

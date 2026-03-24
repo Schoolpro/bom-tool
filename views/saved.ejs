@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Saved Review</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <h1>Review Saved</h1>
+  <p>The edited BOM data was received successfully.</p>
+
+  <p><strong>Total rows:</strong> <%= rows.length %></p>
+
+  <p>
+  <a href="/download-excel">Download Excel</a>
+</p>
+
+
+  <% if (rows.length > 0) { %>
+    <div class="table-wrapper">
+      <table>
+        <thead>
+          <tr>
+            <% Object.keys(rows[0]).forEach((column) => { %>
+              <th><%= column %></th>
+            <% }) %>
+          </tr>
+        </thead>
+        <tbody>
+          <% rows.forEach((row) => { %>
+            <tr>
+              <% Object.values(row).forEach((value) => { %>
+                <td><%= value %></td>
+              <% }) %>
+            </tr>
+          <% }) %>
+        </tbody>
+      </table>
+    </div>
+  <% } %>
+</body>
+</html>

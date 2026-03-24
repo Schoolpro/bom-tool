@@ -1,0 +1,342 @@
+[
+  {
+    "Line": "1",
+    "Quantity": 0,
+    "MPN": "subzero123",
+    "Description": "ressitor  volts 0402",
+    "Part Class": "Other DO NOT PLACE",
+    "Classification Reason": "Matched DNP/DNI/DO NOT PLACE rule",
+    "No of Leads": "",
+    "Install": false,
+    "Purchase": false,
+    "Validation Notes": "",
+    "Designator": "r1, r2",
+    "BOM Notes": "do not place",
+    "Manufacturer": "sarmiento",
+    "__customerIssues": [],
+    "__errorFlags": {
+      "mpn": false,
+      "qty": false,
+      "designator": false,
+      "leads": false
+    }
+  },
+  {
+    "Line": "2",
+    "Quantity": "3",
+    "MPN": "amaca36",
+    "Description": "smt diode 55v",
+    "Part Class": "SMT Diode",
+    "Classification Reason": "Matched DIODE rule",
+    "No of Leads": "",
+    "Install": true,
+    "Purchase": true,
+    "Validation Notes": "",
+    "Designator": "D1, d2, d3",
+    "BOM Notes": "",
+    "Manufacturer": "digikey",
+    "__customerIssues": [],
+    "__errorFlags": {
+      "mpn": false,
+      "qty": false,
+      "designator": false,
+      "leads": false
+    }
+  },
+  {
+    "Line": "3",
+    "Quantity": 0,
+    "MPN": "somos2laputamadre",
+    "Description": "connector 2 pins",
+    "Part Class": "Other DO NOT PLACE",
+    "Classification Reason": "Connector / Through-hole hint detected from designator/footprint; confirm manually",
+    "No of Leads": "",
+    "Install": false,
+    "Purchase": false,
+    "Validation Notes": "",
+    "Designator": "j2",
+    "BOM Notes": "",
+    "Manufacturer": "mouser",
+    "__customerIssues": [],
+    "__errorFlags": {
+      "mpn": false,
+      "qty": false,
+      "designator": false,
+      "leads": false
+    }
+  },
+  {
+    "Line": "4",
+    "Quantity": "1",
+    "MPN": "",
+    "Description": "magnifico no se",
+    "Part Class": "Review",
+    "Classification Reason": "No matching rule found",
+    "No of Leads": "",
+    "Install": true,
+    "Purchase": true,
+    "Validation Notes": "Part Class needs review | Possible Other DO NOT PLACE",
+    "Designator": "m1",
+    "BOM Notes": "",
+    "Manufacturer": "tetrabrick",
+    "__customerIssues": [
+      {
+        "type": "missing_mpn",
+        "message": "Missing MPN. Description: magnifico no se"
+      }
+    ],
+    "__errorFlags": {
+      "mpn": true,
+      "qty": false,
+      "designator": false,
+      "leads": false
+    }
+  },
+  {
+    "Line": "5",
+    "Quantity": "1",
+    "MPN": "rh5523",
+    "Description": "led smt",
+    "Part Class": "Review",
+    "Classification Reason": "No matching rule found",
+    "No of Leads": "",
+    "Install": true,
+    "Purchase": true,
+    "Validation Notes": "Part Class needs review",
+    "Designator": "m2",
+    "BOM Notes": "",
+    "Manufacturer": "ssd",
+    "__customerIssues": [],
+    "__errorFlags": {
+      "mpn": false,
+      "qty": false,
+      "designator": false,
+      "leads": false
+    }
+  },
+  {
+    "Line": "6",
+    "Quantity": "1",
+    "MPN": "sangriareal123",
+    "Description": "3v, 0402 res",
+    "Part Class": "SMT 0402",
+    "Classification Reason": "Matched 0402 size rule",
+    "No of Leads": "",
+    "Install": true,
+    "Purchase": true,
+    "Validation Notes": "",
+    "Designator": "m3",
+    "BOM Notes": "",
+    "Manufacturer": "asd",
+    "__customerIssues": [],
+    "__errorFlags": {
+      "mpn": false,
+      "qty": false,
+      "designator": false,
+      "leads": false
+    }
+  },
+  {
+    "Line": "6",
+    "Quantity": "1",
+    "MPN": "sanToroLoco 123",
+    "Description": "descriptionics 1/2",
+    "Part Class": "Review",
+    "Classification Reason": "No matching rule found",
+    "No of Leads": "",
+    "Install": true,
+    "Purchase": true,
+    "Validation Notes": "Part Class needs review",
+    "Designator": "m3",
+    "BOM Notes": "",
+    "Manufacturer": "asd",
+    "__customerIssues": [],
+    "__errorFlags": {
+      "mpn": false,
+      "qty": false,
+      "designator": false,
+      "leads": false
+    }
+  },
+  {
+    "Line": "7",
+    "Quantity": "2",
+    "MPN": "memeo123",
+    "Description": "prueba wrong something IC",
+    "Part Class": "Active IC",
+    "Classification Reason": "Matched IC rule",
+    "No of Leads": "",
+    "Install": true,
+    "Purchase": true,
+    "Validation Notes": "",
+    "Designator": "u1, u2, u3",
+    "BOM Notes": "",
+    "Manufacturer": "ddsa",
+    "__customerIssues": [
+      {
+        "type": "qty_designator_mismatch",
+        "message": "Quantity is 2, but 3 designators were found: u1, u2, u3"
+      }
+    ],
+    "__errorFlags": {
+      "mpn": false,
+      "qty": true,
+      "designator": true,
+      "leads": false
+    }
+  },
+  {
+    "Line": "8",
+    "Quantity": "1",
+    "MPN": "PCB",
+    "Description": "PCB",
+    "Part Class": "PCB PCB",
+    "Classification Reason": "Added automatically as production support item",
+    "No of Leads": "",
+    "Install": false,
+    "Purchase": false,
+    "Validation Notes": "",
+    "Designator": "PCB",
+    "BOM Notes": "",
+    "Manufacturer": "",
+    "__customerIssues": [],
+    "__errorFlags": {
+      "mpn": false,
+      "qty": false,
+      "designator": false,
+      "leads": false
+    }
+  },
+  {
+    "Line": "9",
+    "Quantity": "1",
+    "MPN": "Top-Stencil",
+    "Description": "Top-Stencil",
+    "Part Class": "Stencil Stencil",
+    "Classification Reason": "Added automatically as production support item",
+    "No of Leads": "",
+    "Install": false,
+    "Purchase": false,
+    "Validation Notes": "",
+    "Designator": "Top-Stencil",
+    "BOM Notes": "",
+    "Manufacturer": "",
+    "__customerIssues": [],
+    "__errorFlags": {
+      "mpn": false,
+      "qty": false,
+      "designator": false,
+      "leads": false
+    }
+  },
+  {
+    "Line": "10",
+    "Quantity": "1",
+    "MPN": "Bottom-Stencil",
+    "Description": "Bottom-Stencil",
+    "Part Class": "Stencil Stencil",
+    "Classification Reason": "Added automatically as production support item",
+    "No of Leads": "",
+    "Install": false,
+    "Purchase": false,
+    "Validation Notes": "",
+    "Designator": "Bottom-Stencil",
+    "BOM Notes": "",
+    "Manufacturer": "",
+    "__customerIssues": [],
+    "__errorFlags": {
+      "mpn": false,
+      "qty": false,
+      "designator": false,
+      "leads": false
+    }
+  },
+  {
+    "Line": "11",
+    "Quantity": "1",
+    "MPN": "Solder Paste",
+    "Description": "Solder Paste",
+    "Part Class": "Part Procurement",
+    "Classification Reason": "Added automatically as production support item",
+    "No of Leads": "",
+    "Install": false,
+    "Purchase": false,
+    "Validation Notes": "",
+    "Designator": "Solder Paste",
+    "BOM Notes": "",
+    "Manufacturer": "",
+    "__customerIssues": [],
+    "__errorFlags": {
+      "mpn": false,
+      "qty": false,
+      "designator": false,
+      "leads": false
+    }
+  },
+  {
+    "Line": "12",
+    "Quantity": "1",
+    "MPN": "Solder-Wire",
+    "Description": "Solder-Wire",
+    "Part Class": "Part Procurement",
+    "Classification Reason": "Added automatically as production support item",
+    "No of Leads": "",
+    "Install": false,
+    "Purchase": false,
+    "Validation Notes": "",
+    "Designator": "Solder-Wire",
+    "BOM Notes": "",
+    "Manufacturer": "",
+    "__customerIssues": [],
+    "__errorFlags": {
+      "mpn": false,
+      "qty": false,
+      "designator": false,
+      "leads": false
+    }
+  },
+  {
+    "Line": "13",
+    "Quantity": "1",
+    "MPN": "ESD-Bag",
+    "Description": "ESD-Bag",
+    "Part Class": "Part Procurement",
+    "Classification Reason": "Added automatically as production support item",
+    "No of Leads": "",
+    "Install": false,
+    "Purchase": false,
+    "Validation Notes": "",
+    "Designator": "ESD-Bag",
+    "BOM Notes": "",
+    "Manufacturer": "",
+    "__customerIssues": [],
+    "__errorFlags": {
+      "mpn": false,
+      "qty": false,
+      "designator": false,
+      "leads": false
+    }
+  },
+  {
+    "Line": "14",
+    "Quantity": "1",
+    "MPN": "Boxes",
+    "Description": "Boxes",
+    "Part Class": "Part Procurement",
+    "Classification Reason": "Added automatically as production support item",
+    "No of Leads": "",
+    "Install": false,
+    "Purchase": false,
+    "Validation Notes": "",
+    "Designator": "Boxes",
+    "BOM Notes": "",
+    "Manufacturer": "",
+    "__customerIssues": [],
+    "__errorFlags": {
+      "mpn": false,
+      "qty": false,
+      "designator": false,
+      "leads": false
+    }
+  }
+]

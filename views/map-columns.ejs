@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Map Columns</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <div class="page-container">
+    <div class="top-section app-shell">
+      <div class="app-nav">
+        <div class="app-brand">BOM Tool</div>
+
+        <div class="app-menu">
+          <a class="menu-link" href="/">Home</a>
+          <a class="menu-link" href="#mapping-table">Column Mapping</a>
+          <a class="menu-link" href="#continue-btn">Continue</a>
+        </div>
+      </div>
+
+      <div class="review-header">
+        <div>
+          <h1 class="page-title">Map Columns</h1>
+          <p class="page-subtitle">
+            Review the suggested mapping above each column and adjust it if needed before processing the BOM.
+          </p>
+          <span class="file-chip">File: <%= fileName %></span>
+        </div>
+
+        <div class="review-actions" id="continue-btn">
+          <button class="primary-btn" form="mappingForm" type="submit">Continue Processing</button>
+        </div>
+      </div>
+
+      <form id="mappingForm" class="review-form" action="/process-mapped-columns" method="POST">
+        <input type="hidden" name="uploadedFilePath" value="<%= uploadedFilePath %>">
+        <input type="hidden" name="originalFileName" value="<%= fileName %>">
+
+        <div class="table-wrapper" id="mapping-table">
+          <table>
+            <thead>
+              <tr>
+                <% headers.forEach((header) => { %>
+                  <th class="<%= suggestedMappings[header] ? 'mapping-active' : 'mapping-ignored' %>">
+                    <select
+                      class="mapping-select"
+                      name="mapping_<%= header %>"
+                      onchange="updateMappingStyles(this)"
+                    >
+                      <% mappingOptions.forEach((option) => { %>
+                        <option value="<%= option %>" <%= suggestedMappings[header] === option ? "selected" : "" %>>
+                          <%= option === "" ? "(ignore)" : option %>
+                        </option>
+                      <% }) %>
+                    </select>
+                  </th>
+                <% }) %>
+              </tr>
+
+              <tr>
+                <% headers.forEach((header) => { %>
+                  <th class="<%= suggestedMappings[header] ? 'mapping-active-header' : 'mapping-ignored-header' %>">
+                    <%= header %>
+                  </th>
+                <% }) %>
+              </tr>
+            </thead>
+
+            <tbody>
+              <% previewRows.forEach((row) => { %>
+                <tr>
+                  <% headers.forEach((header) => { %>
+                    <td
+                      class="
+                        <%= header.toLowerCase().includes('description') || header.toLowerCase().includes('comment') ? 'left-align' : '' %>
+                        <%= suggestedMappings[header] ? 'mapping-active' : 'mapping-ignored' %>
+                      "
+                    >
+                      <%= row[header] %>
+                    </td>
+                  <% }) %>
+                </tr>
+              <% }) %>
+            </tbody>
+          </table>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script>
+    function updateMappingStyles(selectElement) {
+      const th = selectElement.closest("th");
+      const table = selectElement.closest("table");
+      const columnIndex = Array.from(th.parentElement.children).indexOf(th);
+
+      const secondHeaderRow = table.querySelector("thead tr:nth-child(2)");
+      const secondHeaderCell = secondHeaderRow.children[columnIndex];
+
+      const bodyRows = table.querySelectorAll("tbody tr");
+
+      const isIgnored = selectElement.value === "";
+
+      th.classList.toggle("mapping-active", !isIgnored);
+      th.classList.toggle("mapping-ignored", isIgnored);
+
+      secondHeaderCell.classList.toggle("mapping-active-header", !isIgnored);
+      secondHeaderCell.classList.toggle("mapping-ignored-header", isIgnored);
+
+      bodyRows.forEach((row) => {
+        const cell = row.children[columnIndex];
+        cell.classList.toggle("mapping-active", !isIgnored);
+        cell.classList.toggle("mapping-ignored", isIgnored);
+      });
+    }
+  </script>
+</body>
+</html>

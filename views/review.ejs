@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BOM Review</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <div class="page-container">
+    <div class="top-section app-shell">
+      <div class="app-nav">
+        <div class="app-brand">BOM Tool</div>
+
+        <div class="app-menu">
+          <a class="menu-link" href="/">Home</a>
+          <a class="menu-link" href="#detected-columns">Detected Columns</a>
+          <a class="menu-link" href="#review-table">Review Table</a>
+          <a class="menu-link" href="#save-top">Save</a>
+        </div>
+      </div>
+
+      <% if (rows.length === 0) { %>
+        <div class="empty-state">
+          No rows found in the file.
+        </div>
+      <% } else { %>
+        <form class="review-form" action="/save-review" method="POST">
+          <div class="review-header">
+            <div>
+              <h1 class="page-title">BOM Review</h1>
+              <p class="page-subtitle">
+                Review detected columns, validate auto-classification, and update the BOM before export.
+              </p>
+              <span class="file-chip">File: <%= fileName %></span>
+            </div>
+
+            <div class="review-actions" id="save-top">
+  <button class="secondary-btn" type="submit">Save Changes</button>
+  <button class="primary-btn" type="submit" formaction="/export-excel">Export Excel</button>
+</div>
+          </div>
+
+          <div class="review-info-grid">
+          <div class="columns-card compact-card report-compact">
+              <h2 class="columns-title">Customer Report</h2>
+
+    <% if (reportLines && reportLines.length > 0) { %>
+      <div class="report-box left-align">
+        <% reportLines.forEach((line) => { %>
+          <div class="report-line"><%- line %></div>
+        <% }) %>
+      </div>
+    <% } else { %>
+      <div class="empty-state">None</div>
+    <% } %>
+  </div>
+
+<div class="columns-card compact-card" id="detected-columns"> 
+     <h2 class="columns-title">Detected Columns</h2>
+
+    <div class="compact-columns-grid">
+      <div class="compact-pill">
+        <span class="column-pill-label">Line</span>
+        <span class="column-pill-value"><%= columns.line || "Not found" %></span>
+      </div>
+
+      <div class="compact-pill">
+        <span class="column-pill-label">Quantity</span>
+        <span class="column-pill-value"><%= columns.quantity || "Not found" %></span>
+      </div>
+
+      <div class="compact-pill">
+        <span class="column-pill-label">Description</span>
+        <span class="column-pill-value"><%= columns.description || "Not found" %></span>
+      </div>
+
+      <div class="compact-pill">
+        <span class="column-pill-label">Designator</span>
+        <span class="column-pill-value"><%= columns.designator || "Not found" %></span>
+      </div>
+
+      <div class="compact-pill">
+        <span class="column-pill-label">LIBREF</span>
+        <span class="column-pill-value"><%= columns.libref || "Not found" %></span>
+      </div>
+
+      <div class="compact-pill">
+        <span class="column-pill-label">MPN</span>
+        <span class="column-pill-value"><%= columns.mpn || "Not found" %></span>
+      </div>
+
+      <div class="compact-pill">
+        <span class="column-pill-label">Manufacturer</span>
+        <span class="column-pill-value"><%= columns.manufacturer || "Not found" %></span>
+      </div>
+
+      <div class="compact-pill">
+        <span class="column-pill-label">BOM Notes</span>
+        <span class="column-pill-value"><%= columns.bomNotes || "Not found" %></span>
+      </div>
+
+      <div class="compact-pill">
+        <span class="column-pill-label">Comments</span>
+        <span class="column-pill-value"><%= columns.comments || "Not found" %></span>
+      </div>
+
+      <div class="compact-pill">
+        <span class="column-pill-label">Footprint</span>
+        <span class="column-pill-value"><%= columns.footprint || "Not found" %></span>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+
+<div class="columns-card">
+  <div class="left-align" style="font-size: 13px;">
+    <div>
+      <strong style="color:#d16b6b;">●</strong>
+      Rows highlighted in red indicate inconsistencies or required review items.
+      Please review the <strong>Validation Notes</strong> column for details.
+    </div>
+    <div style="margin-top: 6px; color:#9a7a1c;">
+      ⚠ Through Hole TH parts require <strong>No of Leads</strong>.
+    </div>
+  </div>
+</div>
+
+
+
+<div class="columns-card">
+  <h2 class="columns-title">Filters</h2>
+
+  <div class="filters-grid">
+    <input type="text" id="filterMpn" placeholder="Search MPN">
+    <input type="text" id="filterDesignator" placeholder="Search Designator">
+
+    <select id="filterPartClass">
+      <option value="">All Part Classes</option>
+      <% partClasses.forEach((partClassOption) => { %>
+        <option value="<%= partClassOption %>"><%= partClassOption %></option>
+      <% }) %>
+    </select>
+
+    <select id="filterInstall">
+      <option value="">Install: All</option>
+      <option value="true">Install: true</option>
+      <option value="false">Install: false</option>
+    </select>
+
+    <select id="filterPurchase">
+      <option value="">Purchase: All</option>
+      <option value="true">Purchase: true</option>
+      <option value="false">Purchase: false</option>
+    </select>
+
+    <select id="filterIssues">
+      <option value="">Show: All Rows</option>
+      <option value="errors">Only Errors</option>
+      <option value="review">Only Review</option>
+      <option value="issues_or_review">Errors + Review</option>
+    </select>
+  </div>
+</div>
+
+
+
+
+
+<div class="table-wrapper" id="review-table">
+
+
+
+          
+            <table>
+              <thead>
+                <tr>
+                  <% tableColumns.forEach(column => { %>
+                    <th class="
+                      <%= column === 'Part Class' ? 'part-class-col' : '' %>
+                      <%= column === 'Classification Reason' ? 'reason-col' : '' %>
+                      <%= column === 'Install' ? 'install-col' : '' %>
+                      <%= column === 'Purchase' ? 'purchase-col' : '' %>
+                      <%= column === 'No of Leads' ? 'leads-col' : '' %>
+                    ">
+                      <%= column %>
+                    </th>
+                  <% }) %>
+                </tr>
+              </thead>
+              <tbody>
+                <% rows.forEach((row, rowIndex) => { %>
+                  
+                  
+                  
+                  
+                  <tr
+  data-part-class="<%= row['Part Class'] || '' %>"
+  data-install="<%= row['Install'] %>"
+  data-purchase="<%= row['Purchase'] %>"
+  data-validation="<%= row['Validation Notes'] || '' %>"
+  data-mpn="<%= columns.mpn ? (row[columns.mpn] || '') : (row['MPN'] || '') %>"
+  data-designator="<%= columns.designator ? (row[columns.designator] || '') : (row['Designator'] || '') %>"
+>
+
+
+
+
+                    <% tableColumns.forEach((key) => { %>
+                      
+<td class="
+  <%= key === 'Part Class' ? 'part-class-col' : '' %>
+  <%= key === 'Part Class' && row[key] === 'Review' ? 'cell-review' : '' %>
+  <%= key === 'Classification Reason' ? 'reason-col wrap-text' : '' %>
+  <%= key === 'Install' ? 'install-col' : '' %>
+  <%= key === 'Purchase' ? 'purchase-col' : '' %>
+  <%= key === 'No of Leads' ? 'leads-col' : '' %>
+  <%= key === columns.mpn && row.__errorFlags && row.__errorFlags.mpn ? 'cell-error' : '' %>
+  <%= key === columns.quantity && row.__errorFlags && row.__errorFlags.qty ? 'cell-error' : '' %>
+  <%= key === columns.designator && row.__errorFlags && row.__errorFlags.designator ? 'cell-error' : '' %>
+  <%= key === 'No of Leads' && row.__errorFlags && row.__errorFlags.leads ? 'cell-error' : '' %>
+  <%= key === 'Validation Notes' && (
+        (row.__customerIssues && row.__customerIssues.length > 0) ||
+        (row.__errorFlags && row.__errorFlags.leads)
+      ) ? 'cell-error wrap-text' : '' %>
+">
+
+
+
+
+                        <% if (key === "Part Class") { %>
+  <select name="partClass_<%= rowIndex %>">
+    <% partClasses.forEach((partClassOption) => { %>
+      <option value="<%= partClassOption %>" <%= row[key] === partClassOption ? "selected" : "" %>>
+        <%= partClassOption %>
+      </option>
+    <% }) %>
+  </select>
+
+<% } else if (key === "Install") { %>
+  <select name="install_<%= rowIndex %>">
+    <option value="true" <%= row[key] === true ? "selected" : "" %>>true</option>
+    <option value="false" <%= row[key] === false ? "selected" : "" %>>false</option>
+  </select>
+
+<% } else if (key === "Purchase") { %>
+  <select name="purchase_<%= rowIndex %>">
+    <option value="true" <%= row[key] === true ? "selected" : "" %>>true</option>
+    <option value="false" <%= row[key] === false ? "selected" : "" %>>false</option>
+  </select>
+
+<% } else if (key === "No of Leads") { %>
+  <input type="text" name="leads_<%= rowIndex %>" value="<%= row[key] %>">
+
+<% } else if (key === columns.quantity) { %>
+  <input type="text" name="quantity_<%= rowIndex %>" value="<%= row[key] %>">
+  <input type="hidden" name="original_<%= rowIndex %>_<%= key %>" value="<%= row[key] %>">
+
+<% } else if (key === columns.mpn) { %>
+  <input type="text" name="mpn_<%= rowIndex %>" value="<%= row[key] %>">
+  <input type="hidden" name="original_<%= rowIndex %>_<%= key %>" value="<%= row[key] %>">
+
+<% } else if (key === columns.designator) { %>
+  <input type="text" name="designator_<%= rowIndex %>" value="<%= row[key] %>">
+  <input type="hidden" name="original_<%= rowIndex %>_<%= key %>" value="<%= row[key] %>">
+
+<% } else { %>
+  <%= row[key] %>
+  <input type="hidden" name="original_<%= rowIndex %>_<%= key %>" value="<%= row[key] %>">
+<% } %>
+                      </td>
+                    <% }) %>
+                  </tr>
+                <% }) %>
+              </tbody>
+            </table>
+          </div>
+        </form>
+      <% } %>
+    </div>
+  </div>
+
+
+<script>
+  const filterMpn = document.getElementById("filterMpn");
+  const filterDesignator = document.getElementById("filterDesignator");
+  const filterPartClass = document.getElementById("filterPartClass");
+  const filterInstall = document.getElementById("filterInstall");
+  const filterPurchase = document.getElementById("filterPurchase");
+  const filterIssues = document.getElementById("filterIssues");
+
+  const rows = Array.from(document.querySelectorAll("#review-table tbody tr"));
+
+  function normalize(value) {
+    return String(value || "").toLowerCase().trim();
+  }
+
+  function applyFilters() {
+    const mpnSearch = normalize(filterMpn.value);
+    const designatorSearch = normalize(filterDesignator.value);
+    const partClassValue = normalize(filterPartClass.value);
+    const installValue = normalize(filterInstall.value);
+    const purchaseValue = normalize(filterPurchase.value);
+    const issuesValue = normalize(filterIssues.value);
+
+    rows.forEach((row) => {
+      const rowMpn = normalize(row.dataset.mpn);
+      const rowDesignator = normalize(row.dataset.designator);
+      const rowPartClass = normalize(row.dataset.partClass);
+      const rowInstall = normalize(row.dataset.install);
+      const rowPurchase = normalize(row.dataset.purchase);
+      const rowValidation = normalize(row.dataset.validation);
+
+      const matchesMpn = !mpnSearch || rowMpn.includes(mpnSearch);
+      const matchesDesignator = !designatorSearch || rowDesignator.includes(designatorSearch);
+      const matchesPartClass = !partClassValue || rowPartClass === partClassValue;
+      const matchesInstall = !installValue || rowInstall === installValue;
+      const matchesPurchase = !purchaseValue || rowPurchase === purchaseValue;
+
+      const hasErrors = rowValidation !== "";
+      const isReview = rowPartClass === "review";
+
+      let matchesIssues = true;
+
+      if (issuesValue === "errors") {
+        matchesIssues = hasErrors;
+      } else if (issuesValue === "review") {
+        matchesIssues = isReview;
+      } else if (issuesValue === "issues_or_review") {
+        matchesIssues = hasErrors || isReview;
+      }
+
+      const shouldShow =
+        matchesMpn &&
+        matchesDesignator &&
+        matchesPartClass &&
+        matchesInstall &&
+        matchesPurchase &&
+        matchesIssues;
+
+      row.style.display = shouldShow ? "" : "none";
+    });
+  }
+
+  [filterMpn, filterDesignator, filterPartClass, filterInstall, filterPurchase, filterIssues]
+    .forEach((element) => {
+      element.addEventListener("input", applyFilters);
+      element.addEventListener("change", applyFilters);
+    });
+</script>
+
+</body>
+</html>
