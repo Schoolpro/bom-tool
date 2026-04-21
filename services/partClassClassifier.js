@@ -10,7 +10,15 @@ function classifyPart(row, columns) {
   const bomNotes = getText(row, columns.bomNotes);
   const comments = getText(row, columns.comments);
 
-  const strongText = `${description} ${mpn} ${footprint} ${bomNotes} ${comments}`;
+
+
+const digikey = row.__digikey || {};
+const digikeyDescription = String(digikey.description || "").toUpperCase();
+const digikeyPackageType = String(digikey.packageType || "").toUpperCase();
+const digikeyMountingType = String(digikey.mountingType || "").toUpperCase();
+
+  const strongText = `${description} ${mpn} ${footprint} ${bomNotes} ${comments} ${digikeyDescription} ${digikeyPackageType} ${digikeyMountingType}`;
+
 
   if (
     strongText.includes("DNP") ||
@@ -24,6 +32,17 @@ function classifyPart(row, columns) {
       reason: "Matched DNP/DNI/DO NOT PLACE rule"
     };
   }
+
+
+if (digikeyMountingType.includes("THROUGH HOLE")) {
+  return {
+    partClass: "Through Hole TH",
+    reason: "Classified as Through Hole TH because DigiKey mounting type is Through Hole"
+  };
+}
+
+
+
 
   if (strongText.includes("PCB") || strongText.includes("PCBA")) {
     return {

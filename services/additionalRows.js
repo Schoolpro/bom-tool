@@ -61,21 +61,21 @@ function addAdditionalRows(rows, columns) {
     updatedRows.push(createAdditionalRow("Bottom-Stencil", "Stencil Stencil", columns));
   }
 
-  if (!hasSolderPaste) {
-    updatedRows.push(createAdditionalRow("Solder Paste", "Part Procurement", columns));
-  }
+if (!hasSolderPaste) {
+  updatedRows.push(createAdditionalRow("Solder Paste", "Other Other", columns));
+}
 
-  if (!hasSolderWire) {
-    updatedRows.push(createAdditionalRow("Solder-Wire", "Part Procurement", columns));
-  }
+if (!hasSolderWire) {
+  updatedRows.push(createAdditionalRow("Solder-Wire", "Other Other", columns));
+}
 
-  if (!hasESDBag) {
-    updatedRows.push(createAdditionalRow("ESD-Bag", "Part Procurement", columns));
-  }
+if (!hasESDBag) {
+  updatedRows.push(createAdditionalRow("ESD-Bag", "Other Other", columns));
+}
 
-  if (!hasBoxes) {
-    updatedRows.push(createAdditionalRow("Boxes", "Part Procurement", columns));
-  }
+if (!hasBoxes) {
+  updatedRows.push(createAdditionalRow("Boxes", "Other Other", columns));
+}
 
   return updatedRows;
 }

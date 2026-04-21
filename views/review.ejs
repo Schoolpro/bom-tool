@@ -14,7 +14,6 @@
 
         <div class="app-menu">
           <a class="menu-link" href="/">Home</a>
-          <a class="menu-link" href="#detected-columns">Detected Columns</a>
           <a class="menu-link" href="#review-table">Review Table</a>
           <a class="menu-link" href="#save-top">Save</a>
         </div>
@@ -36,240 +35,221 @@
             </div>
 
             <div class="review-actions" id="save-top">
-  <button class="secondary-btn" type="submit">Save Changes</button>
-  <button class="primary-btn" type="submit" formaction="/export-excel">Export Excel</button>
-</div>
+              <button class="secondary-btn" type="submit">Save Changes</button>
+
+              <button
+                class="secondary-btn"
+                type="button"
+                id="digikeyEnrichBtn"
+              >
+                Enriquecer con DigiKey
+              </button>
+
+              <button class="primary-btn" type="submit" formaction="/export-excel">Export Excel</button>
+            </div>
           </div>
 
           <div class="review-info-grid">
-          <div class="columns-card compact-card report-compact">
+            <div class="columns-card compact-card report-compact">
               <h2 class="columns-title">Customer Report</h2>
 
-    <% if (reportLines && reportLines.length > 0) { %>
-      <div class="report-box left-align">
-        <% reportLines.forEach((line) => { %>
-          <div class="report-line"><%- line %></div>
-        <% }) %>
-      </div>
-    <% } else { %>
-      <div class="empty-state">None</div>
-    <% } %>
-  </div>
+              <% if (reportLines && reportLines.length > 0) { %>
+                <div class="report-box left-align">
+                  <% reportLines.forEach((line) => { %>
+                    <div class="report-line"><%- line %></div>
+                  <% }) %>
+                </div>
+              <% } else { %>
+                <div class="empty-state">None</div>
+              <% } %>
+            </div>
 
-<div class="columns-card compact-card" id="detected-columns"> 
-     <h2 class="columns-title">Detected Columns</h2>
+            <div class="columns-card compact-card">
+              <h2 class="columns-title">Review Notes</h2>
+              <div class="left-align" style="font-size: 13px;">
+                <div>
+                  <strong style="color:#d16b6b;">●</strong>
+                  Rows highlighted in red indicate inconsistencies or required review items.
+                  Please review the <strong>Validation Notes</strong> column for details.
+                </div>
+                <div style="margin-top: 6px; color:#9a7a1c;">
+                  ⚠ Through Hole TH parts require <strong>No of Leads</strong>.
+                </div>
+              </div>
+            </div>
 
-    <div class="compact-columns-grid">
-      <div class="compact-pill">
-        <span class="column-pill-label">Line</span>
-        <span class="column-pill-value"><%= columns.line || "Not found" %></span>
-      </div>
+            <div class="columns-card compact-card">
+              <h2 class="columns-title">Filters</h2>
 
-      <div class="compact-pill">
-        <span class="column-pill-label">Quantity</span>
-        <span class="column-pill-value"><%= columns.quantity || "Not found" %></span>
-      </div>
+              <div class="filters-grid">
+                <input type="text" id="filterMpn" placeholder="Search MPN">
+                <input type="text" id="filterDesignator" placeholder="Search Designator">
 
-      <div class="compact-pill">
-        <span class="column-pill-label">Description</span>
-        <span class="column-pill-value"><%= columns.description || "Not found" %></span>
-      </div>
+                <select id="filterPartClass">
+                  <option value="">All Part Classes</option>
+                  <% partClasses.forEach((partClassOption) => { %>
+                    <option value="<%= partClassOption %>"><%= partClassOption %></option>
+                  <% }) %>
+                </select>
 
-      <div class="compact-pill">
-        <span class="column-pill-label">Designator</span>
-        <span class="column-pill-value"><%= columns.designator || "Not found" %></span>
-      </div>
+                <select id="filterInstall">
+                  <option value="">Install: All</option>
+                  <option value="true">Install: true</option>
+                  <option value="false">Install: false</option>
+                </select>
 
-      <div class="compact-pill">
-        <span class="column-pill-label">LIBREF</span>
-        <span class="column-pill-value"><%= columns.libref || "Not found" %></span>
-      </div>
+                <select id="filterPurchase">
+                  <option value="">Purchase: All</option>
+                  <option value="true">Purchase: true</option>
+                  <option value="false">Purchase: false</option>
+                </select>
 
-      <div class="compact-pill">
-        <span class="column-pill-label">MPN</span>
-        <span class="column-pill-value"><%= columns.mpn || "Not found" %></span>
-      </div>
+                <select id="filterIssues">
+                  <option value="">Show: All Rows</option>
+                  <option value="errors">Only Errors</option>
+                  <option value="review">Only Review</option>
+                  <option value="issues_or_review">Errors + Review</option>
+                </select>
+              </div>
+            </div>
+          </div>
 
-      <div class="compact-pill">
-        <span class="column-pill-label">Manufacturer</span>
-        <span class="column-pill-value"><%= columns.manufacturer || "Not found" %></span>
-      </div>
-
-      <div class="compact-pill">
-        <span class="column-pill-label">BOM Notes</span>
-        <span class="column-pill-value"><%= columns.bomNotes || "Not found" %></span>
-      </div>
-
-      <div class="compact-pill">
-        <span class="column-pill-label">Comments</span>
-        <span class="column-pill-value"><%= columns.comments || "Not found" %></span>
-      </div>
-
-      <div class="compact-pill">
-        <span class="column-pill-label">Footprint</span>
-        <span class="column-pill-value"><%= columns.footprint || "Not found" %></span>
-      </div>
-    </div>
-  </div>
-</div>
-
-
-
-<div class="columns-card">
-  <div class="left-align" style="font-size: 13px;">
-    <div>
-      <strong style="color:#d16b6b;">●</strong>
-      Rows highlighted in red indicate inconsistencies or required review items.
-      Please review the <strong>Validation Notes</strong> column for details.
-    </div>
-    <div style="margin-top: 6px; color:#9a7a1c;">
-      ⚠ Through Hole TH parts require <strong>No of Leads</strong>.
-    </div>
-  </div>
-</div>
-
-
-
-<div class="columns-card">
-  <h2 class="columns-title">Filters</h2>
-
-  <div class="filters-grid">
-    <input type="text" id="filterMpn" placeholder="Search MPN">
-    <input type="text" id="filterDesignator" placeholder="Search Designator">
-
-    <select id="filterPartClass">
-      <option value="">All Part Classes</option>
-      <% partClasses.forEach((partClassOption) => { %>
-        <option value="<%= partClassOption %>"><%= partClassOption %></option>
-      <% }) %>
-    </select>
-
-    <select id="filterInstall">
-      <option value="">Install: All</option>
-      <option value="true">Install: true</option>
-      <option value="false">Install: false</option>
-    </select>
-
-    <select id="filterPurchase">
-      <option value="">Purchase: All</option>
-      <option value="true">Purchase: true</option>
-      <option value="false">Purchase: false</option>
-    </select>
-
-    <select id="filterIssues">
-      <option value="">Show: All Rows</option>
-      <option value="errors">Only Errors</option>
-      <option value="review">Only Review</option>
-      <option value="issues_or_review">Errors + Review</option>
-    </select>
-  </div>
-</div>
-
-
-
-
-
-<div class="table-wrapper" id="review-table">
-
-
-
-          
+          <div class="table-wrapper" id="review-table">
             <table>
               <thead>
                 <tr>
-                  <% tableColumns.forEach(column => { %>
+                  <% tableColumns.forEach((column) => { %>
                     <th class="
+                      <%= column === 'Line' ? 'line-col' : '' %>
+                      <%= column === 'Quantity' ? 'qty-col' : '' %>
+                      <%= column === 'MPN' ? 'mpn-col' : '' %>
+                      <%= column === 'Description' ? 'description-col wrap-text' : '' %>
                       <%= column === 'Part Class' ? 'part-class-col' : '' %>
-                      <%= column === 'Classification Reason' ? 'reason-col' : '' %>
+                      <%= column === 'Classification Reason' ? 'reason-col header-wrap-col wrap-text' : '' %>
+                      <%= column === 'No of Leads' ? 'leads-col header-wrap-col' : '' %>
                       <%= column === 'Install' ? 'install-col' : '' %>
                       <%= column === 'Purchase' ? 'purchase-col' : '' %>
-                      <%= column === 'No of Leads' ? 'leads-col' : '' %>
+                      <%= column === 'DigiKey Photo' ? 'digikey-photo-col header-wrap-col' : '' %>
+                      <%= column === 'DigiKey Description' ? 'digikey-description-col header-wrap-col wrap-text' : '' %>
+                      <%= column === 'DigiKey Package' ? 'digikey-package-col header-wrap-col' : '' %>
+                      <%= column === 'DigiKey Mounting' ? 'digikey-mounting-col header-wrap-col' : '' %>
+                      <%= column === 'DigiKey Manufacturer' ? 'digikey-manufacturer-col header-wrap-col' : '' %>
+                      <%= column === 'DigiKey Part Number' ? 'digikey-part-number-col header-wrap-col' : '' %>
+                      <%= column === 'DigiKey MPN' ? 'digikey-mpn-col header-wrap-col' : '' %>
+                      <%= column === 'Validation Notes' ? 'validation-col header-wrap-col wrap-text' : '' %>
+                      <%= column === 'Designator' ? 'designator-col' : '' %>
+                      <%= column === 'Comments' ? 'comments-col wrap-text' : '' %>
+                      <%= column === 'BOM Notes' ? 'bom-notes-col wrap-text' : '' %>
+                      <%= column === 'Manufacturer' ? 'manufacturer-col header-wrap-col' : '' %>
+                      <%= column === 'Footprint' ? 'footprint-col header-wrap-col' : '' %>
+                      <%= column === 'LIBREF' ? 'libref-col header-wrap-col' : '' %>
+                      <%= column === 'DigiKey URL' ? 'digikey-url-col header-wrap-col' : '' %>
                     ">
-                      <%= column %>
+                      <%= column === 'Quantity' ? 'QTY' : column %>
                     </th>
                   <% }) %>
                 </tr>
               </thead>
+
               <tbody>
                 <% rows.forEach((row, rowIndex) => { %>
-                  
-                  
-                  
-                  
                   <tr
-  data-part-class="<%= row['Part Class'] || '' %>"
-  data-install="<%= row['Install'] %>"
-  data-purchase="<%= row['Purchase'] %>"
-  data-validation="<%= row['Validation Notes'] || '' %>"
-  data-mpn="<%= columns.mpn ? (row[columns.mpn] || '') : (row['MPN'] || '') %>"
-  data-designator="<%= columns.designator ? (row[columns.designator] || '') : (row['Designator'] || '') %>"
->
-
-
-
-
+                    data-part-class="<%= row['Part Class'] || '' %>"
+                    data-install="<%= row['Install'] %>"
+                    data-purchase="<%= row['Purchase'] %>"
+                    data-validation="<%= row['Validation Notes'] || '' %>"
+                    data-mpn="<%= columns.mpn ? (row[columns.mpn] || '') : (row['MPN'] || '') %>"
+                    data-designator="<%= columns.designator ? (row[columns.designator] || '') : (row['Designator'] || '') %>"
+                  >
                     <% tableColumns.forEach((key) => { %>
-                      
-<td class="
-  <%= key === 'Part Class' ? 'part-class-col' : '' %>
-  <%= key === 'Part Class' && row[key] === 'Review' ? 'cell-review' : '' %>
-  <%= key === 'Classification Reason' ? 'reason-col wrap-text' : '' %>
-  <%= key === 'Install' ? 'install-col' : '' %>
-  <%= key === 'Purchase' ? 'purchase-col' : '' %>
-  <%= key === 'No of Leads' ? 'leads-col' : '' %>
-  <%= key === columns.mpn && row.__errorFlags && row.__errorFlags.mpn ? 'cell-error' : '' %>
-  <%= key === columns.quantity && row.__errorFlags && row.__errorFlags.qty ? 'cell-error' : '' %>
-  <%= key === columns.designator && row.__errorFlags && row.__errorFlags.designator ? 'cell-error' : '' %>
-  <%= key === 'No of Leads' && row.__errorFlags && row.__errorFlags.leads ? 'cell-error' : '' %>
-  <%= key === 'Validation Notes' && (
-        (row.__customerIssues && row.__customerIssues.length > 0) ||
-        (row.__errorFlags && row.__errorFlags.leads)
-      ) ? 'cell-error wrap-text' : '' %>
-">
+                      <td class="
+                        <%= key === 'Line' ? 'line-col' : '' %>
+                        <%= key === 'Quantity' ? 'qty-col' : '' %>
+                        <%= key === 'MPN' ? 'mpn-col' : '' %>
+                        <%= key === 'Description' ? 'description-col wrap-text' : '' %>
+                        <%= key === 'Part Class' ? 'part-class-col' : '' %>
+                        <%= key === 'Classification Reason' ? 'reason-col wrap-text' : '' %>
+                        <%= key === 'No of Leads' ? 'leads-col' : '' %>
+                        <%= key === 'Install' ? 'install-col' : '' %>
+                        <%= key === 'Purchase' ? 'purchase-col' : '' %>
+                        <%= key === 'DigiKey Photo' ? 'digikey-photo-col' : '' %>
+                        <%= key === 'DigiKey Description' ? 'digikey-description-col wrap-text' : '' %>
+                        <%= key === 'DigiKey Package' ? 'digikey-package-col' : '' %>
+                        <%= key === 'DigiKey Mounting' ? 'digikey-mounting-col' : '' %>
+                        <%= key === 'DigiKey Manufacturer' ? 'digikey-manufacturer-col wrap-text' : '' %>
+                        <%= key === 'DigiKey Part Number' ? 'digikey-part-number-col wrap-text' : '' %>
+                        <%= key === 'DigiKey MPN' ? 'digikey-mpn-col wrap-text' : '' %>
+                        <%= key === 'Validation Notes' ? 'validation-col wrap-text' : '' %>
+                        <%= key === 'Designator' ? 'designator-col wrap-text' : '' %>
+                        <%= key === 'Comments' ? 'comments-col wrap-text' : '' %>
+                        <%= key === 'BOM Notes' ? 'bom-notes-col wrap-text' : '' %>
+                        <%= key === 'Manufacturer' ? 'manufacturer-col wrap-text' : '' %>
+                        <%= key === 'Footprint' ? 'footprint-col wrap-text' : '' %>
+                        <%= key === 'LIBREF' ? 'libref-col wrap-text' : '' %>
+                        <%= key === 'DigiKey URL' ? 'digikey-url-col' : '' %>
 
-
-
-
+                        <%= key === 'Part Class' && row[key] === 'Review' ? 'cell-review' : '' %>
+                        <%= key === columns.mpn && row.__errorFlags && row.__errorFlags.mpn ? 'cell-error' : '' %>
+                        <%= key === columns.quantity && row.__errorFlags && row.__errorFlags.qty ? 'cell-error' : '' %>
+                        <%= key === columns.designator && row.__errorFlags && row.__errorFlags.designator ? 'cell-error' : '' %>
+                        <%= key === 'No of Leads' && row.__errorFlags && row.__errorFlags.leads ? 'cell-error' : '' %>
+                        <%= key === 'Validation Notes' && (
+                              (row.__customerIssues && row.__customerIssues.length > 0) ||
+                              (row.__errorFlags && row.__errorFlags.leads)
+                            ) ? 'cell-error wrap-text' : '' %>
+                      ">
                         <% if (key === "Part Class") { %>
-  <select name="partClass_<%= rowIndex %>">
-    <% partClasses.forEach((partClassOption) => { %>
-      <option value="<%= partClassOption %>" <%= row[key] === partClassOption ? "selected" : "" %>>
-        <%= partClassOption %>
-      </option>
-    <% }) %>
-  </select>
+                          <select name="partClass_<%= rowIndex %>">
+                            <% partClasses.forEach((partClassOption) => { %>
+                              <option value="<%= partClassOption %>" <%= row[key] === partClassOption ? "selected" : "" %>>
+                                <%= partClassOption %>
+                              </option>
+                            <% }) %>
+                          </select>
 
-<% } else if (key === "Install") { %>
-  <select name="install_<%= rowIndex %>">
-    <option value="true" <%= row[key] === true ? "selected" : "" %>>true</option>
-    <option value="false" <%= row[key] === false ? "selected" : "" %>>false</option>
-  </select>
+                        <% } else if (key === "Install") { %>
+                          <select name="install_<%= rowIndex %>">
+                            <option value="true" <%= row[key] === true ? "selected" : "" %>>true</option>
+                            <option value="false" <%= row[key] === false ? "selected" : "" %>>false</option>
+                          </select>
 
-<% } else if (key === "Purchase") { %>
-  <select name="purchase_<%= rowIndex %>">
-    <option value="true" <%= row[key] === true ? "selected" : "" %>>true</option>
-    <option value="false" <%= row[key] === false ? "selected" : "" %>>false</option>
-  </select>
+                        <% } else if (key === "Purchase") { %>
+                          <select name="purchase_<%= rowIndex %>">
+                            <option value="true" <%= row[key] === true ? "selected" : "" %>>true</option>
+                            <option value="false" <%= row[key] === false ? "selected" : "" %>>false</option>
+                          </select>
 
-<% } else if (key === "No of Leads") { %>
-  <input type="text" name="leads_<%= rowIndex %>" value="<%= row[key] %>">
+                        <% } else if (key === "No of Leads") { %>
+                          <input type="text" name="leads_<%= rowIndex %>" value="<%= row[key] %>">
 
-<% } else if (key === columns.quantity) { %>
-  <input type="text" name="quantity_<%= rowIndex %>" value="<%= row[key] %>">
-  <input type="hidden" name="original_<%= rowIndex %>_<%= key %>" value="<%= row[key] %>">
+                        <% } else if (key === columns.quantity) { %>
+                          <input type="text" name="quantity_<%= rowIndex %>" value="<%= row[key] %>">
+                          <input type="hidden" name="original_<%= rowIndex %>_<%= key %>" value="<%= row[key] %>">
 
-<% } else if (key === columns.mpn) { %>
-  <input type="text" name="mpn_<%= rowIndex %>" value="<%= row[key] %>">
-  <input type="hidden" name="original_<%= rowIndex %>_<%= key %>" value="<%= row[key] %>">
+                        <% } else if (key === columns.mpn) { %>
+                          <input type="text" name="mpn_<%= rowIndex %>" value="<%= row[key] %>">
+                          <input type="hidden" name="original_<%= rowIndex %>_<%= key %>" value="<%= row[key] %>">
 
-<% } else if (key === columns.designator) { %>
-  <input type="text" name="designator_<%= rowIndex %>" value="<%= row[key] %>">
-  <input type="hidden" name="original_<%= rowIndex %>_<%= key %>" value="<%= row[key] %>">
+                        <% } else if (key === columns.designator) { %>
+                          <input type="text" name="designator_<%= rowIndex %>" value="<%= row[key] %>">
+                          <input type="hidden" name="original_<%= rowIndex %>_<%= key %>" value="<%= row[key] %>">
 
-<% } else { %>
-  <%= row[key] %>
-  <input type="hidden" name="original_<%= rowIndex %>_<%= key %>" value="<%= row[key] %>">
-<% } %>
+                        <% } else if (key === "DigiKey Photo") { %>
+                          <% if (row[key]) { %>
+                            <img src="<%= row[key] %>" alt="DigiKey Photo" style="max-width: 60px; max-height: 60px;">
+                          <% } %>
+                          <input type="hidden" name="original_<%= rowIndex %>_<%= key %>" value="<%= row[key] %>">
+
+                        <% } else if (key === "DigiKey URL") { %>
+                          <% if (row[key]) { %>
+                            <a href="<%= row[key] %>" target="_blank" rel="noopener noreferrer">View</a>
+                          <% } %>
+                          <input type="hidden" name="original_<%= rowIndex %>_<%= key %>" value="<%= row[key] %>">
+
+                        <% } else { %>
+                          <%= row[key] %>
+                          <input type="hidden" name="original_<%= rowIndex %>_<%= key %>" value="<%= row[key] %>">
+                        <% } %>
                       </td>
                     <% }) %>
                   </tr>
@@ -282,74 +262,141 @@
     </div>
   </div>
 
+  <script>
+    const filterMpn = document.getElementById("filterMpn");
+    const filterDesignator = document.getElementById("filterDesignator");
+    const filterPartClass = document.getElementById("filterPartClass");
+    const filterInstall = document.getElementById("filterInstall");
+    const filterPurchase = document.getElementById("filterPurchase");
+    const filterIssues = document.getElementById("filterIssues");
 
-<script>
-  const filterMpn = document.getElementById("filterMpn");
-  const filterDesignator = document.getElementById("filterDesignator");
-  const filterPartClass = document.getElementById("filterPartClass");
-  const filterInstall = document.getElementById("filterInstall");
-  const filterPurchase = document.getElementById("filterPurchase");
-  const filterIssues = document.getElementById("filterIssues");
+    const rows = Array.from(document.querySelectorAll("#review-table tbody tr"));
 
-  const rows = Array.from(document.querySelectorAll("#review-table tbody tr"));
+    function normalize(value) {
+      return String(value || "").toLowerCase().trim();
+    }
 
-  function normalize(value) {
-    return String(value || "").toLowerCase().trim();
-  }
+    function applyFilters() {
+      const mpnSearch = normalize(filterMpn.value);
+      const designatorSearch = normalize(filterDesignator.value);
+      const partClassValue = normalize(filterPartClass.value);
+      const installValue = normalize(filterInstall.value);
+      const purchaseValue = normalize(filterPurchase.value);
+      const issuesValue = normalize(filterIssues.value);
 
-  function applyFilters() {
-    const mpnSearch = normalize(filterMpn.value);
-    const designatorSearch = normalize(filterDesignator.value);
-    const partClassValue = normalize(filterPartClass.value);
-    const installValue = normalize(filterInstall.value);
-    const purchaseValue = normalize(filterPurchase.value);
-    const issuesValue = normalize(filterIssues.value);
+      rows.forEach((row) => {
+        const rowMpn = normalize(row.dataset.mpn);
+        const rowDesignator = normalize(row.dataset.designator);
+        const rowPartClass = normalize(row.dataset.partClass);
+        const rowInstall = normalize(row.dataset.install);
+        const rowPurchase = normalize(row.dataset.purchase);
+        const rowValidation = normalize(row.dataset.validation);
 
-    rows.forEach((row) => {
-      const rowMpn = normalize(row.dataset.mpn);
-      const rowDesignator = normalize(row.dataset.designator);
-      const rowPartClass = normalize(row.dataset.partClass);
-      const rowInstall = normalize(row.dataset.install);
-      const rowPurchase = normalize(row.dataset.purchase);
-      const rowValidation = normalize(row.dataset.validation);
+        const matchesMpn = !mpnSearch || rowMpn.includes(mpnSearch);
+        const matchesDesignator = !designatorSearch || rowDesignator.includes(designatorSearch);
+        const matchesPartClass = !partClassValue || rowPartClass === partClassValue;
+        const matchesInstall = !installValue || rowInstall === installValue;
+        const matchesPurchase = !purchaseValue || rowPurchase === purchaseValue;
 
-      const matchesMpn = !mpnSearch || rowMpn.includes(mpnSearch);
-      const matchesDesignator = !designatorSearch || rowDesignator.includes(designatorSearch);
-      const matchesPartClass = !partClassValue || rowPartClass === partClassValue;
-      const matchesInstall = !installValue || rowInstall === installValue;
-      const matchesPurchase = !purchaseValue || rowPurchase === purchaseValue;
+        const hasErrors = rowValidation !== "";
+        const isReview = rowPartClass === "review";
 
-      const hasErrors = rowValidation !== "";
-      const isReview = rowPartClass === "review";
+        let matchesIssues = true;
 
-      let matchesIssues = true;
+        if (issuesValue === "errors") {
+          matchesIssues = hasErrors;
+        } else if (issuesValue === "review") {
+          matchesIssues = isReview;
+        } else if (issuesValue === "issues_or_review") {
+          matchesIssues = hasErrors || isReview;
+        }
 
-      if (issuesValue === "errors") {
-        matchesIssues = hasErrors;
-      } else if (issuesValue === "review") {
-        matchesIssues = isReview;
-      } else if (issuesValue === "issues_or_review") {
-        matchesIssues = hasErrors || isReview;
+        const shouldShow =
+          matchesMpn &&
+          matchesDesignator &&
+          matchesPartClass &&
+          matchesInstall &&
+          matchesPurchase &&
+          matchesIssues;
+
+        row.style.display = shouldShow ? "" : "none";
+      });
+    }
+
+    [filterMpn, filterDesignator, filterPartClass, filterInstall, filterPurchase, filterIssues]
+      .forEach((element) => {
+        element.addEventListener("input", applyFilters);
+        element.addEventListener("change", applyFilters);
+      });
+
+    function showLoadingOverlay() {
+      const overlay = document.getElementById("loadingOverlay");
+      if (overlay) {
+        overlay.style.display = "flex";
       }
+    }
 
-      const shouldShow =
-        matchesMpn &&
-        matchesDesignator &&
-        matchesPartClass &&
-        matchesInstall &&
-        matchesPurchase &&
-        matchesIssues;
+    function hideLoadingOverlay() {
+      const overlay = document.getElementById("loadingOverlay");
+      if (overlay) {
+        overlay.style.display = "none";
+      }
+    }
 
-      row.style.display = shouldShow ? "" : "none";
+    async function runDigikeyAutoBatches() {
+      const enrichButton = document.getElementById("digikeyEnrichBtn");
+
+      try {
+        showLoadingOverlay();
+
+        if (enrichButton) {
+          enrichButton.disabled = true;
+        }
+
+        let done = false;
+
+        while (!done) {
+          const response = await fetch("/enrich-digikey", {
+            method: "POST",
+            headers: {
+              "Accept": "application/json"
+            }
+          });
+
+          if (!response.ok) {
+            throw new Error("Failed to enrich DigiKey data.");
+          }
+
+          const data = await response.json();
+          done = data.done === true;
+        }
+
+        window.location.href = "/review-saved";
+      } catch (error) {
+        console.error("DigiKey batch error:", error);
+        alert("Error enriching DigiKey data.");
+        hideLoadingOverlay();
+      } finally {
+        if (enrichButton) {
+          enrichButton.disabled = false;
+        }
+      }
+    }
+
+    document.addEventListener("DOMContentLoaded", () => {
+      const digikeyEnrichBtn = document.getElementById("digikeyEnrichBtn");
+
+      if (digikeyEnrichBtn) {
+        digikeyEnrichBtn.addEventListener("click", runDigikeyAutoBatches);
+      }
     });
-  }
+  </script>
 
-  [filterMpn, filterDesignator, filterPartClass, filterInstall, filterPurchase, filterIssues]
-    .forEach((element) => {
-      element.addEventListener("input", applyFilters);
-      element.addEventListener("change", applyFilters);
-    });
-</script>
-
+  <div id="loadingOverlay" style="display:none;">
+    <div class="loading-box">
+      <div class="loading-spinner"></div>
+      <div class="loading-text">Loading DigiKey data...</div>
+    </div>
+  </div>
 </body>
 </html>
