@@ -86,6 +86,39 @@ function getDesignatorList(designatorValue) {
   return expanded;
 }
 
+function getDesignatorPrefixes(designators) {
+  return [...new Set(
+    designators
+      .map((designator) => {
+        const match = String(designator || "").trim().match(/^([A-Za-z]+)/);
+        return match ? match[1].toUpperCase() : "";
+      })
+      .filter((prefix) => prefix !== "")
+  )];
+}
+
+
+function getDesignatorTypeExamples(designators) {
+  const examplesByPrefix = {};
+
+  designators.forEach((designator) => {
+    const cleanDesignator = String(designator || "").trim();
+    const match = cleanDesignator.match(/^([A-Za-z]+)/);
+
+    if (!match) return;
+
+    const prefix = match[1].toUpperCase();
+
+    if (!examplesByPrefix[prefix]) {
+      examplesByPrefix[prefix] = cleanDesignator;
+    }
+  });
+
+  return examplesByPrefix;
+}
+
+
+
 function validateRows(rows, columns) {
   // Pass 1: build a global map of designators across the whole BOM
 
@@ -131,9 +164,12 @@ rows.forEach((row) => {
     const hasNoOfLeads = String(noOfLeadsValue ?? "").trim() !== "";
     const isDoNotPlace = partClassValue === "Other DO NOT PLACE";
 
-    const qty = parseQty(qtyValue);
-    const designators = getDesignatorList(designatorValue);
-    const designatorCount = designators.length;
+     const qty = parseQty(qtyValue);
+const designators = getDesignatorList(designatorValue);
+const designatorCount = designators.length;
+const designatorTypeExamples = getDesignatorTypeExamples(designators);
+const designatorPrefixes = Object.keys(designatorTypeExamples);
+    
     const hasMpn = String(mpnValue || "").trim() !== "";
     const hasDesignators = String(designatorValue || "").trim() !== "";
     const hasQty = qty !== null;
@@ -186,6 +222,24 @@ rows.forEach((row) => {
         errorFlags.qty = true;
         errorFlags.designator = true;
       }
+
+if (designatorPrefixes.length > 1) {
+  const exampleDesignators = designatorPrefixes
+    .map((prefix) => designatorTypeExamples[prefix])
+    .filter(Boolean);
+
+  customerIssues.push({
+    type: "mixed_designator_prefixes",
+    message: `There are different designator types in the same row. Examples found: ${exampleDesignators.join(" and ")}`
+  });
+
+  errorFlags.designator = true;
+}
+
+
+
+
+
 
       if (hasMpn && !hasQty) {
         customerIssues.push({

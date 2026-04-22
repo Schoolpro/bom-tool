@@ -44,10 +44,28 @@ if (digikeyMountingType.includes("THROUGH HOLE")) {
 
 
 
-  if (strongText.includes("PCB") || strongText.includes("PCBA")) {
+   const designator = getText(row, columns.designator);
+  const libref = getText(row, columns.libref);
+
+  const pcbStrongText = `${mpn} ${libref} ${footprint}`;
+  const pcbDescriptionText = `${description} ${bomNotes} ${comments}`;
+
+  const hasStrongPcbSignal =
+    /\bPCB\b/.test(mpn) ||
+    /\bPCBA\b/.test(mpn) ||
+    /\bPCB\b/.test(libref) ||
+    /\bPCBA\b/.test(libref) ||
+    /\bPCB\b/.test(footprint) ||
+    /\bPCBA\b/.test(footprint);
+
+  const hasOnlyDescriptionPcbSignal =
+    /\bPCB\b/.test(pcbDescriptionText) ||
+    /\bPCBA\b/.test(pcbDescriptionText);
+
+  if (hasStrongPcbSignal) {
     return {
       partClass: "PCB PCB",
-      reason: "Matched PCB/PCBA rule"
+      reason: "Matched PCB/PCBA rule from MPN/LIBREF/Footprint"
     };
   }
 
@@ -141,10 +159,8 @@ if (digikeyMountingType.includes("THROUGH HOLE")) {
   if (strongText.includes("2512")) return { partClass: "SMT 2512", reason: "Matched 2512 size rule" };
   if (strongText.includes("2920")) return { partClass: "SMT 2920", reason: "Matched 2920 size rule" };
 
-  const designator = getText(row, columns.designator);
-const libref = getText(row, columns.libref);
-const footprintWeak = getText(row, columns.footprint);
-const weakText = `${designator} ${libref} ${footprintWeak}`;
+  const footprintWeak = getText(row, columns.footprint);
+  const weakText = `${designator} ${libref} ${footprintWeak}`;
 
 // Detect connector / through-hole hints (weak evidence)
 if (

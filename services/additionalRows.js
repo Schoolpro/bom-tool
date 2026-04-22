@@ -1,12 +1,20 @@
-function getText(row, columns) {
+function getStrongPcbText(row, columns) {
+  const valuesToCheck = [
+    columns.mpn ? row[columns.mpn] : "",
+    columns.libref ? row[columns.libref] : "",
+    columns.footprint ? row[columns.footprint] : "",
+    row["Part Class"] || ""
+  ];
+
+  return valuesToCheck.join(" ").toUpperCase();
+}
+
+function getWeakPcbText(row, columns) {
   const valuesToCheck = [
     columns.description ? row[columns.description] : "",
-    columns.mpn ? row[columns.mpn] : "",
-    columns.designator ? row[columns.designator] : "",
-    columns.libref ? row[columns.libref] : "",
     columns.bomNotes ? row[columns.bomNotes] : "",
     columns.comments ? row[columns.comments] : "",
-    columns.footprint ? row[columns.footprint] : ""
+    columns.designator ? row[columns.designator] : ""
   ];
 
   return valuesToCheck.join(" ").toUpperCase();
@@ -39,16 +47,33 @@ function createAdditionalRow(itemName, partClass, columns) {
 function addAdditionalRows(rows, columns) {
   const updatedRows = [...rows];
 
-  const allText = rows.map((row) => getText(row, columns));
+   const allText = rows.map((row) => {
+    const valuesToCheck = [
+      columns.description ? row[columns.description] : "",
+      columns.mpn ? row[columns.mpn] : "",
+      columns.designator ? row[columns.designator] : "",
+      columns.libref ? row[columns.libref] : "",
+      columns.bomNotes ? row[columns.bomNotes] : "",
+      columns.comments ? row[columns.comments] : "",
+      columns.footprint ? row[columns.footprint] : "",
+      row["Part Class"] || ""
+    ];
 
-  const hasPCB = allText.some((text) => text.includes("PCB") || text.includes("PCBA"));
+    return valuesToCheck.join(" ").toUpperCase();
+  });
+
+  const strongPcbTexts = rows.map((row) => getStrongPcbText(row, columns));
+
+  const hasPCB = strongPcbTexts.some((text) =>
+    text.includes("PCB") || text.includes("PCBA")
+  );
+
   const hasTopStencil = allText.some((text) => text.includes("TOP-STENCIL") || text.includes("TOP STENCIL"));
   const hasBottomStencil = allText.some((text) => text.includes("BOTTOM-STENCIL") || text.includes("BOTTOM STENCIL"));
   const hasSolderPaste = allText.some((text) => text.includes("SOLDER PASTE"));
   const hasSolderWire = allText.some((text) => text.includes("SOLDER-WIRE") || text.includes("SOLDER WIRE"));
   const hasESDBag = allText.some((text) => text.includes("ESD-BAG") || text.includes("ESD BAG"));
   const hasBoxes = allText.some((text) => text.includes("BOXES") || text.includes("BOX"));
-
   if (!hasPCB) {
     updatedRows.push(createAdditionalRow("PCB", "PCB PCB", columns));
   }
