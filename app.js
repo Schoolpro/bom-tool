@@ -241,25 +241,26 @@ app.post("/process-mapped-columns", (req, res) => {
         ? Object.keys(rowsWithDigikeyColumns[0]).filter((column) => !column.startsWith("__"))
         : [];
 
-    const priorityColumns = [
-      columns.line || "Line",
-      columns.quantity,
-      columns.mpn,
-      columns.description,
-      "Part Class",
-      "Classification Reason",
-      "No of Leads",
-      "Install",
-      "Purchase",
-      "DigiKey Photo",
-      "DigiKey Description",
-      "DigiKey Package",
-      "DigiKey Mounting",
-      "DigiKey Manufacturer",
-      "DigiKey Part Number",
-      "DigiKey MPN",
-      "DigiKey URL"
-    ].filter(Boolean);
+const priorityColumns = [
+  columns.line || "Line",
+  columns.quantity,
+  columns.mpn,
+  columns.designator,
+  columns.description,
+  "Part Class",
+  "Classification Reason",
+  "No of Leads",
+  "Install",
+  "Purchase",
+  "DigiKey Photo",
+  "DigiKey Description",
+  "DigiKey Package",
+  "DigiKey Mounting",
+  "DigiKey Manufacturer",
+  "DigiKey Part Number",
+  "DigiKey MPN",
+  "DigiKey URL"
+].filter(Boolean);
 
     const remainingColumns = originalColumns.filter(
       (column) => !priorityColumns.includes(column)
@@ -288,6 +289,12 @@ app.post("/process-mapped-columns", (req, res) => {
 app.post("/save-review", (req, res) => {
   try {
     const body = req.body;
+
+console.log("DELETE FIELDS:", Object.keys(body).filter((key) => key.startsWith("delete_")));
+console.log("DELETED TRUE:", Object.keys(body).filter((key) => key.startsWith("delete_") && body[key] === "true"));
+
+
+
     const groupedRows = {};
 
     Object.keys(body).forEach((fieldName) => {
@@ -360,24 +367,41 @@ app.post("/save-review", (req, res) => {
       }
     });
 
-    const savedRows = Object.keys(groupedRows)
-      .sort((a, b) => Number(a) - Number(b))
-      .map((rowIndex) => {
-        const row = groupedRows[rowIndex];
+   const deletedRowIndexes = new Set(
+  Object.keys(body)
+    .filter((fieldName) => fieldName.startsWith("delete_") && body[fieldName] === "true")
+    .map((fieldName) => fieldName.split("_")[1])
+);
 
-        if (row["Part Class"] === "Other DO NOT PLACE") {
-          row["Install"] = false;
-          row["Purchase"] = false;
+const savedRows = Object.keys(groupedRows)
+  .filter((rowIndex) => !deletedRowIndexes.has(rowIndex))
+  .sort((a, b) => Number(a) - Number(b))
+  .map((rowIndex) => {
+    const row = groupedRows[rowIndex];
 
-          if ("Quantity" in row) {
-            row["Quantity"] = 0;
-          } else {
-            row["Quantity"] = 0;
-          }
-        }
+    if (row["Part Class"] === "Other DO NOT PLACE") {
+      row["Install"] = false;
+      row["Purchase"] = false;
+      row["Quantity"] = 0;
+    }
 
-        return row;
-      });
+    return row;
+  });
+
+const lineColumnName = "Line";
+const lineMap = new Map();
+let nextLineNumber = 1;
+
+savedRows.forEach((row) => {
+  const oldLine = String(row[lineColumnName] || "").trim();
+
+  if (!lineMap.has(oldLine)) {
+    lineMap.set(oldLine, nextLineNumber);
+    nextLineNumber += 1;
+  }
+
+  row[lineColumnName] = lineMap.get(oldLine);
+});
 
     const columns = mapColumns(savedRows);
     const { validatedRows, reportLines } = validateRows(savedRows, columns);
@@ -388,16 +412,17 @@ app.post("/save-review", (req, res) => {
         : [];
 
     const priorityColumns = [
-      columns.line || "Line",
-      columns.quantity,
-      columns.mpn,
-      columns.description,
-      "Part Class",
-      "Classification Reason",
-      "No of Leads",
-      "Install",
-      "Purchase"
-    ].filter(Boolean);
+  columns.line || "Line",
+  columns.quantity,
+  columns.mpn,
+  columns.designator,
+  columns.description,
+  "Part Class",
+  "Classification Reason",
+  "No of Leads",
+  "Install",
+  "Purchase"
+].filter(Boolean);
 
     const remainingColumns = originalColumns.filter(
       (column) =>
@@ -465,24 +490,25 @@ app.get("/review-saved", (req, res) => {
         : [];
 
     const priorityColumns = [
-      columns.line || "Line",
-      columns.quantity,
-      columns.mpn,
-      columns.description,
-      "Part Class",
-      "Classification Reason",
-      "No of Leads",
-      "Install",
-      "Purchase",
-      "DigiKey Photo",
-      "DigiKey Description",
-      "DigiKey Package",
-      "DigiKey Mounting",
-      "DigiKey Manufacturer",
-      "DigiKey Part Number",
-      "DigiKey MPN",
-      "DigiKey URL"
-    ].filter(Boolean);
+  columns.line || "Line",
+  columns.quantity,
+  columns.mpn,
+  columns.designator,
+  columns.description,
+  "Part Class",
+  "Classification Reason",
+  "No of Leads",
+  "Install",
+  "Purchase",
+  "DigiKey Photo",
+  "DigiKey Description",
+  "DigiKey Package",
+  "DigiKey Mounting",
+  "DigiKey Manufacturer",
+  "DigiKey Part Number",
+  "DigiKey MPN",
+  "DigiKey URL"
+].filter(Boolean);
 
     const remainingColumns = originalColumns.filter(
       (column) => !priorityColumns.includes(column)
@@ -649,24 +675,25 @@ app.post("/enrich-digikey", async (req, res) => {
         : []
 
     const priorityColumns = [
-      columns.line || "Line",
-      columns.quantity,
-      columns.mpn,
-      columns.description,
-      "Part Class",
-      "Classification Reason",
-      "No of Leads",
-      "Install",
-      "Purchase",
-      "DigiKey Photo",
-      "DigiKey Description",
-      "DigiKey Package",
-      "DigiKey Mounting",
-      "DigiKey Manufacturer",
-      "DigiKey Part Number",
-      "DigiKey MPN",
-      "DigiKey URL"
-    ].filter(Boolean)
+  columns.line || "Line",
+  columns.quantity,
+  columns.mpn,
+  columns.designator,
+  columns.description,
+  "Part Class",
+  "Classification Reason",
+  "No of Leads",
+  "Install",
+  "Purchase",
+  "DigiKey Photo",
+  "DigiKey Description",
+  "DigiKey Package",
+  "DigiKey Mounting",
+  "DigiKey Manufacturer",
+  "DigiKey Part Number",
+  "DigiKey MPN",
+  "DigiKey URL"
+].filter(Boolean);
 
     const remainingColumns = originalColumns.filter(
       (column) => !priorityColumns.includes(column)

@@ -1,1170 +1,242 @@
 [
   {
-    "Line": "1",
+    "Description": "Batt Lith 3V 3.4MAH Coin 6.8MM",
+    "Designator": "BATT1",
     "Quantity": "1",
-    "MPN": "1812GC102KAT1A",
-    "Description": "CAP CER 1000PF 2KV X7R 1812",
-    "Part Class": "SMT 1812",
-    "Classification Reason": "Matched 1812 size rule",
-    "No of Leads": "",
+    "MPN": "ML614-TZ21",
+    "Line": 1,
+    "Part Class": "Review",
+    "Classification Reason": "No matching rule found",
     "Install": true,
     "Purchase": true,
-    "DigiKey Photo": "",
-    "DigiKey Description": "",
-    "DigiKey Package": "",
-    "DigiKey Mounting": "",
-    "DigiKey Manufacturer": "",
-    "DigiKey Part Number": "",
-    "DigiKey MPN": "",
-    "DigiKey URL": "",
+    "No of Leads": "",
+    "Validation Notes": "Part Class needs review",
+    "__customerIssues": [],
+    "__errorFlags": {
+      "mpn": false,
+      "qty": false,
+      "designator": false,
+      "leads": false
+    },
+    "__digikey": {
+      "digikeyPartNumber": "SY152-ND",
+      "manufacturerPartNumber": "ML614-TZ21",
+      "manufacturer": "FDK America, Inc.",
+      "description": "BATT LITHIUM 3V 3.4MAH COIN",
+      "packageType": "Tray",
+      "mountingType": "",
+      "quantityAvailable": 5832,
+      "unitPrice": 2.49,
+      "productUrl": "https://www.digikey.com/en/products/detail/fdk-america-inc/ML614-TZ21/1929229",
+      "photoUrl": "https://mm.digikey.com/Volume0/opasdata/d220001/medias/images/399/ML614-TZ21.jpg",
+      "parameters": [
+        {
+          "ParameterId": 412,
+          "ParameterText": "Battery Chemistry",
+          "ParameterType": "String",
+          "ValueId": "365295",
+          "ValueText": "Lithium"
+        },
+        {
+          "ParameterId": 32,
+          "ParameterText": "Battery Cell Size",
+          "ParameterType": "String",
+          "ValueId": "332118",
+          "ValueText": "Coin, 6.8mm"
+        },
+        {
+          "ParameterId": 2079,
+          "ParameterText": "Voltage - Rated",
+          "ParameterType": "UnitOfMeasure",
+          "ValueId": "3 V",
+          "ValueText": "3 V"
+        },
+        {
+          "ParameterId": 33,
+          "ParameterText": "Capacity",
+          "ParameterType": "String",
+          "ValueId": "175018",
+          "ValueText": "3.4mAh"
+        },
+        {
+          "ParameterId": 46,
+          "ParameterText": "Size / Dimension",
+          "ParameterType": "String",
+          "ValueId": "16849",
+          "ValueText": "0.27\" Dia x 0.06\" H (6.8mm x 1.4mm)"
+        },
+        {
+          "ParameterId": 258,
+          "ParameterText": "Termination Style",
+          "ParameterType": "String",
+          "ValueId": "404185",
+          "ValueText": "SMD (SMT) Tab"
+        }
+      ]
+    }
+  },
+  {
+    "Description": "CAP CER 10UF 25V X5R 0805",
+    "Designator": "C1, C2, C4, C13, C15, C16, C19, C20, C21, C22, C23, C24, C25, C27, C28, C29, C41, C45, C50",
+    "Quantity": "19",
+    "MPN": "08053D106MAT2A",
+    "Line": 2,
+    "Part Class": "SMT 0805",
+    "Classification Reason": "Matched 0805 size rule",
+    "Install": true,
+    "Purchase": true,
+    "No of Leads": "",
     "Validation Notes": "",
-    "Designator": "C1, R2, R35",
-    "Comments": "1000pF, 2kV, X7R, 1812, 1812GC102KAT1A",
-    "Manufacturer": "KYOCERA AVX",
-    "Footprint": "1812",
-    "LIBREF": "CAPACITOR_1812",
+    "__customerIssues": [],
+    "__errorFlags": {
+      "mpn": false,
+      "qty": false,
+      "designator": false,
+      "leads": false
+    },
+    "__digikey": {
+      "digikeyPartNumber": "478-KGM21AR51E106MUTR-ND",
+      "manufacturerPartNumber": "KGM21AR51E106MU",
+      "manufacturer": "KYOCERA AVX",
+      "description": "CAP CER 10UF 25V X5R 0805",
+      "packageType": "Tape & Reel (TR)",
+      "mountingType": "Surface Mount, MLCC",
+      "quantityAvailable": 11215,
+      "unitPrice": 0.55,
+      "productUrl": "https://www.digikey.com/en/products/detail/kyocera-avx/KGM21AR51E106MU/3081134",
+      "photoUrl": "https://mm.digikey.com/Volume0/opasdata/d220001/medias/images/924/0805-%282012-Metric%29-0%2C94mm.jpg",
+      "parameters": [
+        {
+          "ParameterId": 2049,
+          "ParameterText": "Capacitance",
+          "ParameterType": "UnitOfMeasure",
+          "ValueId": "10 µF",
+          "ValueText": "10 µF"
+        },
+        {
+          "ParameterId": 3,
+          "ParameterText": "Tolerance",
+          "ParameterType": "String",
+          "ValueId": "1900",
+          "ValueText": "±20%"
+        },
+        {
+          "ParameterId": 14,
+          "ParameterText": "Voltage - Rated",
+          "ParameterType": "String",
+          "ValueId": "159247",
+          "ValueText": "25V"
+        },
+        {
+          "ParameterId": 17,
+          "ParameterText": "Temperature Coefficient",
+          "ParameterType": "String",
+          "ValueId": "422407",
+          "ValueText": "X5R"
+        },
+        {
+          "ParameterId": 252,
+          "ParameterText": "Operating Temperature",
+          "ParameterType": "String",
+          "ValueId": "243000",
+          "ValueText": "-55°C ~ 85°C"
+        },
+        {
+          "ParameterId": 5,
+          "ParameterText": "Features",
+          "ParameterType": "String",
+          "ValueId": "1",
+          "ValueText": "-"
+        },
+        {
+          "ParameterId": 707,
+          "ParameterText": "Ratings",
+          "ParameterType": "String",
+          "ValueId": "1",
+          "ValueText": "-"
+        },
+        {
+          "ParameterId": 405,
+          "ParameterText": "Applications",
+          "ParameterType": "String",
+          "ValueId": "350483",
+          "ValueText": "General Purpose"
+        },
+        {
+          "ParameterId": 1531,
+          "ParameterText": "Failure Rate",
+          "ParameterType": "String",
+          "ValueId": "1",
+          "ValueText": "-"
+        },
+        {
+          "ParameterId": 69,
+          "ParameterText": "Mounting Type",
+          "ParameterType": "String",
+          "ValueId": "409416",
+          "ValueText": "Surface Mount, MLCC"
+        },
+        {
+          "ParameterId": 16,
+          "ParameterText": "Package / Case",
+          "ParameterType": "String",
+          "ValueId": "39329",
+          "ValueText": "0805 (2012 Metric)"
+        },
+        {
+          "ParameterId": 46,
+          "ParameterText": "Size / Dimension",
+          "ParameterType": "String",
+          "ValueId": "8571",
+          "ValueText": "0.079\" L x 0.049\" W (2.01mm x 1.25mm)"
+        },
+        {
+          "ParameterId": 1500,
+          "ParameterText": "Height - Seated (Max)",
+          "ParameterType": "String",
+          "ValueId": "1",
+          "ValueText": "-"
+        },
+        {
+          "ParameterId": 1501,
+          "ParameterText": "Thickness (Max)",
+          "ParameterType": "String",
+          "ValueId": "7335",
+          "ValueText": "0.057\" (1.45mm)"
+        },
+        {
+          "ParameterId": 508,
+          "ParameterText": "Lead Spacing",
+          "ParameterType": "String",
+          "ValueId": "1",
+          "ValueText": "-"
+        },
+        {
+          "ParameterId": 4,
+          "ParameterText": "Lead Style",
+          "ParameterType": "String",
+          "ValueId": "1",
+          "ValueText": "-"
+        }
+      ]
+    }
+  },
+  {
+    "Description": "CAP CER 0.1UF 50V X7R 0603",
+    "Designator": "C3, C5, C6, C7, C8, C9, C10, C11, C12, C14, C17, C18, C26, C30, C31, C32, C33, C35, C36, C44, C47, C48, C49, R7, R8, R9, R10, R11, R12, R13, R14, R15, R16, R17, R20, R21, R22, R23, R24, R25, R27, R28, R29, R30, R31, R32, R38, U3, U8, Y1, Y2",
+    "Quantity": "51",
+    "MPN": "CL10B104KB8NFNC",
+    "Line": 3,
+    "Part Class": "SMT 0603",
+    "Classification Reason": "Matched 0603 size rule",
+    "Install": true,
+    "Purchase": true,
+    "No of Leads": "",
+    "Validation Notes": "",
     "__customerIssues": [
-      {
-        "type": "qty_designator_mismatch",
-        "message": "Quantity is 1, but 3 designators were found: C1, R2, R35"
-      },
       {
         "type": "mixed_designator_prefixes",
-        "message": "There are different designator types in the same row. Examples found: C1 and R2"
-      },
-      {
-        "type": "duplicate_designators",
-        "message": "Duplicate designators found in BOM: R2"
-      }
-    ],
-    "__errorFlags": {
-      "mpn": false,
-      "qty": true,
-      "designator": true,
-      "leads": false
-    }
-  },
-  {
-    "Line": "2",
-    "Quantity": "1",
-    "MPN": "NZ04005B0000G",
-    "Description": "NZ 10.0 4P GREEN WITHOUT JUMPER",
-    "Part Class": "Review",
-    "Classification Reason": "Connector / Through-hole hint detected from designator/footprint; confirm manually",
-    "No of Leads": "",
-    "Install": true,
-    "Purchase": true,
-    "DigiKey Photo": "",
-    "DigiKey Description": "",
-    "DigiKey Package": "",
-    "DigiKey Mounting": "",
-    "DigiKey Manufacturer": "",
-    "DigiKey Part Number": "",
-    "DigiKey MPN": "",
-    "DigiKey URL": "",
-    "Validation Notes": "Part Class needs review",
-    "Designator": "CN_1",
-    "Comments": "NZ04005B0000G",
-    "Manufacturer": "AMPHENOL",
-    "Footprint": "CONN_1X4_NZ04005B0000G",
-    "LIBREF": "CONN_MCV_1X4_NZ04005B0000G",
-    "__customerIssues": [],
-    "__errorFlags": {
-      "mpn": false,
-      "qty": false,
-      "designator": false,
-      "leads": false
-    }
-  },
-  {
-    "Line": "3",
-    "Quantity": "1",
-    "MPN": "1720482",
-    "Description": "TERM BLOCK HDR 4POS 7.62MM",
-    "Part Class": "Review",
-    "Classification Reason": "Connector / Through-hole hint detected from designator/footprint; confirm manually",
-    "No of Leads": "",
-    "Install": true,
-    "Purchase": true,
-    "DigiKey Photo": "",
-    "DigiKey Description": "",
-    "DigiKey Package": "",
-    "DigiKey Mounting": "",
-    "DigiKey Manufacturer": "",
-    "DigiKey Part Number": "",
-    "DigiKey MPN": "",
-    "DigiKey URL": "",
-    "Validation Notes": "Part Class needs review",
-    "Designator": "CN_2",
-    "Comments": "1720482 or 0397691004",
-    "Manufacturer": "PHOENIX CONTACT OR MOLEX",
-    "Footprint": "CONN_1X4_1720482",
-    "LIBREF": "CONN_MCV_1X4_1720482",
-    "__customerIssues": [],
-    "__errorFlags": {
-      "mpn": false,
-      "qty": false,
-      "designator": false,
-      "leads": false
-    }
-  },
-  {
-    "Line": "3",
-    "Quantity": "1",
-    "MPN": "0397691004",
-    "Description": "TERM BLOCK HDR 4POS 7.62MM",
-    "Part Class": "Review",
-    "Classification Reason": "Connector / Through-hole hint detected from designator/footprint; confirm manually",
-    "No of Leads": "",
-    "Install": true,
-    "Purchase": true,
-    "DigiKey Photo": "",
-    "DigiKey Description": "",
-    "DigiKey Package": "",
-    "DigiKey Mounting": "",
-    "DigiKey Manufacturer": "",
-    "DigiKey Part Number": "",
-    "DigiKey MPN": "",
-    "DigiKey URL": "",
-    "Validation Notes": "Part Class needs review",
-    "Designator": "CN_2",
-    "Comments": "1720482 or 0397691004",
-    "Manufacturer": "PHOENIX CONTACT OR MOLEX",
-    "Footprint": "CONN_1X4_1720482",
-    "LIBREF": "CONN_MCV_1X4_1720482",
-    "__customerIssues": [],
-    "__errorFlags": {
-      "mpn": false,
-      "qty": false,
-      "designator": false,
-      "leads": false
-    }
-  },
-  {
-    "Line": "4",
-    "Quantity": "3",
-    "MPN": "1720479",
-    "Description": "TERM BLOCK HDR 3POS 7.62MM",
-    "Part Class": "Review",
-    "Classification Reason": "Connector / Through-hole hint detected from designator/footprint; confirm manually",
-    "No of Leads": "",
-    "Install": true,
-    "Purchase": true,
-    "DigiKey Photo": "",
-    "DigiKey Description": "",
-    "DigiKey Package": "",
-    "DigiKey Mounting": "",
-    "DigiKey Manufacturer": "",
-    "DigiKey Part Number": "",
-    "DigiKey MPN": "",
-    "DigiKey URL": "",
-    "Validation Notes": "Part Class needs review",
-    "Designator": "CN_3, CN_4, CN_5",
-    "Comments": "1720479 or 0397691003",
-    "Manufacturer": "PHOENIX CONTACT OR MOLEX",
-    "Footprint": "CONN_1X3_1720479",
-    "LIBREF": "CONN_MCV_1X3_1720479",
-    "__customerIssues": [],
-    "__errorFlags": {
-      "mpn": false,
-      "qty": false,
-      "designator": false,
-      "leads": false
-    }
-  },
-  {
-    "Line": "4",
-    "Quantity": "3",
-    "MPN": "0397691003",
-    "Description": "TERM BLOCK HDR 3POS 7.62MM",
-    "Part Class": "Review",
-    "Classification Reason": "Connector / Through-hole hint detected from designator/footprint; confirm manually",
-    "No of Leads": "",
-    "Install": true,
-    "Purchase": true,
-    "DigiKey Photo": "",
-    "DigiKey Description": "",
-    "DigiKey Package": "",
-    "DigiKey Mounting": "",
-    "DigiKey Manufacturer": "",
-    "DigiKey Part Number": "",
-    "DigiKey MPN": "",
-    "DigiKey URL": "",
-    "Validation Notes": "Part Class needs review",
-    "Designator": "CN_3, CN_4, CN_5",
-    "Comments": "1720479 or 0397691003",
-    "Manufacturer": "PHOENIX CONTACT OR MOLEX",
-    "Footprint": "CONN_1X3_1720479",
-    "LIBREF": "CONN_MCV_1X3_1720479",
-    "__customerIssues": [],
-    "__errorFlags": {
-      "mpn": false,
-      "qty": false,
-      "designator": false,
-      "leads": false
-    }
-  },
-  {
-    "Line": "5",
-    "Quantity": "1",
-    "MPN": "1786404",
-    "Description": "TERM BLOCK HDR 2POS 5.08MM",
-    "Part Class": "Review",
-    "Classification Reason": "Connector / Through-hole hint detected from designator/footprint; confirm manually",
-    "No of Leads": "",
-    "Install": true,
-    "Purchase": true,
-    "DigiKey Photo": "",
-    "DigiKey Description": "",
-    "DigiKey Package": "",
-    "DigiKey Mounting": "",
-    "DigiKey Manufacturer": "",
-    "DigiKey Part Number": "",
-    "DigiKey MPN": "",
-    "DigiKey URL": "",
-    "Validation Notes": "Part Class needs review",
-    "Designator": "CN_6",
-    "Comments": "1786404 or 0397340002",
-    "Manufacturer": "PHOENIX CONTACT OR MOLEX",
-    "Footprint": "CONN_1X2_1786404",
-    "LIBREF": "CONN_MCV_1X2_1786404",
-    "__customerIssues": [],
-    "__errorFlags": {
-      "mpn": false,
-      "qty": false,
-      "designator": false,
-      "leads": false
-    }
-  },
-  {
-    "Line": "5",
-    "Quantity": "1",
-    "MPN": "0397340002",
-    "Description": "TERM BLOCK HDR 2POS 5.08MM",
-    "Part Class": "Review",
-    "Classification Reason": "Connector / Through-hole hint detected from designator/footprint; confirm manually",
-    "No of Leads": "",
-    "Install": true,
-    "Purchase": true,
-    "DigiKey Photo": "",
-    "DigiKey Description": "",
-    "DigiKey Package": "",
-    "DigiKey Mounting": "",
-    "DigiKey Manufacturer": "",
-    "DigiKey Part Number": "",
-    "DigiKey MPN": "",
-    "DigiKey URL": "",
-    "Validation Notes": "Part Class needs review",
-    "Designator": "CN_6",
-    "Comments": "1786404 or 0397340002",
-    "Manufacturer": "PHOENIX CONTACT OR MOLEX",
-    "Footprint": "CONN_1X2_1786404",
-    "LIBREF": "CONN_MCV_1X2_1786404",
-    "__customerIssues": [],
-    "__errorFlags": {
-      "mpn": false,
-      "qty": false,
-      "designator": false,
-      "leads": false
-    }
-  },
-  {
-    "Line": "6",
-    "Quantity": "1",
-    "MPN": "0397340003",
-    "Description": "TERM BLOCK HDR 3POS 5.08MM",
-    "Part Class": "Review",
-    "Classification Reason": "Connector / Through-hole hint detected from designator/footprint; confirm manually",
-    "No of Leads": "",
-    "Install": true,
-    "Purchase": true,
-    "DigiKey Photo": "",
-    "DigiKey Description": "",
-    "DigiKey Package": "",
-    "DigiKey Mounting": "",
-    "DigiKey Manufacturer": "",
-    "DigiKey Part Number": "",
-    "DigiKey MPN": "",
-    "DigiKey URL": "",
-    "Validation Notes": "Part Class needs review",
-    "Designator": "CN_7",
-    "Comments": "0397340003",
-    "Manufacturer": "MOLEX",
-    "Footprint": "CONN_1X3_1786417_OR_ 0397340003",
-    "LIBREF": "CONN_MCV_1X3_1786417_OR_0397340003",
-    "__customerIssues": [],
-    "__errorFlags": {
-      "mpn": false,
-      "qty": false,
-      "designator": false,
-      "leads": false
-    }
-  },
-  {
-    "Line": "7",
-    "Quantity": "1",
-    "MPN": "3020-20-0200-00",
-    "Description": "Connector Header Through Hole, Right Angle 20 position 0.100\" (2.54mm)",
-    "Part Class": "Review",
-    "Classification Reason": "Connector / Through-hole hint detected from designator/footprint; confirm manually",
-    "No of Leads": "",
-    "Install": true,
-    "Purchase": true,
-    "DigiKey Photo": "",
-    "DigiKey Description": "",
-    "DigiKey Package": "",
-    "DigiKey Mounting": "",
-    "DigiKey Manufacturer": "",
-    "DigiKey Part Number": "",
-    "DigiKey MPN": "",
-    "DigiKey URL": "",
-    "Validation Notes": "Part Class needs review",
-    "Designator": "CN_8",
-    "Comments": "3020-20-0200-00",
-    "Manufacturer": "CNC-TECH",
-    "Footprint": "CONN_2X10_100MIL-04-RA",
-    "LIBREF": "CONN_2X10_100MIL_MALE_3-RA",
-    "__customerIssues": [],
-    "__errorFlags": {
-      "mpn": false,
-      "qty": false,
-      "designator": false,
-      "leads": false
-    }
-  },
-  {
-    "Line": "8",
-    "Quantity": "1",
-    "MPN": "KE123151A00AG",
-    "Description": "TERM BLOCK HDR 12POS 3.81MM",
-    "Part Class": "Review",
-    "Classification Reason": "Connector / Through-hole hint detected from designator/footprint; confirm manually",
-    "No of Leads": "",
-    "Install": true,
-    "Purchase": true,
-    "DigiKey Photo": "",
-    "DigiKey Description": "",
-    "DigiKey Package": "",
-    "DigiKey Mounting": "",
-    "DigiKey Manufacturer": "",
-    "DigiKey Part Number": "",
-    "DigiKey MPN": "",
-    "DigiKey URL": "",
-    "Validation Notes": "Part Class needs review",
-    "Designator": "CN_9",
-    "Comments": "KE123151A00AG",
-    "Manufacturer": "AMPHENOL",
-    "Footprint": "CONN_2X6_KE123151A00AG",
-    "LIBREF": "CONN_2X6_KE123151A00AG",
-    "__customerIssues": [],
-    "__errorFlags": {
-      "mpn": false,
-      "qty": false,
-      "designator": false,
-      "leads": false
-    }
-  },
-  {
-    "Line": "9",
-    "Quantity": "1",
-    "MPN": "1757268",
-    "Description": "TERM BLOCK HDR 4POS 5.08MM",
-    "Part Class": "Review",
-    "Classification Reason": "Connector / Through-hole hint detected from designator/footprint; confirm manually",
-    "No of Leads": "",
-    "Install": true,
-    "Purchase": true,
-    "DigiKey Photo": "",
-    "DigiKey Description": "",
-    "DigiKey Package": "",
-    "DigiKey Mounting": "",
-    "DigiKey Manufacturer": "",
-    "DigiKey Part Number": "",
-    "DigiKey MPN": "",
-    "DigiKey URL": "",
-    "Validation Notes": "Part Class needs review",
-    "Designator": "CN_10",
-    "Comments": "1757268 or OQ0454510000G",
-    "Manufacturer": "PHOENIX CONTACT OR AMPHENOL",
-    "Footprint": "CONN_1X4_1757268",
-    "LIBREF": "CONN_MSTBA_1X4_1757268",
-    "__customerIssues": [],
-    "__errorFlags": {
-      "mpn": false,
-      "qty": false,
-      "designator": false,
-      "leads": false
-    }
-  },
-  {
-    "Line": "9",
-    "Quantity": "1",
-    "MPN": "OQ0454510000G",
-    "Description": "TERM BLOCK HDR 4POS 5.08MM",
-    "Part Class": "Review",
-    "Classification Reason": "Connector / Through-hole hint detected from designator/footprint; confirm manually",
-    "No of Leads": "",
-    "Install": true,
-    "Purchase": true,
-    "DigiKey Photo": "",
-    "DigiKey Description": "",
-    "DigiKey Package": "",
-    "DigiKey Mounting": "",
-    "DigiKey Manufacturer": "",
-    "DigiKey Part Number": "",
-    "DigiKey MPN": "",
-    "DigiKey URL": "",
-    "Validation Notes": "Part Class needs review",
-    "Designator": "CN_10",
-    "Comments": "1757268 or OQ0454510000G",
-    "Manufacturer": "PHOENIX CONTACT OR AMPHENOL",
-    "Footprint": "CONN_1X4_1757268",
-    "LIBREF": "CONN_MSTBA_1X4_1757268",
-    "__customerIssues": [],
-    "__errorFlags": {
-      "mpn": false,
-      "qty": false,
-      "designator": false,
-      "leads": false
-    }
-  },
-  {
-    "Line": "10",
-    "Quantity": "1",
-    "MPN": "KE043151A000G",
-    "Description": "TERM BLOCK HDR 4POS 3.81MM",
-    "Part Class": "Review",
-    "Classification Reason": "Connector / Through-hole hint detected from designator/footprint; confirm manually",
-    "No of Leads": "",
-    "Install": true,
-    "Purchase": true,
-    "DigiKey Photo": "",
-    "DigiKey Description": "",
-    "DigiKey Package": "",
-    "DigiKey Mounting": "",
-    "DigiKey Manufacturer": "",
-    "DigiKey Part Number": "",
-    "DigiKey MPN": "",
-    "DigiKey URL": "",
-    "Validation Notes": "Part Class needs review",
-    "Designator": "CN_11",
-    "Comments": "KE043151A000G",
-    "Manufacturer": "AMPHENOL",
-    "Footprint": "CONN_2x2_KE043151A000G",
-    "LIBREF": "CONN_2X2_KE043151A000G",
-    "__customerIssues": [],
-    "__errorFlags": {
-      "mpn": false,
-      "qty": false,
-      "designator": false,
-      "leads": false
-    }
-  },
-  {
-    "Line": "11",
-    "Quantity": "1",
-    "MPN": "1757242",
-    "Description": "TERM BLOCK HDR 2POS 5.08MM",
-    "Part Class": "Review",
-    "Classification Reason": "Connector / Through-hole hint detected from designator/footprint; confirm manually",
-    "No of Leads": "",
-    "Install": true,
-    "Purchase": true,
-    "DigiKey Photo": "",
-    "DigiKey Description": "",
-    "DigiKey Package": "",
-    "DigiKey Mounting": "",
-    "DigiKey Manufacturer": "",
-    "DigiKey Part Number": "",
-    "DigiKey MPN": "",
-    "DigiKey URL": "",
-    "Validation Notes": "Part Class needs review",
-    "Designator": "CN_12",
-    "Comments": "1757242 or OQ0254510000G",
-    "Manufacturer": "PHOENIX CONTACT OR AMPHENOL",
-    "Footprint": "CONN_1X2_1757242",
-    "LIBREF": "CONN_1X2_1757242",
-    "__customerIssues": [],
-    "__errorFlags": {
-      "mpn": false,
-      "qty": false,
-      "designator": false,
-      "leads": false
-    }
-  },
-  {
-    "Line": "11",
-    "Quantity": "1",
-    "MPN": "OQ0254510000G",
-    "Description": "TERM BLOCK HDR 2POS 5.08MM",
-    "Part Class": "Review",
-    "Classification Reason": "Connector / Through-hole hint detected from designator/footprint; confirm manually",
-    "No of Leads": "",
-    "Install": true,
-    "Purchase": true,
-    "DigiKey Photo": "",
-    "DigiKey Description": "",
-    "DigiKey Package": "",
-    "DigiKey Mounting": "",
-    "DigiKey Manufacturer": "",
-    "DigiKey Part Number": "",
-    "DigiKey MPN": "",
-    "DigiKey URL": "",
-    "Validation Notes": "Part Class needs review",
-    "Designator": "CN_12",
-    "Comments": "1757242 or OQ0254510000G",
-    "Manufacturer": "PHOENIX CONTACT OR AMPHENOL",
-    "Footprint": "CONN_1X2_1757242",
-    "LIBREF": "CONN_1X2_1757242",
-    "__customerIssues": [],
-    "__errorFlags": {
-      "mpn": false,
-      "qty": false,
-      "designator": false,
-      "leads": false
-    }
-  },
-  {
-    "Line": "12",
-    "Quantity": "1",
-    "MPN": "1803277",
-    "Description": "TERM BLOCK HDR 2POS 90DEG 3.81MM",
-    "Part Class": "Review",
-    "Classification Reason": "Connector / Through-hole hint detected from designator/footprint; confirm manually",
-    "No of Leads": "",
-    "Install": true,
-    "Purchase": true,
-    "DigiKey Photo": "",
-    "DigiKey Description": "",
-    "DigiKey Package": "",
-    "DigiKey Mounting": "",
-    "DigiKey Manufacturer": "",
-    "DigiKey Part Number": "",
-    "DigiKey MPN": "",
-    "DigiKey URL": "",
-    "Validation Notes": "Part Class needs review",
-    "Designator": "CN_13",
-    "Comments": "1803277 or OQ0232510000G",
-    "Manufacturer": "PHOENIX CONTACT OR AMPHENOL",
-    "Footprint": "CONN_1X2_1803277",
-    "LIBREF": "CONN_COMBICON_MC_THREADED_1X2",
-    "__customerIssues": [],
-    "__errorFlags": {
-      "mpn": false,
-      "qty": false,
-      "designator": false,
-      "leads": false
-    }
-  },
-  {
-    "Line": "12",
-    "Quantity": "1",
-    "MPN": "OQ0232510000G",
-    "Description": "TERM BLOCK HDR 2POS 90DEG 3.81MM",
-    "Part Class": "Review",
-    "Classification Reason": "Connector / Through-hole hint detected from designator/footprint; confirm manually",
-    "No of Leads": "",
-    "Install": true,
-    "Purchase": true,
-    "DigiKey Photo": "",
-    "DigiKey Description": "",
-    "DigiKey Package": "",
-    "DigiKey Mounting": "",
-    "DigiKey Manufacturer": "",
-    "DigiKey Part Number": "",
-    "DigiKey MPN": "",
-    "DigiKey URL": "",
-    "Validation Notes": "Part Class needs review",
-    "Designator": "CN_13",
-    "Comments": "1803277 or OQ0232510000G",
-    "Manufacturer": "PHOENIX CONTACT OR AMPHENOL",
-    "Footprint": "CONN_1X2_1803277",
-    "LIBREF": "CONN_COMBICON_MC_THREADED_1X2",
-    "__customerIssues": [],
-    "__errorFlags": {
-      "mpn": false,
-      "qty": false,
-      "designator": false,
-      "leads": false
-    }
-  },
-  {
-    "Line": "13",
-    "Quantity": "1",
-    "MPN": "1803277",
-    "Description": "TERM BLOCK HDR 2POS 90DEG 3.81MM",
-    "Part Class": "Review",
-    "Classification Reason": "Connector / Through-hole hint detected from designator/footprint; confirm manually",
-    "No of Leads": "",
-    "Install": true,
-    "Purchase": true,
-    "DigiKey Photo": "",
-    "DigiKey Description": "",
-    "DigiKey Package": "",
-    "DigiKey Mounting": "",
-    "DigiKey Manufacturer": "",
-    "DigiKey Part Number": "",
-    "DigiKey MPN": "",
-    "DigiKey URL": "",
-    "Validation Notes": "Part Class needs review",
-    "Designator": "CN_14",
-    "Comments": "1803277 or OQ0232510000G",
-    "Manufacturer": "PHOENIX CONTACT OR AMPHENOL",
-    "Footprint": "CONN_1X2_1803277",
-    "LIBREF": "CONN_COMBICON_MC_THREADED_1X2",
-    "__customerIssues": [],
-    "__errorFlags": {
-      "mpn": false,
-      "qty": false,
-      "designator": false,
-      "leads": false
-    }
-  },
-  {
-    "Line": "13",
-    "Quantity": "1",
-    "MPN": "OQ0232510000G",
-    "Description": "TERM BLOCK HDR 2POS 90DEG 3.81MM",
-    "Part Class": "Review",
-    "Classification Reason": "Connector / Through-hole hint detected from designator/footprint; confirm manually",
-    "No of Leads": "",
-    "Install": true,
-    "Purchase": true,
-    "DigiKey Photo": "",
-    "DigiKey Description": "",
-    "DigiKey Package": "",
-    "DigiKey Mounting": "",
-    "DigiKey Manufacturer": "",
-    "DigiKey Part Number": "",
-    "DigiKey MPN": "",
-    "DigiKey URL": "",
-    "Validation Notes": "Part Class needs review",
-    "Designator": "CN_14",
-    "Comments": "1803277 or OQ0232510000G",
-    "Manufacturer": "PHOENIX CONTACT OR AMPHENOL",
-    "Footprint": "CONN_1X2_1803277",
-    "LIBREF": "CONN_COMBICON_MC_THREADED_1X2",
-    "__customerIssues": [],
-    "__errorFlags": {
-      "mpn": false,
-      "qty": false,
-      "designator": false,
-      "leads": false
-    }
-  },
-  {
-    "Line": "14",
-    "Quantity": "1",
-    "MPN": "1803277",
-    "Description": "TERM BLOCK HDR 2POS 90DEG 3.81MM",
-    "Part Class": "Review",
-    "Classification Reason": "Connector / Through-hole hint detected from designator/footprint; confirm manually",
-    "No of Leads": "",
-    "Install": true,
-    "Purchase": true,
-    "DigiKey Photo": "",
-    "DigiKey Description": "",
-    "DigiKey Package": "",
-    "DigiKey Mounting": "",
-    "DigiKey Manufacturer": "",
-    "DigiKey Part Number": "",
-    "DigiKey MPN": "",
-    "DigiKey URL": "",
-    "Validation Notes": "Part Class needs review",
-    "Designator": "CN_15",
-    "Comments": "1803277 or OQ0232510000G",
-    "Manufacturer": "PHOENIX CONTACT OR AMPHENOL",
-    "Footprint": "CONN_1X2_1803277",
-    "LIBREF": "CONN_COMBICON_MC_THREADED_1X2",
-    "__customerIssues": [],
-    "__errorFlags": {
-      "mpn": false,
-      "qty": false,
-      "designator": false,
-      "leads": false
-    }
-  },
-  {
-    "Line": "14",
-    "Quantity": "1",
-    "MPN": "OQ0232510000G",
-    "Description": "TERM BLOCK HDR 2POS 90DEG 3.81MM",
-    "Part Class": "Review",
-    "Classification Reason": "Connector / Through-hole hint detected from designator/footprint; confirm manually",
-    "No of Leads": "",
-    "Install": true,
-    "Purchase": true,
-    "DigiKey Photo": "",
-    "DigiKey Description": "",
-    "DigiKey Package": "",
-    "DigiKey Mounting": "",
-    "DigiKey Manufacturer": "",
-    "DigiKey Part Number": "",
-    "DigiKey MPN": "",
-    "DigiKey URL": "",
-    "Validation Notes": "Part Class needs review",
-    "Designator": "CN_15",
-    "Comments": "1803277 or OQ0232510000G",
-    "Manufacturer": "PHOENIX CONTACT OR AMPHENOL",
-    "Footprint": "CONN_1X2_1803277",
-    "LIBREF": "CONN_COMBICON_MC_THREADED_1X2",
-    "__customerIssues": [],
-    "__errorFlags": {
-      "mpn": false,
-      "qty": false,
-      "designator": false,
-      "leads": false
-    }
-  },
-  {
-    "Line": "15",
-    "Quantity": "1",
-    "MPN": "1803293",
-    "Description": "TERM BLOCK HDR 4POS 90DEG 3.81MM",
-    "Part Class": "Review",
-    "Classification Reason": "Connector / Through-hole hint detected from designator/footprint; confirm manually",
-    "No of Leads": "",
-    "Install": true,
-    "Purchase": true,
-    "DigiKey Photo": "",
-    "DigiKey Description": "",
-    "DigiKey Package": "",
-    "DigiKey Mounting": "",
-    "DigiKey Manufacturer": "",
-    "DigiKey Part Number": "",
-    "DigiKey MPN": "",
-    "DigiKey URL": "",
-    "Validation Notes": "Part Class needs review",
-    "Designator": "CN_16",
-    "Comments": "1803293 or OQ0432510000G",
-    "Manufacturer": "PHOENIX CONTACT OR AMPHENOL",
-    "Footprint": "CONN_1X4_1803293",
-    "LIBREF": "CONN_COMBICON_MC_THREADED_1X4",
-    "__customerIssues": [],
-    "__errorFlags": {
-      "mpn": false,
-      "qty": false,
-      "designator": false,
-      "leads": false
-    }
-  },
-  {
-    "Line": "15",
-    "Quantity": "1",
-    "MPN": "OQ0432510000G",
-    "Description": "TERM BLOCK HDR 4POS 90DEG 3.81MM",
-    "Part Class": "Review",
-    "Classification Reason": "Connector / Through-hole hint detected from designator/footprint; confirm manually",
-    "No of Leads": "",
-    "Install": true,
-    "Purchase": true,
-    "DigiKey Photo": "",
-    "DigiKey Description": "",
-    "DigiKey Package": "",
-    "DigiKey Mounting": "",
-    "DigiKey Manufacturer": "",
-    "DigiKey Part Number": "",
-    "DigiKey MPN": "",
-    "DigiKey URL": "",
-    "Validation Notes": "Part Class needs review",
-    "Designator": "CN_16",
-    "Comments": "1803293 or OQ0432510000G",
-    "Manufacturer": "PHOENIX CONTACT OR AMPHENOL",
-    "Footprint": "CONN_1X4_1803293",
-    "LIBREF": "CONN_COMBICON_MC_THREADED_1X4",
-    "__customerIssues": [],
-    "__errorFlags": {
-      "mpn": false,
-      "qty": false,
-      "designator": false,
-      "leads": false
-    }
-  },
-  {
-    "Line": "16",
-    "Quantity": "3",
-    "MPN": "PH1-02-UA",
-    "Description": "Male header 2Pos. 100 mil",
-    "Part Class": "Review",
-    "Classification Reason": "Connector / Through-hole hint detected from designator/footprint; confirm manually",
-    "No of Leads": "",
-    "Install": true,
-    "Purchase": true,
-    "DigiKey Photo": "",
-    "DigiKey Description": "",
-    "DigiKey Package": "",
-    "DigiKey Mounting": "",
-    "DigiKey Manufacturer": "",
-    "DigiKey Part Number": "",
-    "DigiKey MPN": "",
-    "DigiKey URL": "",
-    "Validation Notes": "Part Class needs review",
-    "Designator": "CN_17, CN_18, CN_19",
-    "Comments": "CONN_1X2_100MIL_MALE",
-    "Manufacturer": "ADAM TECH",
-    "Footprint": "CONN_1X2_100MIL",
-    "LIBREF": "CONN_1X2_100MIL_MALE",
-    "__customerIssues": [],
-    "__errorFlags": {
-      "mpn": false,
-      "qty": false,
-      "designator": false,
-      "leads": false
-    }
-  },
-  {
-    "Line": "17",
-    "Quantity": "2",
-    "MPN": "CDBC560-G",
-    "Description": "DIODE SCHOTTKY 60V 5A DO214AB",
-    "Part Class": "SMT Diode",
-    "Classification Reason": "Matched DIODE rule",
-    "No of Leads": "",
-    "Install": true,
-    "Purchase": true,
-    "DigiKey Photo": "",
-    "DigiKey Description": "",
-    "DigiKey Package": "",
-    "DigiKey Mounting": "",
-    "DigiKey Manufacturer": "",
-    "DigiKey Part Number": "",
-    "DigiKey MPN": "",
-    "DigiKey URL": "",
-    "Validation Notes": "",
-    "Designator": "D1, D2",
-    "Comments": "CDBC560-G",
-    "Manufacturer": "COMCHIP",
-    "Footprint": "SMC",
-    "LIBREF": "DIODE_SCHOTTKY_CDBC560-G",
-    "__customerIssues": [],
-    "__errorFlags": {
-      "mpn": false,
-      "qty": false,
-      "designator": false,
-      "leads": false
-    }
-  },
-  {
-    "Line": "18",
-    "Quantity": "4",
-    "MPN": "1N4007FL",
-    "Description": "DIODE GEN PURP 200V 250MA SOD323",
-    "Part Class": "SMT SOD-323",
-    "Classification Reason": "Matched SOD-323 rule",
-    "No of Leads": "",
-    "Install": true,
-    "Purchase": true,
-    "DigiKey Photo": "",
-    "DigiKey Description": "",
-    "DigiKey Package": "",
-    "DigiKey Mounting": "",
-    "DigiKey Manufacturer": "",
-    "DigiKey Part Number": "",
-    "DigiKey MPN": "",
-    "DigiKey URL": "",
-    "Validation Notes": "",
-    "Designator": "D3, D4, D6, D10",
-    "Comments": "1N4007FL",
-    "Manufacturer": "SMC DIODE",
-    "Footprint": "SOD-323-LONG",
-    "LIBREF": "DIODE_BAS321",
-    "__customerIssues": [],
-    "__errorFlags": {
-      "mpn": false,
-      "qty": false,
-      "designator": false,
-      "leads": false
-    }
-  },
-  {
-    "Line": "19",
-    "Quantity": "1",
-    "MPN": "",
-    "Description": "DIODE GEN PURP 200V 250MA SOD323",
-    "Part Class": "SMT SOD-323",
-    "Classification Reason": "Matched SOD-323 rule",
-    "No of Leads": "",
-    "Install": true,
-    "Purchase": true,
-    "DigiKey Photo": "",
-    "DigiKey Description": "",
-    "DigiKey Package": "",
-    "DigiKey Mounting": "",
-    "DigiKey Manufacturer": "",
-    "DigiKey Part Number": "",
-    "DigiKey MPN": "",
-    "DigiKey URL": "",
-    "Validation Notes": "Possible Other DO NOT PLACE",
-    "Designator": "D5",
-    "Comments": "1N4007FL N.I.",
-    "Manufacturer": "",
-    "Footprint": "SOD-323-LONG",
-    "LIBREF": "DIODE_BAS321",
-    "__customerIssues": [
-      {
-        "type": "missing_mpn",
-        "message": "Missing MPN. Description: DIODE GEN PURP 200V 250MA SOD323"
-      }
-    ],
-    "__errorFlags": {
-      "mpn": true,
-      "qty": false,
-      "designator": false,
-      "leads": false
-    }
-  },
-  {
-    "Line": "20",
-    "Quantity": "2",
-    "MPN": "696108003002",
-    "Description": "FUSEHOLDER BLOCKS - PCB - CLIP C",
-    "Part Class": "Review",
-    "Classification Reason": "No matching rule found",
-    "No of Leads": "",
-    "Install": true,
-    "Purchase": true,
-    "DigiKey Photo": "",
-    "DigiKey Description": "",
-    "DigiKey Package": "",
-    "DigiKey Mounting": "",
-    "DigiKey Manufacturer": "",
-    "DigiKey Part Number": "",
-    "DigiKey MPN": "",
-    "DigiKey URL": "",
-    "Validation Notes": "Part Class needs review",
-    "Designator": "F1, F2",
-    "Comments": "696108003002",
-    "Manufacturer": "WURTH",
-    "Footprint": "FUSE_HOLDER-696108003002",
-    "LIBREF": "FUSE_HOLDER-696108003002",
-    "__customerIssues": [],
-    "__errorFlags": {
-      "mpn": false,
-      "qty": false,
-      "designator": false,
-      "leads": false
-    }
-  },
-  {
-    "Line": "21",
-    "Quantity": "2",
-    "MPN": "J114AF2CS12VDC.53",
-    "Description": "RELAY GEN PURPOSE DPDT 8A 12V",
-    "Part Class": "Review",
-    "Classification Reason": "No matching rule found",
-    "No of Leads": "",
-    "Install": true,
-    "Purchase": true,
-    "DigiKey Photo": "",
-    "DigiKey Description": "",
-    "DigiKey Package": "",
-    "DigiKey Mounting": "",
-    "DigiKey Manufacturer": "",
-    "DigiKey Part Number": "",
-    "DigiKey MPN": "",
-    "DigiKey URL": "",
-    "Validation Notes": "Part Class needs review",
-    "Designator": "K6, K7",
-    "Comments": "J114AF2CS12VDC.53",
-    "Manufacturer": "CIT RELAY",
-    "Footprint": "SWITCH-RELAY-ALZ",
-    "LIBREF": "SWITCH-RELAY-CIT-J114AF2CS12VDC.53",
-    "__customerIssues": [],
-    "__errorFlags": {
-      "mpn": false,
-      "qty": false,
-      "designator": false,
-      "leads": false
-    }
-  },
-  {
-    "Line": "22",
-    "Quantity": "3",
-    "MPN": "LTST-C193KRKT-5A",
-    "Description": "LED RED CLEAR CHIP SMD",
-    "Part Class": "SMT 0603",
-    "Classification Reason": "Matched 0603 size rule",
-    "No of Leads": "",
-    "Install": true,
-    "Purchase": true,
-    "DigiKey Photo": "",
-    "DigiKey Description": "",
-    "DigiKey Package": "",
-    "DigiKey Mounting": "",
-    "DigiKey Manufacturer": "",
-    "DigiKey Part Number": "",
-    "DigiKey MPN": "",
-    "DigiKey URL": "",
-    "Validation Notes": "",
-    "Designator": "LED1, LED2, LED5",
-    "Comments": "LTST-C193KRKT-5A",
-    "Manufacturer": "LITE ON",
-    "Footprint": "0603_POL",
-    "LIBREF": "LED-03-0603",
-    "__customerIssues": [],
-    "__errorFlags": {
-      "mpn": false,
-      "qty": false,
-      "designator": false,
-      "leads": false
-    }
-  },
-  {
-    "Line": "23",
-    "Quantity": "3",
-    "MPN": "IN-S63AT5G",
-    "Description": "LED GREEN CLEAR 0603 SMD",
-    "Part Class": "SMT 0603",
-    "Classification Reason": "Matched 0603 size rule",
-    "No of Leads": "",
-    "Install": true,
-    "Purchase": true,
-    "DigiKey Photo": "",
-    "DigiKey Description": "",
-    "DigiKey Package": "",
-    "DigiKey Mounting": "",
-    "DigiKey Manufacturer": "",
-    "DigiKey Part Number": "",
-    "DigiKey MPN": "",
-    "DigiKey URL": "",
-    "Validation Notes": "",
-    "Designator": "LED3, LED4, LED6",
-    "Comments": "IN-S63AT5G",
-    "Manufacturer": "INOLUX",
-    "Footprint": "0603_POL",
-    "LIBREF": "LED-03-0603",
-    "__customerIssues": [],
-    "__errorFlags": {
-      "mpn": false,
-      "qty": false,
-      "designator": false,
-      "leads": false
-    }
-  },
-  {
-    "Line": "24",
-    "Quantity": "1",
-    "MPN": "0ZRM0135AF1A",
-    "Description": "PTC RESET FUSE 120V 1.35A RADIAL",
-    "Part Class": "Review",
-    "Classification Reason": "Connector / Through-hole hint detected from designator/footprint; confirm manually",
-    "No of Leads": "",
-    "Install": true,
-    "Purchase": true,
-    "DigiKey Photo": "",
-    "DigiKey Description": "",
-    "DigiKey Package": "",
-    "DigiKey Mounting": "",
-    "DigiKey Manufacturer": "",
-    "DigiKey Part Number": "",
-    "DigiKey MPN": "",
-    "DigiKey URL": "",
-    "Validation Notes": "Part Class needs review",
-    "Designator": "PTC1",
-    "Comments": "0ZRM0135AF1A",
-    "Manufacturer": "BEL FUSE",
-    "Footprint": "PTC-RADIAL-0ZRM0135AF1A",
-    "LIBREF": "FUSE-RESET-PTC_0ZRM0135AF1A",
-    "__customerIssues": [],
-    "__errorFlags": {
-      "mpn": false,
-      "qty": false,
-      "designator": false,
-      "leads": false
-    }
-  },
-  {
-    "Line": "25",
-    "Quantity": "2",
-    "MPN": "DMN3024LSD-13",
-    "Description": "MOSFET 2N-CH 30V 6.8A 8SO",
-    "Part Class": "Review",
-    "Classification Reason": "No matching rule found",
-    "No of Leads": "",
-    "Install": true,
-    "Purchase": true,
-    "DigiKey Photo": "",
-    "DigiKey Description": "",
-    "DigiKey Package": "",
-    "DigiKey Mounting": "",
-    "DigiKey Manufacturer": "",
-    "DigiKey Part Number": "",
-    "DigiKey MPN": "",
-    "DigiKey URL": "",
-    "Validation Notes": "Part Class needs review",
-    "Designator": "Q1, Q2",
-    "Comments": "DMN3024LSD-13",
-    "Manufacturer": "DIODES INC",
-    "Footprint": "SOIC127P600X175-8N",
-    "LIBREF": "FET-N-DUAL-DMN3024LSD",
-    "__customerIssues": [],
-    "__errorFlags": {
-      "mpn": false,
-      "qty": false,
-      "designator": false,
-      "leads": false
-    }
-  },
-  {
-    "Line": "26",
-    "Quantity": "1",
-    "MPN": "2920L125PR",
-    "Description": "PTC RESET FUSE 15V 1.25A 2920",
-    "Part Class": "SMT 2920",
-    "Classification Reason": "Matched 2920 size rule",
-    "No of Leads": "",
-    "Install": true,
-    "Purchase": true,
-    "DigiKey Photo": "",
-    "DigiKey Description": "",
-    "DigiKey Package": "",
-    "DigiKey Mounting": "",
-    "DigiKey Manufacturer": "",
-    "DigiKey Part Number": "",
-    "DigiKey MPN": "",
-    "DigiKey URL": "",
-    "Validation Notes": "",
-    "Designator": "R1",
-    "Comments": "2920L125PR",
-    "Manufacturer": "LITTLEFUSE",
-    "Footprint": "2920L PTC FUSE",
-    "LIBREF": "FUSE-RESET-PTC_2",
-    "__customerIssues": [],
-    "__errorFlags": {
-      "mpn": false,
-      "qty": false,
-      "designator": false,
-      "leads": false
-    }
-  },
-  {
-    "Line": "27",
-    "Quantity": "1",
-    "MPN": "2920L260/33DR",
-    "Description": "Polymeric PTC Resettable Fuse 33V 2.6 A Ih Surface Mount 2920 (7351 Metric), Concave",
-    "Part Class": "SMT 2920",
-    "Classification Reason": "Matched 2920 size rule",
-    "No of Leads": "",
-    "Install": true,
-    "Purchase": true,
-    "DigiKey Photo": "",
-    "DigiKey Description": "",
-    "DigiKey Package": "",
-    "DigiKey Mounting": "",
-    "DigiKey Manufacturer": "",
-    "DigiKey Part Number": "",
-    "DigiKey MPN": "",
-    "DigiKey URL": "",
-    "Validation Notes": "",
-    "Designator": "R2",
-    "Comments": "2920L260/33DR",
-    "Manufacturer": "LITTLEFUSE",
-    "Footprint": "2920L PTC FUSE",
-    "LIBREF": "FUSE-RESET-PTC_1",
-    "__customerIssues": [
-      {
-        "type": "duplicate_designators",
-        "message": "Duplicate designators found in BOM: R2"
+        "message": "There are different designator types in the same row. Examples found: C3 and R7 and U3 and Y1"
       }
     ],
     "__errorFlags": {
@@ -1172,613 +244,2477 @@
       "qty": false,
       "designator": true,
       "leads": false
+    },
+    "__digikey": {
+      "digikeyPartNumber": "1276-1934-2-ND",
+      "manufacturerPartNumber": "CL10B104KB8NFNC",
+      "manufacturer": "Samsung Electro-Mechanics",
+      "description": "CAP CER 0.1UF 50V X7R 0603",
+      "packageType": "Tape & Reel (TR)",
+      "mountingType": "Surface Mount, MLCC",
+      "quantityAvailable": 4881,
+      "unitPrice": 0.1,
+      "productUrl": "https://www.digikey.com/en/products/detail/samsung-electro-mechanics/CL10B104KB8NFNC/3887592",
+      "photoUrl": "https://mm.digikey.com/Volume0/opasdata/d220001/medias/images/2537/Ceramic-Capacitor-CL-Series.jpg",
+      "parameters": [
+        {
+          "ParameterId": 2049,
+          "ParameterText": "Capacitance",
+          "ParameterType": "UnitOfMeasure",
+          "ValueId": "0.1 µF",
+          "ValueText": "0.1 µF"
+        },
+        {
+          "ParameterId": 3,
+          "ParameterText": "Tolerance",
+          "ParameterType": "String",
+          "ValueId": "1340",
+          "ValueText": "±10%"
+        },
+        {
+          "ParameterId": 14,
+          "ParameterText": "Voltage - Rated",
+          "ParameterType": "String",
+          "ValueId": "238738",
+          "ValueText": "50V"
+        },
+        {
+          "ParameterId": 17,
+          "ParameterText": "Temperature Coefficient",
+          "ParameterType": "String",
+          "ValueId": "422415",
+          "ValueText": "X7R"
+        },
+        {
+          "ParameterId": 252,
+          "ParameterText": "Operating Temperature",
+          "ParameterType": "String",
+          "ValueId": "242918",
+          "ValueText": "-55°C ~ 125°C"
+        },
+        {
+          "ParameterId": 5,
+          "ParameterText": "Features",
+          "ParameterType": "String",
+          "ValueId": "1",
+          "ValueText": "-"
+        },
+        {
+          "ParameterId": 707,
+          "ParameterText": "Ratings",
+          "ParameterType": "String",
+          "ValueId": "1",
+          "ValueText": "-"
+        },
+        {
+          "ParameterId": 405,
+          "ParameterText": "Applications",
+          "ParameterType": "String",
+          "ValueId": "350483",
+          "ValueText": "General Purpose"
+        },
+        {
+          "ParameterId": 1531,
+          "ParameterText": "Failure Rate",
+          "ParameterType": "String",
+          "ValueId": "1",
+          "ValueText": "-"
+        },
+        {
+          "ParameterId": 69,
+          "ParameterText": "Mounting Type",
+          "ParameterType": "String",
+          "ValueId": "409416",
+          "ValueText": "Surface Mount, MLCC"
+        },
+        {
+          "ParameterId": 16,
+          "ParameterText": "Package / Case",
+          "ParameterType": "String",
+          "ValueId": "39246",
+          "ValueText": "0603 (1608 Metric)"
+        },
+        {
+          "ParameterId": 46,
+          "ParameterText": "Size / Dimension",
+          "ParameterType": "String",
+          "ValueId": "7802",
+          "ValueText": "0.063\" L x 0.031\" W (1.60mm x 0.80mm)"
+        },
+        {
+          "ParameterId": 1500,
+          "ParameterText": "Height - Seated (Max)",
+          "ParameterType": "String",
+          "ValueId": "1",
+          "ValueText": "-"
+        },
+        {
+          "ParameterId": 1501,
+          "ParameterText": "Thickness (Max)",
+          "ParameterType": "String",
+          "ValueId": "6031",
+          "ValueText": "0.035\" (0.90mm)"
+        },
+        {
+          "ParameterId": 508,
+          "ParameterText": "Lead Spacing",
+          "ParameterType": "String",
+          "ValueId": "1",
+          "ValueText": "-"
+        },
+        {
+          "ParameterId": 4,
+          "ParameterText": "Lead Style",
+          "ParameterType": "String",
+          "ValueId": "1",
+          "ValueText": "-"
+        }
+      ]
     }
   },
   {
-    "Line": "28",
+    "Description": "CAP CER 10UF 50V 20% X5R 1210",
+    "Designator": "C34, C43",
+    "Quantity": "2",
+    "MPN": "UMK325BJ106MM-T",
+    "Line": 4,
+    "Part Class": "SMT 1210",
+    "Classification Reason": "Matched 1210 size rule",
+    "Install": true,
+    "Purchase": true,
+    "No of Leads": "",
+    "Validation Notes": "",
+    "__customerIssues": [],
+    "__errorFlags": {
+      "mpn": false,
+      "qty": false,
+      "designator": false,
+      "leads": false
+    },
+    "__digikey": {
+      "digikeyPartNumber": "587-2225-2-ND",
+      "manufacturerPartNumber": "UMK325BJ106MM-T",
+      "manufacturer": "Taiyo Yuden",
+      "description": "CAP CER 10UF 50V X5R 1210",
+      "packageType": "Tape & Reel (TR)",
+      "mountingType": "Surface Mount, MLCC",
+      "quantityAvailable": 673491,
+      "unitPrice": 0.72,
+      "productUrl": "https://www.digikey.com/en/products/detail/taiyo-yuden/UMK325BJ106MM-T/2002840",
+      "photoUrl": "https://mm.digikey.com/Volume0/opasdata/d220001/medias/images/4848/587_1210-%283225-Metric%29-2%2C70mm.jpg",
+      "parameters": [
+        {
+          "ParameterId": 2049,
+          "ParameterText": "Capacitance",
+          "ParameterType": "UnitOfMeasure",
+          "ValueId": "10 µF",
+          "ValueText": "10 µF"
+        },
+        {
+          "ParameterId": 3,
+          "ParameterText": "Tolerance",
+          "ParameterType": "String",
+          "ValueId": "1900",
+          "ValueText": "±20%"
+        },
+        {
+          "ParameterId": 14,
+          "ParameterText": "Voltage - Rated",
+          "ParameterType": "String",
+          "ValueId": "238738",
+          "ValueText": "50V"
+        },
+        {
+          "ParameterId": 17,
+          "ParameterText": "Temperature Coefficient",
+          "ParameterType": "String",
+          "ValueId": "422407",
+          "ValueText": "X5R"
+        },
+        {
+          "ParameterId": 252,
+          "ParameterText": "Operating Temperature",
+          "ParameterType": "String",
+          "ValueId": "243000",
+          "ValueText": "-55°C ~ 85°C"
+        },
+        {
+          "ParameterId": 5,
+          "ParameterText": "Features",
+          "ParameterType": "String",
+          "ValueId": "1",
+          "ValueText": "-"
+        },
+        {
+          "ParameterId": 707,
+          "ParameterText": "Ratings",
+          "ParameterType": "String",
+          "ValueId": "1",
+          "ValueText": "-"
+        },
+        {
+          "ParameterId": 405,
+          "ParameterText": "Applications",
+          "ParameterType": "String",
+          "ValueId": "404395",
+          "ValueText": "SMPS Filtering"
+        },
+        {
+          "ParameterId": 69,
+          "ParameterText": "Mounting Type",
+          "ParameterType": "String",
+          "ValueId": "409416",
+          "ValueText": "Surface Mount, MLCC"
+        },
+        {
+          "ParameterId": 16,
+          "ParameterText": "Package / Case",
+          "ParameterType": "String",
+          "ValueId": "84460",
+          "ValueText": "1210 (3225 Metric)"
+        },
+        {
+          "ParameterId": 46,
+          "ParameterText": "Size / Dimension",
+          "ParameterType": "String",
+          "ValueId": "10964",
+          "ValueText": "0.126\" L x 0.098\" W (3.20mm x 2.50mm)"
+        },
+        {
+          "ParameterId": 1500,
+          "ParameterText": "Height - Seated (Max)",
+          "ParameterType": "String",
+          "ValueId": "1",
+          "ValueText": "-"
+        },
+        {
+          "ParameterId": 1501,
+          "ParameterText": "Thickness (Max)",
+          "ParameterType": "String",
+          "ValueId": "9946",
+          "ValueText": "0.106\" (2.70mm)"
+        },
+        {
+          "ParameterId": 508,
+          "ParameterText": "Lead Spacing",
+          "ParameterType": "String",
+          "ValueId": "1",
+          "ValueText": "-"
+        },
+        {
+          "ParameterId": 4,
+          "ParameterText": "Lead Style",
+          "ParameterType": "String",
+          "ValueId": "1",
+          "ValueText": "-"
+        }
+      ]
+    }
+  },
+  {
+    "Description": "CAP CER 22PF 50V 5% C0G 0603",
+    "Designator": "C37, C38, C39, C40",
+    "Quantity": "4",
+    "MPN": "GRM1885C1H220JA01D",
+    "Line": 5,
+    "Part Class": "SMT 0603",
+    "Classification Reason": "Matched 0603 size rule",
+    "Install": true,
+    "Purchase": true,
+    "No of Leads": "",
+    "Validation Notes": "",
+    "__customerIssues": [],
+    "__errorFlags": {
+      "mpn": false,
+      "qty": false,
+      "designator": false,
+      "leads": false
+    },
+    "__digikey": {
+      "digikeyPartNumber": "490-1411-2-ND",
+      "manufacturerPartNumber": "GRM1885C1H220JA01D",
+      "manufacturer": "Murata Electronics",
+      "description": "CAP CER 22PF 50V C0G/NP0 0603",
+      "packageType": "Tape & Reel (TR)",
+      "mountingType": "Surface Mount, MLCC",
+      "quantityAvailable": 98190,
+      "unitPrice": 0.1,
+      "productUrl": "https://www.digikey.com/en/products/detail/murata-electronics/GRM1885C1H220JA01D/586912",
+      "photoUrl": "https://mm.digikey.com/Volume0/opasdata/d220001/medias/images/5447/490-Ceramic-Capacitor-Tan-Field.jpg",
+      "parameters": [
+        {
+          "ParameterId": 2049,
+          "ParameterText": "Capacitance",
+          "ParameterType": "UnitOfMeasure",
+          "ValueId": "22 pF",
+          "ValueText": "22 pF"
+        },
+        {
+          "ParameterId": 3,
+          "ParameterText": "Tolerance",
+          "ParameterType": "String",
+          "ValueId": "2503",
+          "ValueText": "±5%"
+        },
+        {
+          "ParameterId": 14,
+          "ParameterText": "Voltage - Rated",
+          "ParameterType": "String",
+          "ValueId": "238738",
+          "ValueText": "50V"
+        },
+        {
+          "ParameterId": 17,
+          "ParameterText": "Temperature Coefficient",
+          "ParameterType": "String",
+          "ValueId": "324183",
+          "ValueText": "C0G, NP0"
+        },
+        {
+          "ParameterId": 252,
+          "ParameterText": "Operating Temperature",
+          "ParameterType": "String",
+          "ValueId": "242918",
+          "ValueText": "-55°C ~ 125°C"
+        },
+        {
+          "ParameterId": 5,
+          "ParameterText": "Features",
+          "ParameterType": "String",
+          "ValueId": "1",
+          "ValueText": "-"
+        },
+        {
+          "ParameterId": 707,
+          "ParameterText": "Ratings",
+          "ParameterType": "String",
+          "ValueId": "1",
+          "ValueText": "-"
+        },
+        {
+          "ParameterId": 405,
+          "ParameterText": "Applications",
+          "ParameterType": "String",
+          "ValueId": "350483",
+          "ValueText": "General Purpose"
+        },
+        {
+          "ParameterId": 1531,
+          "ParameterText": "Failure Rate",
+          "ParameterType": "String",
+          "ValueId": "1",
+          "ValueText": "-"
+        },
+        {
+          "ParameterId": 69,
+          "ParameterText": "Mounting Type",
+          "ParameterType": "String",
+          "ValueId": "409416",
+          "ValueText": "Surface Mount, MLCC"
+        },
+        {
+          "ParameterId": 16,
+          "ParameterText": "Package / Case",
+          "ParameterType": "String",
+          "ValueId": "39246",
+          "ValueText": "0603 (1608 Metric)"
+        },
+        {
+          "ParameterId": 46,
+          "ParameterText": "Size / Dimension",
+          "ParameterType": "String",
+          "ValueId": "7802",
+          "ValueText": "0.063\" L x 0.031\" W (1.60mm x 0.80mm)"
+        },
+        {
+          "ParameterId": 1500,
+          "ParameterText": "Height - Seated (Max)",
+          "ParameterType": "String",
+          "ValueId": "1",
+          "ValueText": "-"
+        },
+        {
+          "ParameterId": 1501,
+          "ParameterText": "Thickness (Max)",
+          "ParameterType": "String",
+          "ValueId": "6031",
+          "ValueText": "0.035\" (0.90mm)"
+        },
+        {
+          "ParameterId": 508,
+          "ParameterText": "Lead Spacing",
+          "ParameterType": "String",
+          "ValueId": "1",
+          "ValueText": "-"
+        },
+        {
+          "ParameterId": 4,
+          "ParameterText": "Lead Style",
+          "ParameterType": "String",
+          "ValueId": "1",
+          "ValueText": "-"
+        }
+      ]
+    }
+  },
+  {
+    "Description": "CAP CER 47UF 35V 20% X7R 2220",
+    "Designator": "C42",
+    "Quantity": "1",
+    "MPN": "CGA9N1X7R1V476M230KC",
+    "Line": 6,
+    "Part Class": "Review",
+    "Classification Reason": "No matching rule found",
+    "Install": true,
+    "Purchase": true,
+    "No of Leads": "",
+    "Validation Notes": "Part Class needs review",
+    "__customerIssues": [],
+    "__errorFlags": {
+      "mpn": false,
+      "qty": false,
+      "designator": false,
+      "leads": false
+    },
+    "__digikey": {
+      "digikeyPartNumber": "445-CGA9N1X7R1V476M230KCTR-ND",
+      "manufacturerPartNumber": "CGA9N1X7R1V476M230KC",
+      "manufacturer": "TDK",
+      "description": "CAP CER 47UF 35V X7R 2220",
+      "packageType": "Tape & Reel (TR)",
+      "mountingType": "Surface Mount, MLCC",
+      "quantityAvailable": "",
+      "unitPrice": 5.51,
+      "productUrl": "https://www.digikey.com/en/products/detail/tdk/CGA9N1X7R1V476M230KC/15930202",
+      "photoUrl": "https://mm.digikey.com/Volume0/opasdata/d220001/medias/images/3548/MFG_CGA9N1X7R1V476M230KC.jpg",
+      "parameters": [
+        {
+          "ParameterId": 2049,
+          "ParameterText": "Capacitance",
+          "ParameterType": "UnitOfMeasure",
+          "ValueId": "47 µF",
+          "ValueText": "47 µF"
+        },
+        {
+          "ParameterId": 3,
+          "ParameterText": "Tolerance",
+          "ParameterType": "String",
+          "ValueId": "1900",
+          "ValueText": "±20%"
+        },
+        {
+          "ParameterId": 14,
+          "ParameterText": "Voltage - Rated",
+          "ParameterType": "String",
+          "ValueId": "194844",
+          "ValueText": "35V"
+        },
+        {
+          "ParameterId": 17,
+          "ParameterText": "Temperature Coefficient",
+          "ParameterType": "String",
+          "ValueId": "422415",
+          "ValueText": "X7R"
+        },
+        {
+          "ParameterId": 252,
+          "ParameterText": "Operating Temperature",
+          "ParameterType": "String",
+          "ValueId": "242918",
+          "ValueText": "-55°C ~ 125°C"
+        },
+        {
+          "ParameterId": 5,
+          "ParameterText": "Features",
+          "ParameterType": "String",
+          "ValueId": "366832",
+          "ValueText": "Low ESL"
+        },
+        {
+          "ParameterId": 707,
+          "ParameterText": "Ratings",
+          "ParameterType": "String",
+          "ValueId": "312105",
+          "ValueText": "AEC-Q200"
+        },
+        {
+          "ParameterId": 405,
+          "ParameterText": "Applications",
+          "ParameterType": "String",
+          "ValueId": "316912",
+          "ValueText": "Automotive"
+        },
+        {
+          "ParameterId": 1531,
+          "ParameterText": "Failure Rate",
+          "ParameterType": "String",
+          "ValueId": "1",
+          "ValueText": "-"
+        },
+        {
+          "ParameterId": 69,
+          "ParameterText": "Mounting Type",
+          "ParameterType": "String",
+          "ValueId": "409416",
+          "ValueText": "Surface Mount, MLCC"
+        },
+        {
+          "ParameterId": 16,
+          "ParameterText": "Package / Case",
+          "ParameterType": "String",
+          "ValueId": "148110",
+          "ValueText": "2220 (5750 Metric)"
+        },
+        {
+          "ParameterId": 46,
+          "ParameterText": "Size / Dimension",
+          "ParameterType": "String",
+          "ValueId": "15019",
+          "ValueText": "0.224\" L x 0.197\" W (5.70mm x 5.00mm)"
+        },
+        {
+          "ParameterId": 1500,
+          "ParameterText": "Height - Seated (Max)",
+          "ParameterType": "String",
+          "ValueId": "1",
+          "ValueText": "-"
+        },
+        {
+          "ParameterId": 1501,
+          "ParameterText": "Thickness (Max)",
+          "ParameterType": "String",
+          "ValueId": "9420",
+          "ValueText": "0.098\" (2.50mm)"
+        },
+        {
+          "ParameterId": 508,
+          "ParameterText": "Lead Spacing",
+          "ParameterType": "String",
+          "ValueId": "1",
+          "ValueText": "-"
+        },
+        {
+          "ParameterId": 4,
+          "ParameterText": "Lead Style",
+          "ParameterType": "String",
+          "ValueId": "1",
+          "ValueText": "-"
+        }
+      ]
+    }
+  },
+  {
+    "Description": "CAP CER 1000PF 50V 5% NP0 0603",
+    "Designator": "C46",
+    "Quantity": "1",
+    "MPN": "GRM1885C1H102JA01D",
+    "Line": 7,
+    "Part Class": "SMT 0603",
+    "Classification Reason": "Matched 0603 size rule",
+    "Install": true,
+    "Purchase": true,
+    "No of Leads": "",
+    "Validation Notes": "",
+    "__customerIssues": [],
+    "__errorFlags": {
+      "mpn": false,
+      "qty": false,
+      "designator": false,
+      "leads": false
+    },
+    "__digikey": {
+      "digikeyPartNumber": "490-1451-2-ND",
+      "manufacturerPartNumber": "GRM1885C1H102JA01D",
+      "manufacturer": "Murata Electronics",
+      "description": "CAP CER 1000PF 50V C0G/NP0 0603",
+      "packageType": "Tape & Reel (TR)",
+      "mountingType": "Surface Mount, MLCC",
+      "quantityAvailable": 1225588,
+      "unitPrice": 0.1,
+      "productUrl": "https://www.digikey.com/en/products/detail/murata-electronics/GRM1885C1H102JA01D/586943",
+      "photoUrl": "https://mm.digikey.com/Volume0/opasdata/d220001/medias/images/5447/490-Ceramic-Capacitor-Tan-Field.jpg",
+      "parameters": [
+        {
+          "ParameterId": 2049,
+          "ParameterText": "Capacitance",
+          "ParameterType": "UnitOfMeasure",
+          "ValueId": "1000 pF",
+          "ValueText": "1000 pF"
+        },
+        {
+          "ParameterId": 3,
+          "ParameterText": "Tolerance",
+          "ParameterType": "String",
+          "ValueId": "2503",
+          "ValueText": "±5%"
+        },
+        {
+          "ParameterId": 14,
+          "ParameterText": "Voltage - Rated",
+          "ParameterType": "String",
+          "ValueId": "238738",
+          "ValueText": "50V"
+        },
+        {
+          "ParameterId": 17,
+          "ParameterText": "Temperature Coefficient",
+          "ParameterType": "String",
+          "ValueId": "324183",
+          "ValueText": "C0G, NP0"
+        },
+        {
+          "ParameterId": 252,
+          "ParameterText": "Operating Temperature",
+          "ParameterType": "String",
+          "ValueId": "242918",
+          "ValueText": "-55°C ~ 125°C"
+        },
+        {
+          "ParameterId": 5,
+          "ParameterText": "Features",
+          "ParameterType": "String",
+          "ValueId": "1",
+          "ValueText": "-"
+        },
+        {
+          "ParameterId": 707,
+          "ParameterText": "Ratings",
+          "ParameterType": "String",
+          "ValueId": "1",
+          "ValueText": "-"
+        },
+        {
+          "ParameterId": 405,
+          "ParameterText": "Applications",
+          "ParameterType": "String",
+          "ValueId": "350483",
+          "ValueText": "General Purpose"
+        },
+        {
+          "ParameterId": 1531,
+          "ParameterText": "Failure Rate",
+          "ParameterType": "String",
+          "ValueId": "1",
+          "ValueText": "-"
+        },
+        {
+          "ParameterId": 69,
+          "ParameterText": "Mounting Type",
+          "ParameterType": "String",
+          "ValueId": "409416",
+          "ValueText": "Surface Mount, MLCC"
+        },
+        {
+          "ParameterId": 16,
+          "ParameterText": "Package / Case",
+          "ParameterType": "String",
+          "ValueId": "39246",
+          "ValueText": "0603 (1608 Metric)"
+        },
+        {
+          "ParameterId": 46,
+          "ParameterText": "Size / Dimension",
+          "ParameterType": "String",
+          "ValueId": "7802",
+          "ValueText": "0.063\" L x 0.031\" W (1.60mm x 0.80mm)"
+        },
+        {
+          "ParameterId": 1500,
+          "ParameterText": "Height - Seated (Max)",
+          "ParameterType": "String",
+          "ValueId": "1",
+          "ValueText": "-"
+        },
+        {
+          "ParameterId": 1501,
+          "ParameterText": "Thickness (Max)",
+          "ParameterType": "String",
+          "ValueId": "6031",
+          "ValueText": "0.035\" (0.90mm)"
+        },
+        {
+          "ParameterId": 508,
+          "ParameterText": "Lead Spacing",
+          "ParameterType": "String",
+          "ValueId": "1",
+          "ValueText": "-"
+        },
+        {
+          "ParameterId": 4,
+          "ParameterText": "Lead Style",
+          "ParameterType": "String",
+          "ValueId": "1",
+          "ValueText": "-"
+        }
+      ]
+    }
+  },
+  {
+    "Description": "Blue 470nm LED Indication - Discrete 3.3V 0603 (1608 Metric)",
+    "Designator": "D1",
+    "Quantity": "1",
+    "MPN": "LTST-C191TBKT",
+    "Line": 8,
+    "Part Class": "SMT 0603",
+    "Classification Reason": "Matched 0603 size rule",
+    "Install": true,
+    "Purchase": true,
+    "No of Leads": "",
+    "Validation Notes": "",
+    "__customerIssues": [],
+    "__errorFlags": {
+      "mpn": false,
+      "qty": false,
+      "designator": false,
+      "leads": false
+    },
+    "__digikey": {
+      "digikeyPartNumber": "160-1647-2-ND",
+      "manufacturerPartNumber": "LTST-C191TBKT",
+      "manufacturer": "Lite-On Inc.",
+      "description": "LED BLUE CLEAR CHIP SMD",
+      "packageType": "Tape & Reel (TR)",
+      "mountingType": "Surface Mount",
+      "quantityAvailable": 591942,
+      "unitPrice": 0.19,
+      "productUrl": "https://www.digikey.com/en/products/detail/liteon/LTST-C191TBKT/388530",
+      "photoUrl": "https://mm.digikey.com/Volume0/opasdata/d220001/medias/images/7211/%7E160%7E0603-%281608-Metric%29%7E.jpg",
+      "parameters": [
+        {
+          "ParameterId": 37,
+          "ParameterText": "Color",
+          "ParameterType": "String",
+          "ValueId": "320441",
+          "ValueText": "Blue"
+        },
+        {
+          "ParameterId": 207,
+          "ParameterText": "Configuration",
+          "ParameterType": "String",
+          "ValueId": "407938",
+          "ValueText": "Standard"
+        },
+        {
+          "ParameterId": 525,
+          "ParameterText": "Lens Color",
+          "ParameterType": "String",
+          "ValueId": "332225",
+          "ValueText": "Colorless"
+        },
+        {
+          "ParameterId": 1843,
+          "ParameterText": "Lens Transparency",
+          "ParameterType": "String",
+          "ValueId": "330893",
+          "ValueText": "Clear"
+        },
+        {
+          "ParameterId": 206,
+          "ParameterText": "Millicandela Rating",
+          "ParameterType": "String",
+          "ValueId": "70876",
+          "ValueText": "104mcd"
+        },
+        {
+          "ParameterId": 2028,
+          "ParameterText": "Lens Style",
+          "ParameterType": "String",
+          "ValueId": "393133",
+          "ValueText": "Rectangle with Flat Top"
+        },
+        {
+          "ParameterId": 2029,
+          "ParameterText": "Lens Size",
+          "ParameterType": "String",
+          "ValueId": "43572",
+          "ValueText": "1.10mm x 0.80mm"
+        },
+        {
+          "ParameterId": 319,
+          "ParameterText": "Voltage - Forward (Vf) (Typ)",
+          "ParameterType": "String",
+          "ValueId": "174115",
+          "ValueText": "3.3V"
+        },
+        {
+          "ParameterId": 543,
+          "ParameterText": "Current - Test",
+          "ParameterType": "String",
+          "ValueId": "143056",
+          "ValueText": "20mA"
+        },
+        {
+          "ParameterId": 551,
+          "ParameterText": "Viewing Angle",
+          "ParameterType": "String",
+          "ValueId": "89843",
+          "ValueText": "130°"
+        },
+        {
+          "ParameterId": 69,
+          "ParameterText": "Mounting Type",
+          "ParameterType": "String",
+          "ValueId": "409393",
+          "ValueText": "Surface Mount"
+        },
+        {
+          "ParameterId": 969,
+          "ParameterText": "Wavelength - Dominant",
+          "ParameterType": "String",
+          "ValueId": "223972",
+          "ValueText": "470nm"
+        },
+        {
+          "ParameterId": 968,
+          "ParameterText": "Wavelength - Peak",
+          "ParameterType": "String",
+          "ValueId": "223219",
+          "ValueText": "468nm"
+        },
+        {
+          "ParameterId": 5,
+          "ParameterText": "Features",
+          "ParameterType": "String",
+          "ValueId": "1",
+          "ValueText": "-"
+        },
+        {
+          "ParameterId": 16,
+          "ParameterText": "Package / Case",
+          "ParameterType": "String",
+          "ValueId": "39246",
+          "ValueText": "0603 (1608 Metric)"
+        },
+        {
+          "ParameterId": 1291,
+          "ParameterText": "Supplier Device Package",
+          "ParameterType": "String",
+          "ValueId": "329488",
+          "ValueText": "Chip LED"
+        },
+        {
+          "ParameterId": 46,
+          "ParameterText": "Size / Dimension",
+          "ParameterType": "String",
+          "ValueId": "56082",
+          "ValueText": "1.60mm L x 0.80mm W"
+        },
+        {
+          "ParameterId": 966,
+          "ParameterText": "Height (Max)",
+          "ParameterType": "String",
+          "ValueId": "30227",
+          "ValueText": "0.65mm"
+        }
+      ]
+    }
+  },
+  {
+    "Description": "FUSE PTC RESET FUSE 24V 5A 2920 2920L500/24SLDR",
+    "Designator": "F1",
+    "Quantity": "1",
+    "MPN": "2920L500/24SLDR",
+    "Line": 9,
+    "Part Class": "SMT 2920",
+    "Classification Reason": "Matched 2920 size rule",
+    "Install": true,
+    "Purchase": true,
+    "No of Leads": "",
+    "Validation Notes": "",
+    "__customerIssues": [],
+    "__errorFlags": {
+      "mpn": false,
+      "qty": false,
+      "designator": false,
+      "leads": false
+    },
+    "__digikey": {
+      "digikeyPartNumber": "18-2920L500/24SLDRTR-ND",
+      "manufacturerPartNumber": "2920L500/24SLDR",
+      "manufacturer": "Littelfuse Inc.",
+      "description": "PTC RESET FUSE 5.0A 24V 2920",
+      "packageType": "Tape & Reel (TR)",
+      "mountingType": "Surface Mount",
+      "quantityAvailable": 21377,
+      "unitPrice": 3.71,
+      "productUrl": "https://www.digikey.com/en/products/detail/littelfuse-inc/2920L500-24SLDR/12807024",
+      "photoUrl": "https://mm.digikey.com/Volume0/opasdata/d220001/medias/images/5596/MFG_2920L500_24SLDR.jpg",
+      "parameters": [
+        {
+          "ParameterId": 183,
+          "ParameterText": "Type",
+          "ParameterType": "String",
+          "ValueId": "388650",
+          "ValueText": "Polymeric"
+        },
+        {
+          "ParameterId": 686,
+          "ParameterText": "Voltage - Max",
+          "ParameterType": "String",
+          "ValueId": "155183",
+          "ValueText": "24V"
+        },
+        {
+          "ParameterId": 682,
+          "ParameterText": "Current - Hold (Ih) (Max)",
+          "ParameterType": "UnitOfMeasure",
+          "ValueId": "5 A",
+          "ValueText": "5 A"
+        },
+        {
+          "ParameterId": 683,
+          "ParameterText": "Current - Trip (It)",
+          "ParameterType": "UnitOfMeasure",
+          "ValueId": "10 A",
+          "ValueText": "10 A"
+        },
+        {
+          "ParameterId": 2072,
+          "ParameterText": "Current - Max",
+          "ParameterType": "UnitOfMeasure",
+          "ValueId": "50 A",
+          "ValueText": "50 A"
+        },
+        {
+          "ParameterId": 2073,
+          "ParameterText": "Time to Trip",
+          "ParameterType": "UnitOfMeasure",
+          "ValueId": "2 s",
+          "ValueText": "2 s"
+        },
+        {
+          "ParameterId": 2074,
+          "ParameterText": "Resistance - Initial (Ri) (Min)",
+          "ParameterType": "UnitOfMeasure",
+          "ValueId": "1 mOhms",
+          "ValueText": "1 mOhms"
+        },
+        {
+          "ParameterId": 2075,
+          "ParameterText": "Resistance - Post Trip (R1) (Max)",
+          "ParameterType": "UnitOfMeasure",
+          "ValueId": "18 mOhms",
+          "ValueText": "18 mOhms"
+        },
+        {
+          "ParameterId": 252,
+          "ParameterText": "Operating Temperature",
+          "ParameterType": "String",
+          "ValueId": "212617",
+          "ValueText": "-40°C ~ 85°C"
+        },
+        {
+          "ParameterId": 707,
+          "ParameterText": "Ratings",
+          "ParameterType": "String",
+          "ValueId": "1",
+          "ValueText": "-"
+        },
+        {
+          "ParameterId": 69,
+          "ParameterText": "Mounting Type",
+          "ParameterType": "String",
+          "ValueId": "409393",
+          "ValueText": "Surface Mount"
+        },
+        {
+          "ParameterId": 16,
+          "ParameterText": "Package / Case",
+          "ParameterType": "String",
+          "ValueId": "166854",
+          "ValueText": "2920 (7351 Metric), Concave"
+        },
+        {
+          "ParameterId": 46,
+          "ParameterText": "Size / Dimension",
+          "ParameterType": "String",
+          "ValueId": "17628",
+          "ValueText": "0.290\" L x 0.202\" W (7.36mm x 5.12mm)"
+        },
+        {
+          "ParameterId": 1500,
+          "ParameterText": "Height - Seated (Max)",
+          "ParameterType": "String",
+          "ValueId": "1",
+          "ValueText": "-"
+        },
+        {
+          "ParameterId": 1501,
+          "ParameterText": "Thickness (Max)",
+          "ParameterType": "String",
+          "ValueId": "8489",
+          "ValueText": "0.079\" (2.00mm)"
+        },
+        {
+          "ParameterId": 508,
+          "ParameterText": "Lead Spacing",
+          "ParameterType": "String",
+          "ValueId": "1",
+          "ValueText": "-"
+        }
+      ]
+    }
+  },
+  {
+    "Description": "FUSE PTC RESET FUSE 24V 1.5A 1812 1812L150/24MR",
+    "Designator": "F2",
+    "Quantity": "1",
+    "MPN": "1812L150/24MR",
+    "Line": 10,
+    "Part Class": "SMT 1812",
+    "Classification Reason": "Matched 1812 size rule",
+    "Install": true,
+    "Purchase": true,
+    "No of Leads": "",
+    "Validation Notes": "",
+    "__customerIssues": [],
+    "__errorFlags": {
+      "mpn": false,
+      "qty": false,
+      "designator": false,
+      "leads": false
+    },
+    "__digikey": {
+      "digikeyPartNumber": "F3487TR-ND",
+      "manufacturerPartNumber": "1812L150/24MR",
+      "manufacturer": "Littelfuse Inc.",
+      "description": "PTC RESET FUSE 24V 1.5A 1812",
+      "packageType": "Tape & Reel (TR)",
+      "mountingType": "Surface Mount",
+      "quantityAvailable": 18427,
+      "unitPrice": 0.82,
+      "productUrl": "https://www.digikey.com/en/products/detail/littelfuse-inc/1812L150-24MR/2023969",
+      "photoUrl": "https://mm.digikey.com/Volume0/opasdata/d220001/medias/images/2583/MFG_1812L%20Series.jpg",
+      "parameters": [
+        {
+          "ParameterId": 183,
+          "ParameterText": "Type",
+          "ParameterType": "String",
+          "ValueId": "388650",
+          "ValueText": "Polymeric"
+        },
+        {
+          "ParameterId": 686,
+          "ParameterText": "Voltage - Max",
+          "ParameterType": "String",
+          "ValueId": "155183",
+          "ValueText": "24V"
+        },
+        {
+          "ParameterId": 682,
+          "ParameterText": "Current - Hold (Ih) (Max)",
+          "ParameterType": "UnitOfMeasure",
+          "ValueId": "1.5 A",
+          "ValueText": "1.5 A"
+        },
+        {
+          "ParameterId": 683,
+          "ParameterText": "Current - Trip (It)",
+          "ParameterType": "UnitOfMeasure",
+          "ValueId": "3 A",
+          "ValueText": "3 A"
+        },
+        {
+          "ParameterId": 2072,
+          "ParameterText": "Current - Max",
+          "ParameterType": "UnitOfMeasure",
+          "ValueId": "20 A",
+          "ValueText": "20 A"
+        },
+        {
+          "ParameterId": 2073,
+          "ParameterText": "Time to Trip",
+          "ParameterType": "UnitOfMeasure",
+          "ValueId": "1.5 s",
+          "ValueText": "1.5 s"
+        },
+        {
+          "ParameterId": 2074,
+          "ParameterText": "Resistance - Initial (Ri) (Min)",
+          "ParameterType": "UnitOfMeasure",
+          "ValueId": "40 mOhms",
+          "ValueText": "40 mOhms"
+        },
+        {
+          "ParameterId": 2075,
+          "ParameterText": "Resistance - Post Trip (R1) (Max)",
+          "ParameterType": "UnitOfMeasure",
+          "ValueId": "120 mOhms",
+          "ValueText": "120 mOhms"
+        },
+        {
+          "ParameterId": 252,
+          "ParameterText": "Operating Temperature",
+          "ParameterType": "String",
+          "ValueId": "212617",
+          "ValueText": "-40°C ~ 85°C"
+        },
+        {
+          "ParameterId": 1977,
+          "ParameterText": "Grade",
+          "ParameterType": "String",
+          "ValueId": "316912",
+          "ValueText": "Automotive"
+        },
+        {
+          "ParameterId": 2700,
+          "ParameterText": "Qualification",
+          "ParameterType": "String",
+          "ValueId": "312105",
+          "ValueText": "AEC-Q200"
+        },
+        {
+          "ParameterId": 707,
+          "ParameterText": "Ratings",
+          "ParameterType": "String",
+          "ValueId": "1",
+          "ValueText": "-"
+        },
+        {
+          "ParameterId": 69,
+          "ParameterText": "Mounting Type",
+          "ParameterType": "String",
+          "ValueId": "409393",
+          "ValueText": "Surface Mount"
+        },
+        {
+          "ParameterId": 16,
+          "ParameterText": "Package / Case",
+          "ParameterType": "String",
+          "ValueId": "114792",
+          "ValueText": "1812 (4532 Metric), Concave"
+        },
+        {
+          "ParameterId": 46,
+          "ParameterText": "Size / Dimension",
+          "ParameterType": "String",
+          "ValueId": "13026",
+          "ValueText": "0.179\" L x 0.128\" W (4.55mm x 3.24mm)"
+        },
+        {
+          "ParameterId": 1500,
+          "ParameterText": "Height - Seated (Max)",
+          "ParameterType": "String",
+          "ValueId": "1",
+          "ValueText": "-"
+        },
+        {
+          "ParameterId": 1501,
+          "ParameterText": "Thickness (Max)",
+          "ParameterType": "String",
+          "ValueId": "8192",
+          "ValueText": "0.071\" (1.80mm)"
+        },
+        {
+          "ParameterId": 508,
+          "ParameterText": "Lead Spacing",
+          "ParameterType": "String",
+          "ValueId": "1",
+          "ValueText": "-"
+        }
+      ]
+    }
+  },
+  {
+    "Description": "Connector",
+    "Designator": "J1, J4, J5, J6, J9",
+    "Quantity": "5",
+    "MPN": "61729-0010BLF",
+    "Line": 11,
+    "Part Class": "Review",
+    "Classification Reason": "Connector / Through-hole hint detected from designator/footprint; confirm manually",
+    "Install": true,
+    "Purchase": true,
+    "No of Leads": "",
+    "Validation Notes": "Part Class needs review",
+    "__customerIssues": [],
+    "__errorFlags": {
+      "mpn": false,
+      "qty": false,
+      "designator": false,
+      "leads": false
+    },
+    "__digikey": {
+      "digikeyPartNumber": "609-1039-ND",
+      "manufacturerPartNumber": "61729-0010BLF",
+      "manufacturer": "Amphenol ICC (FCI)",
+      "description": "CONN RCPT USB2.0 TYPEB 4POS R/A",
+      "packageType": "Tube",
+      "mountingType": "Through Hole, Right Angle",
+      "quantityAvailable": 37572,
+      "unitPrice": 1.99,
+      "productUrl": "https://www.digikey.com/en/products/detail/amphenol-cs-fci/61729-0010BLF/1001353",
+      "photoUrl": "https://mm.digikey.com/Volume0/opasdata/d220001/medias/images/579/61729-0010BLF.jpg",
+      "parameters": [
+        {
+          "ParameterId": 28,
+          "ParameterText": "Connector Type",
+          "ParameterType": "String",
+          "ValueId": "418379",
+          "ValueText": "USB-B (USB TYPE-B)"
+        },
+        {
+          "ParameterId": 27,
+          "ParameterText": "Number of Contacts",
+          "ParameterType": "String",
+          "ValueId": "203167",
+          "ValueText": "4"
+        },
+        {
+          "ParameterId": 29,
+          "ParameterText": "Gender",
+          "ParameterType": "String",
+          "ValueId": "392960",
+          "ValueText": "Receptacle"
+        },
+        {
+          "ParameterId": 392,
+          "ParameterText": "Specifications",
+          "ParameterType": "String",
+          "ValueId": "418468",
+          "ValueText": "USB 2.0"
+        },
+        {
+          "ParameterId": 69,
+          "ParameterText": "Mounting Type",
+          "ParameterType": "String",
+          "ValueId": "411921",
+          "ValueText": "Through Hole, Right Angle"
+        },
+        {
+          "ParameterId": 1061,
+          "ParameterText": "Mounting Feature",
+          "ParameterType": "String",
+          "ValueId": "356134",
+          "ValueText": "Horizontal"
+        },
+        {
+          "ParameterId": 589,
+          "ParameterText": "Termination",
+          "ParameterType": "String",
+          "ValueId": "405002",
+          "ValueText": "Solder"
+        },
+        {
+          "ParameterId": 5,
+          "ParameterText": "Features",
+          "ParameterType": "String",
+          "ValueId": "321421",
+          "ValueText": "Board Lock"
+        },
+        {
+          "ParameterId": 697,
+          "ParameterText": "Ingress Protection",
+          "ParameterType": "String",
+          "ValueId": "1",
+          "ValueText": "-"
+        },
+        {
+          "ParameterId": 252,
+          "ParameterText": "Operating Temperature",
+          "ParameterType": "String",
+          "ValueId": "243000",
+          "ValueText": "-55°C ~ 85°C"
+        },
+        {
+          "ParameterId": 2171,
+          "ParameterText": "Number of Ports",
+          "ParameterType": "Double",
+          "ValueId": "1",
+          "ValueText": "1"
+        },
+        {
+          "ParameterId": 66,
+          "ParameterText": "Current Rating (Amps)",
+          "ParameterType": "String",
+          "ValueId": "119750",
+          "ValueText": "1A"
+        },
+        {
+          "ParameterId": 14,
+          "ParameterText": "Voltage - Rated",
+          "ParameterType": "String",
+          "ValueId": "1",
+          "ValueText": "-"
+        },
+        {
+          "ParameterId": 1499,
+          "ParameterText": "Mating Cycles",
+          "ParameterType": "Double",
+          "ValueId": "1500",
+          "ValueText": "1500"
+        },
+        {
+          "ParameterId": 80,
+          "ParameterText": "Shielding",
+          "ParameterType": "String",
+          "ValueId": "402031",
+          "ValueText": "Shielded"
+        }
+      ]
+    }
+  },
+  {
+    "Description": "CONN HEADER 2X5 0.1\" 10POS GOLD STRAIGHT SHROUDED SBH11-PBPC-D05-ST-BK",
+    "Designator": "J2",
+    "Quantity": "1",
+    "MPN": "SBH11-PBPC-D05-ST-BK",
+    "Line": 12,
+    "Part Class": "Review",
+    "Classification Reason": "Connector / Through-hole hint detected from designator/footprint; confirm manually",
+    "Install": true,
+    "Purchase": true,
+    "No of Leads": "",
+    "Validation Notes": "Part Class needs review",
+    "__customerIssues": [],
+    "__errorFlags": {
+      "mpn": false,
+      "qty": false,
+      "designator": false,
+      "leads": false
+    },
+    "__digikey": {
+      "digikeyPartNumber": "S9169-ND",
+      "manufacturerPartNumber": "SBH11-PBPC-D05-ST-BK",
+      "manufacturer": "Sullins Connector Solutions",
+      "description": "CONN HEADER VERT 10POS 2.54MM",
+      "packageType": "Tray",
+      "mountingType": "Through Hole",
+      "quantityAvailable": 150375,
+      "unitPrice": 0.26,
+      "productUrl": "https://www.digikey.com/en/products/detail/sullins-connector-solutions/SBH11-PBPC-D05-ST-BK/1990062",
+      "photoUrl": "https://mm.digikey.com/Volume0/opasdata/d220001/medias/images/641/SBH11-PBPC-D05-ST-BK.JPG",
+      "parameters": [
+        {
+          "ParameterId": 28,
+          "ParameterText": "Connector Type",
+          "ParameterType": "String",
+          "ValueId": "353507",
+          "ValueText": "Header"
+        },
+        {
+          "ParameterId": 512,
+          "ParameterText": "Contact Type",
+          "ParameterType": "String",
+          "ValueId": "371353",
+          "ValueText": "Male Pin"
+        },
+        {
+          "ParameterId": 1790,
+          "ParameterText": "Pitch - Mating",
+          "ParameterType": "String",
+          "ValueId": "9726",
+          "ValueText": "0.100\" (2.54mm)"
+        },
+        {
+          "ParameterId": 88,
+          "ParameterText": "Number of Positions",
+          "ParameterType": "String",
+          "ValueId": "63986",
+          "ValueText": "10"
+        },
+        {
+          "ParameterId": 90,
+          "ParameterText": "Number of Rows",
+          "ParameterType": "String",
+          "ValueId": "121326",
+          "ValueText": "2"
+        },
+        {
+          "ParameterId": 2024,
+          "ParameterText": "Row Spacing - Mating",
+          "ParameterType": "String",
+          "ValueId": "9726",
+          "ValueText": "0.100\" (2.54mm)"
+        },
+        {
+          "ParameterId": 564,
+          "ParameterText": "Number of Positions Loaded",
+          "ParameterType": "String",
+          "ValueId": "312745",
+          "ValueText": "All"
+        },
+        {
+          "ParameterId": 91,
+          "ParameterText": "Style",
+          "ParameterType": "String",
+          "ValueId": "321618",
+          "ValueText": "Board to Board or Cable"
+        },
+        {
+          "ParameterId": 2021,
+          "ParameterText": "Shrouding",
+          "ParameterType": "String",
+          "ValueId": "402177",
+          "ValueText": "Shrouded - 4 Wall"
+        },
+        {
+          "ParameterId": 69,
+          "ParameterText": "Mounting Type",
+          "ParameterType": "String",
+          "ValueId": "411897",
+          "ValueText": "Through Hole"
+        },
+        {
+          "ParameterId": 589,
+          "ParameterText": "Termination",
+          "ParameterType": "String",
+          "ValueId": "405002",
+          "ValueText": "Solder"
+        },
+        {
+          "ParameterId": 518,
+          "ParameterText": "Fastening Type",
+          "ParameterType": "String",
+          "ValueId": "390971",
+          "ValueText": "Push-Pull"
+        },
+        {
+          "ParameterId": 2025,
+          "ParameterText": "Contact Length - Mating",
+          "ParameterType": "String",
+          "ValueId": "1",
+          "ValueText": "-"
+        },
+        {
+          "ParameterId": 2012,
+          "ParameterText": "Contact Length - Post",
+          "ParameterType": "String",
+          "ValueId": "10308",
+          "ValueText": "0.118\" (3.00mm)"
+        },
+        {
+          "ParameterId": 2022,
+          "ParameterText": "Overall Contact Length",
+          "ParameterType": "String",
+          "ValueId": "1",
+          "ValueText": "-"
+        },
+        {
+          "ParameterId": 2018,
+          "ParameterText": "Insulation Height",
+          "ParameterType": "String",
+          "ValueId": "20185",
+          "ValueText": "0.358\" (9.10mm)"
+        },
+        {
+          "ParameterId": 2011,
+          "ParameterText": "Contact Shape",
+          "ParameterType": "String",
+          "ValueId": "406666",
+          "ValueText": "Square"
+        },
+        {
+          "ParameterId": 1791,
+          "ParameterText": "Contact Finish - Mating",
+          "ParameterType": "String",
+          "ValueId": "350796",
+          "ValueText": "Gold"
+        },
+        {
+          "ParameterId": 1792,
+          "ParameterText": "Contact Finish Thickness - Mating",
+          "ParameterType": "String",
+          "ValueId": "347757",
+          "ValueText": "Flash"
+        },
+        {
+          "ParameterId": 1795,
+          "ParameterText": "Contact Finish - Post",
+          "ParameterType": "String",
+          "ValueId": "350796",
+          "ValueText": "Gold"
+        },
+        {
+          "ParameterId": 1084,
+          "ParameterText": "Contact Material",
+          "ParameterType": "String",
+          "ValueId": "322862",
+          "ValueText": "Brass"
+        },
+        {
+          "ParameterId": 2023,
+          "ParameterText": "Insulation Material",
+          "ParameterType": "String",
+          "ValueId": "388448",
+          "ValueText": "Polybutylene Terephthalate (PBT)"
+        },
+        {
+          "ParameterId": 5,
+          "ParameterText": "Features",
+          "ParameterType": "String",
+          "ValueId": "362519",
+          "ValueText": "Keying Slot"
+        },
+        {
+          "ParameterId": 252,
+          "ParameterText": "Operating Temperature",
+          "ParameterType": "String",
+          "ValueId": "212434",
+          "ValueText": "-40°C ~ 105°C"
+        },
+        {
+          "ParameterId": 697,
+          "ParameterText": "Ingress Protection",
+          "ParameterType": "String",
+          "ValueId": "1",
+          "ValueText": "-"
+        },
+        {
+          "ParameterId": 903,
+          "ParameterText": "Material Flammability Rating",
+          "ParameterType": "String",
+          "ValueId": "417627",
+          "ValueText": "UL94 V-0"
+        },
+        {
+          "ParameterId": 1693,
+          "ParameterText": "Insulation Color",
+          "ParameterType": "String",
+          "ValueId": "319929",
+          "ValueText": "Black"
+        },
+        {
+          "ParameterId": 66,
+          "ParameterText": "Current Rating (Amps)",
+          "ParameterType": "String",
+          "ValueId": "201594",
+          "ValueText": "3A"
+        },
+        {
+          "ParameterId": 63,
+          "ParameterText": "Voltage Rating",
+          "ParameterType": "String",
+          "ValueId": "1",
+          "ValueText": "-"
+        }
+      ]
+    }
+  },
+  {
+    "Description": "DIN 3C male angled 30pin, PL2",
+    "Designator": "J3",
+    "Quantity": "1",
+    "MPN": "9251306921",
+    "Line": 13,
+    "Part Class": "Review",
+    "Classification Reason": "Connector / Through-hole hint detected from designator/footprint; confirm manually",
+    "Install": true,
+    "Purchase": true,
+    "No of Leads": "",
+    "Validation Notes": "Part Class needs review",
+    "__customerIssues": [],
+    "__errorFlags": {
+      "mpn": false,
+      "qty": false,
+      "designator": false,
+      "leads": false
+    },
+    "__digikey": {
+      "digikeyPartNumber": "1195-1877-ND",
+      "manufacturerPartNumber": "09251306921",
+      "manufacturer": "HARTING",
+      "description": "CONN DIN HDR 30POS",
+      "packageType": "Bulk",
+      "mountingType": "Through Hole, Right Angle",
+      "quantityAvailable": 2918,
+      "unitPrice": 5.32,
+      "productUrl": "https://www.digikey.com/en/products/detail/harting/09251306921/3180460",
+      "photoUrl": "https://mm.digikey.com/Volume0/opasdata/d220001/medias/images/505/09251306921.JPG",
+      "parameters": [
+        {
+          "ParameterId": 28,
+          "ParameterText": "Connector Type",
+          "ParameterType": "String",
+          "ValueId": "353535",
+          "ValueText": "Header, Male Pins"
+        },
+        {
+          "ParameterId": 88,
+          "ParameterText": "Number of Positions",
+          "ParameterType": "String",
+          "ValueId": "180528",
+          "ValueText": "30"
+        },
+        {
+          "ParameterId": 564,
+          "ParameterText": "Number of Positions Loaded",
+          "ParameterType": "String",
+          "ValueId": "312745",
+          "ValueText": "All"
+        },
+        {
+          "ParameterId": 89,
+          "ParameterText": "Pitch",
+          "ParameterType": "String",
+          "ValueId": "9726",
+          "ValueText": "0.100\" (2.54mm)"
+        },
+        {
+          "ParameterId": 2172,
+          "ParameterText": "Number of Rows",
+          "ParameterType": "Double",
+          "ValueId": "3",
+          "ValueText": "3"
+        },
+        {
+          "ParameterId": 91,
+          "ParameterText": "Style",
+          "ParameterType": "String",
+          "ValueId": "201788",
+          "ValueText": "3C"
+        },
+        {
+          "ParameterId": 723,
+          "ParameterText": "Level, Class",
+          "ParameterType": "Double",
+          "ValueId": "2",
+          "ValueText": "2"
+        },
+        {
+          "ParameterId": 69,
+          "ParameterText": "Mounting Type",
+          "ParameterType": "String",
+          "ValueId": "411921",
+          "ValueText": "Through Hole, Right Angle"
+        },
+        {
+          "ParameterId": 589,
+          "ParameterText": "Termination",
+          "ParameterType": "String",
+          "ValueId": "405002",
+          "ValueText": "Solder"
+        },
+        {
+          "ParameterId": 5,
+          "ParameterText": "Features",
+          "ParameterType": "String",
+          "ValueId": "1",
+          "ValueText": "-"
+        },
+        {
+          "ParameterId": 30,
+          "ParameterText": "Contact Finish",
+          "ParameterType": "String",
+          "ValueId": "350796",
+          "ValueText": "Gold"
+        },
+        {
+          "ParameterId": 834,
+          "ParameterText": "Contact Finish Thickness",
+          "ParameterType": "String",
+          "ValueId": "347757",
+          "ValueText": "Flash"
+        }
+      ]
+    }
+  },
+  {
+    "Description": "10/100/1000 BaseT, 8P10C, Single Port, Horizontal, Shielded, LED, Through Hole, RJ45 with Integrated Magnetics Modular Connector",
+    "Designator": "J7",
+    "Quantity": "1",
+    "MPN": "CRJ007-MLG-TH",
+    "Line": 14,
+    "Part Class": "Review",
+    "Classification Reason": "Connector / Through-hole hint detected from designator/footprint; confirm manually",
+    "Install": true,
+    "Purchase": true,
+    "No of Leads": "",
+    "Validation Notes": "Part Class needs review",
+    "__customerIssues": [],
+    "__errorFlags": {
+      "mpn": false,
+      "qty": false,
+      "designator": false,
+      "leads": false
+    },
+    "__digikey": {
+      "digikeyPartNumber": "2223-CRJ007-MLG-TH-ND",
+      "manufacturerPartNumber": "CRJ007-MLG-TH",
+      "manufacturer": "Same Sky (Formerly CUI Devices)",
+      "description": "CONN JACK 1PORT PCB",
+      "packageType": "Tray",
+      "mountingType": "Through Hole",
+      "quantityAvailable": 2100,
+      "unitPrice": 7.59,
+      "productUrl": "https://www.digikey.com/en/products/detail/same-sky-formerly-cui-devices/CRJ007-MLG-TH/14322806",
+      "photoUrl": "https://mm.digikey.com/Volume0/opasdata/d220001/medias/images/2640/MFG_CRJ007-MLG-TH.jpg",
+      "parameters": [
+        {
+          "ParameterId": 28,
+          "ParameterText": "Connector Type",
+          "ParameterType": "String",
+          "ValueId": "397074",
+          "ValueText": "RJ45"
+        },
+        {
+          "ParameterId": 2171,
+          "ParameterText": "Number of Ports",
+          "ParameterType": "Double",
+          "ValueId": "1",
+          "ValueText": "1"
+        },
+        {
+          "ParameterId": 2172,
+          "ParameterText": "Number of Rows",
+          "ParameterType": "Double",
+          "ValueId": "1",
+          "ValueText": "1"
+        },
+        {
+          "ParameterId": 405,
+          "ParameterText": "Applications",
+          "ParameterType": "String",
+          "ValueId": "66787",
+          "ValueText": "10/100/1000 Base-T"
+        },
+        {
+          "ParameterId": 69,
+          "ParameterText": "Mounting Type",
+          "ParameterType": "String",
+          "ValueId": "411897",
+          "ValueText": "Through Hole"
+        },
+        {
+          "ParameterId": 208,
+          "ParameterText": "Orientation",
+          "ParameterType": "String",
+          "ValueId": "298923",
+          "ValueText": "90° Angle (Right)"
+        },
+        {
+          "ParameterId": 589,
+          "ParameterText": "Termination",
+          "ParameterType": "String",
+          "ValueId": "405002",
+          "ValueText": "Solder"
+        },
+        {
+          "ParameterId": 759,
+          "ParameterText": "Height Above Board",
+          "ParameterType": "String",
+          "ValueId": "26660",
+          "ValueText": "0.535\" (13.60mm)"
+        },
+        {
+          "ParameterId": 596,
+          "ParameterText": "LED Color",
+          "ParameterType": "String",
+          "ValueId": "423286",
+          "ValueText": "Yellow, Green - Yellow, Green"
+        },
+        {
+          "ParameterId": 758,
+          "ParameterText": "Number of Cores per Jack",
+          "ParameterType": "String",
+          "ValueId": "281410",
+          "ValueText": "8"
+        },
+        {
+          "ParameterId": 80,
+          "ParameterText": "Shielding",
+          "ParameterType": "String",
+          "ValueId": "402038",
+          "ValueText": "Shielded, EMI Finger"
+        },
+        {
+          "ParameterId": 5,
+          "ParameterText": "Features",
+          "ParameterType": "String",
+          "ValueId": "321421",
+          "ValueText": "Board Lock"
+        },
+        {
+          "ParameterId": 760,
+          "ParameterText": "Tab Direction",
+          "ParameterType": "String",
+          "ValueId": "340317",
+          "ValueText": "Down"
+        },
+        {
+          "ParameterId": 1084,
+          "ParameterText": "Contact Material",
+          "ParameterType": "String",
+          "ValueId": "386549",
+          "ValueText": "Phosphor Bronze"
+        },
+        {
+          "ParameterId": 30,
+          "ParameterText": "Contact Finish",
+          "ParameterType": "String",
+          "ValueId": "350796",
+          "ValueText": "Gold"
+        },
+        {
+          "ParameterId": 252,
+          "ParameterText": "Operating Temperature",
+          "ParameterType": "String",
+          "ValueId": "38976",
+          "ValueText": "0°C ~ 70°C"
+        }
+      ]
+    }
+  },
+  {
+    "Description": "CONN HEADER 2POS .100 VERT GOLD FCI 68000-102HLF",
+    "Designator": "J8",
+    "Quantity": "1",
+    "MPN": "68000-102HLF",
+    "Line": 15,
+    "Part Class": "Review",
+    "Classification Reason": "Connector / Through-hole hint detected from designator/footprint; confirm manually",
+    "Install": true,
+    "Purchase": true,
+    "No of Leads": "",
+    "Validation Notes": "Part Class needs review",
+    "__customerIssues": [],
+    "__errorFlags": {
+      "mpn": false,
+      "qty": false,
+      "designator": false,
+      "leads": false
+    },
+    "__digikey": {
+      "digikeyPartNumber": "609-3500-ND",
+      "manufacturerPartNumber": "68000-102HLF",
+      "manufacturer": "Amphenol ICC (FCI)",
+      "description": "CONN HEADER VERT 2POS 2.54MM",
+      "packageType": "Bag",
+      "mountingType": "Through Hole",
+      "quantityAvailable": 70717,
+      "unitPrice": 0.23,
+      "productUrl": "https://www.digikey.com/en/products/detail/amphenol-cs-fci/68000-102HLF/1493545",
+      "photoUrl": "https://mm.digikey.com/Volume0/opasdata/d220001/medias/images/308/68000-2-pin-gold.jpg",
+      "parameters": [
+        {
+          "ParameterId": 28,
+          "ParameterText": "Connector Type",
+          "ParameterType": "String",
+          "ValueId": "353507",
+          "ValueText": "Header"
+        },
+        {
+          "ParameterId": 512,
+          "ParameterText": "Contact Type",
+          "ParameterType": "String",
+          "ValueId": "371353",
+          "ValueText": "Male Pin"
+        },
+        {
+          "ParameterId": 1790,
+          "ParameterText": "Pitch - Mating",
+          "ParameterType": "String",
+          "ValueId": "9726",
+          "ValueText": "0.100\" (2.54mm)"
+        },
+        {
+          "ParameterId": 88,
+          "ParameterText": "Number of Positions",
+          "ParameterType": "String",
+          "ValueId": "121326",
+          "ValueText": "2"
+        },
+        {
+          "ParameterId": 90,
+          "ParameterText": "Number of Rows",
+          "ParameterType": "String",
+          "ValueId": "39665",
+          "ValueText": "1"
+        },
+        {
+          "ParameterId": 2024,
+          "ParameterText": "Row Spacing - Mating",
+          "ParameterType": "String",
+          "ValueId": "1",
+          "ValueText": "-"
+        },
+        {
+          "ParameterId": 564,
+          "ParameterText": "Number of Positions Loaded",
+          "ParameterType": "String",
+          "ValueId": "312745",
+          "ValueText": "All"
+        },
+        {
+          "ParameterId": 91,
+          "ParameterText": "Style",
+          "ParameterType": "String",
+          "ValueId": "321611",
+          "ValueText": "Board to Board"
+        },
+        {
+          "ParameterId": 2021,
+          "ParameterText": "Shrouding",
+          "ParameterType": "String",
+          "ValueId": "417859",
+          "ValueText": "Unshrouded"
+        },
+        {
+          "ParameterId": 69,
+          "ParameterText": "Mounting Type",
+          "ParameterType": "String",
+          "ValueId": "411897",
+          "ValueText": "Through Hole"
+        },
+        {
+          "ParameterId": 589,
+          "ParameterText": "Termination",
+          "ParameterType": "String",
+          "ValueId": "405002",
+          "ValueText": "Solder"
+        },
+        {
+          "ParameterId": 518,
+          "ParameterText": "Fastening Type",
+          "ParameterType": "String",
+          "ValueId": "390971",
+          "ValueText": "Push-Pull"
+        },
+        {
+          "ParameterId": 2025,
+          "ParameterText": "Contact Length - Mating",
+          "ParameterType": "String",
+          "ValueId": "15230",
+          "ValueText": "0.230\" (5.84mm)"
+        },
+        {
+          "ParameterId": 2012,
+          "ParameterText": "Contact Length - Post",
+          "ParameterType": "String",
+          "ValueId": "9328",
+          "ValueText": "0.095\" (2.41mm)"
+        },
+        {
+          "ParameterId": 2022,
+          "ParameterText": "Overall Contact Length",
+          "ParameterType": "String",
+          "ValueId": "22765",
+          "ValueText": "0.425\" (10.80mm)"
+        },
+        {
+          "ParameterId": 2018,
+          "ParameterText": "Insulation Height",
+          "ParameterType": "String",
+          "ValueId": "9726",
+          "ValueText": "0.100\" (2.54mm)"
+        },
+        {
+          "ParameterId": 2011,
+          "ParameterText": "Contact Shape",
+          "ParameterType": "String",
+          "ValueId": "406666",
+          "ValueText": "Square"
+        },
+        {
+          "ParameterId": 1791,
+          "ParameterText": "Contact Finish - Mating",
+          "ParameterType": "String",
+          "ValueId": "350809",
+          "ValueText": "Gold or Gold, GXT™"
+        },
+        {
+          "ParameterId": 1792,
+          "ParameterText": "Contact Finish Thickness - Mating",
+          "ParameterType": "String",
+          "ValueId": "180903",
+          "ValueText": "30.0µin (0.76µm)"
+        },
+        {
+          "ParameterId": 1795,
+          "ParameterText": "Contact Finish - Post",
+          "ParameterType": "String",
+          "ValueId": "1",
+          "ValueText": "-"
+        },
+        {
+          "ParameterId": 1084,
+          "ParameterText": "Contact Material",
+          "ParameterType": "String",
+          "ValueId": "386549",
+          "ValueText": "Phosphor Bronze"
+        },
+        {
+          "ParameterId": 2023,
+          "ParameterText": "Insulation Material",
+          "ParameterType": "String",
+          "ValueId": "1",
+          "ValueText": "-"
+        },
+        {
+          "ParameterId": 5,
+          "ParameterText": "Features",
+          "ParameterType": "String",
+          "ValueId": "1",
+          "ValueText": "-"
+        },
+        {
+          "ParameterId": 252,
+          "ParameterText": "Operating Temperature",
+          "ParameterType": "String",
+          "ValueId": "262175",
+          "ValueText": "-65°C ~ 125°C"
+        },
+        {
+          "ParameterId": 697,
+          "ParameterText": "Ingress Protection",
+          "ParameterType": "String",
+          "ValueId": "1",
+          "ValueText": "-"
+        },
+        {
+          "ParameterId": 903,
+          "ParameterText": "Material Flammability Rating",
+          "ParameterType": "String",
+          "ValueId": "417627",
+          "ValueText": "UL94 V-0"
+        },
+        {
+          "ParameterId": 1693,
+          "ParameterText": "Insulation Color",
+          "ParameterType": "String",
+          "ValueId": "319929",
+          "ValueText": "Black"
+        },
+        {
+          "ParameterId": 66,
+          "ParameterText": "Current Rating (Amps)",
+          "ParameterType": "String",
+          "ValueId": "201653",
+          "ValueText": "3A per Contact"
+        },
+        {
+          "ParameterId": 63,
+          "ParameterText": "Voltage Rating",
+          "ParameterType": "String",
+          "ValueId": "1",
+          "ValueText": "-"
+        }
+      ]
+    }
+  },
+  {
+    "Description": "RES SMD 20K OHM 1% 1/8W 0603",
+    "Designator": "R2, R3, R5, R6, R19, R35, R36",
+    "Quantity": "7",
+    "MPN": "CRCW060320K0FKEA",
+    "Line": 16,
+    "Part Class": "SMT 0603",
+    "Classification Reason": "Matched 0603 size rule",
+    "Install": true,
+    "Purchase": true,
+    "No of Leads": "",
+    "Validation Notes": "",
+    "__customerIssues": [],
+    "__errorFlags": {
+      "mpn": false,
+      "qty": false,
+      "designator": false,
+      "leads": false
+    },
+    "__digikey": {
+      "digikeyPartNumber": "541-20.0KHTR-ND",
+      "manufacturerPartNumber": "CRCW060320K0FKEA",
+      "manufacturer": "Vishay Dale",
+      "description": "RES SMD 20K OHM 1% 1/8W 0603",
+      "packageType": "Tape & Reel (TR)",
+      "mountingType": "",
+      "quantityAvailable": 751469,
+      "unitPrice": 0.1,
+      "productUrl": "https://www.digikey.com/en/products/detail/vishay-dale/CRCW060320K0FKEA/1174814",
+      "photoUrl": "https://mm.digikey.com/Volume0/opasdata/d220001/medias/images/2491/CRCW%200603%20%281608metric%29.jpg",
+      "parameters": [
+        {
+          "ParameterId": 2085,
+          "ParameterText": "Resistance",
+          "ParameterType": "UnitOfMeasure",
+          "ValueId": "20 kOhms",
+          "ValueText": "20 kOhms"
+        },
+        {
+          "ParameterId": 3,
+          "ParameterText": "Tolerance",
+          "ParameterType": "String",
+          "ValueId": "1131",
+          "ValueText": "±1%"
+        },
+        {
+          "ParameterId": 2,
+          "ParameterText": "Power (Watts)",
+          "ParameterType": "String",
+          "ValueId": "10879",
+          "ValueText": "0.125W, 1/8W"
+        },
+        {
+          "ParameterId": 174,
+          "ParameterText": "Composition",
+          "ParameterType": "String",
+          "ValueId": "411742",
+          "ValueText": "Thick Film"
+        },
+        {
+          "ParameterId": 5,
+          "ParameterText": "Features",
+          "ParameterType": "String",
+          "ValueId": "316914",
+          "ValueText": "Automotive AEC-Q200"
+        },
+        {
+          "ParameterId": 17,
+          "ParameterText": "Temperature Coefficient",
+          "ParameterType": "String",
+          "ValueId": "1378",
+          "ValueText": "±100ppm/°C"
+        },
+        {
+          "ParameterId": 252,
+          "ParameterText": "Operating Temperature",
+          "ParameterType": "String",
+          "ValueId": "242934",
+          "ValueText": "-55°C ~ 155°C"
+        },
+        {
+          "ParameterId": 16,
+          "ParameterText": "Package / Case",
+          "ParameterType": "String",
+          "ValueId": "39246",
+          "ValueText": "0603 (1608 Metric)"
+        },
+        {
+          "ParameterId": 1291,
+          "ParameterText": "Supplier Device Package",
+          "ParameterType": "String",
+          "ValueId": "39245",
+          "ValueText": "0603"
+        },
+        {
+          "ParameterId": 707,
+          "ParameterText": "Ratings",
+          "ParameterType": "String",
+          "ValueId": "1",
+          "ValueText": "-"
+        },
+        {
+          "ParameterId": 46,
+          "ParameterText": "Size / Dimension",
+          "ParameterType": "String",
+          "ValueId": "7641",
+          "ValueText": "0.061\" L x 0.033\" W (1.55mm x 0.85mm)"
+        },
+        {
+          "ParameterId": 1500,
+          "ParameterText": "Height - Seated (Max)",
+          "ParameterType": "String",
+          "ValueId": "5212",
+          "ValueText": "0.020\" (0.50mm)"
+        },
+        {
+          "ParameterId": 1127,
+          "ParameterText": "Number of Terminations",
+          "ParameterType": "Double",
+          "ValueId": "2",
+          "ValueText": "2"
+        },
+        {
+          "ParameterId": 1531,
+          "ParameterText": "Failure Rate",
+          "ParameterType": "String",
+          "ValueId": "1",
+          "ValueText": "-"
+        }
+      ]
+    }
+  },
+  {
+    "Description": "165R 0.1W 1% 0603 (1608 Metric)  SMD",
+    "Designator": "R26, R33, R34",
     "Quantity": "3",
-    "MPN": "RK73H1JTTD4702F",
-    "Description": "RES 47K OHM 1% 1/10W 0603",
+    "MPN": "RC0603FR-07165RL",
+    "Line": 17,
     "Part Class": "SMT 0603",
     "Classification Reason": "Matched 0603 size rule",
-    "No of Leads": "",
     "Install": true,
     "Purchase": true,
-    "DigiKey Photo": "",
-    "DigiKey Description": "",
-    "DigiKey Package": "",
-    "DigiKey Mounting": "",
-    "DigiKey Manufacturer": "",
-    "DigiKey Part Number": "",
-    "DigiKey MPN": "",
-    "DigiKey URL": "",
+    "No of Leads": "",
     "Validation Notes": "",
-    "Designator": "R3, R4, R10",
-    "Comments": "47k",
-    "Manufacturer": "KOA",
-    "Footprint": "0603",
-    "LIBREF": "RESISTOR_0603",
     "__customerIssues": [],
     "__errorFlags": {
       "mpn": false,
       "qty": false,
       "designator": false,
       "leads": false
+    },
+    "__digikey": {
+      "digikeyPartNumber": "311-165HRTR-ND",
+      "manufacturerPartNumber": "RC0603FR-07165RL",
+      "manufacturer": "YAGEO",
+      "description": "RES 165 OHM 1% 1/10W 0603",
+      "packageType": "Tape & Reel (TR)",
+      "mountingType": "",
+      "quantityAvailable": 48107,
+      "unitPrice": 0.1,
+      "productUrl": "https://www.digikey.com/en/products/detail/yageo/RC0603FR-07165RL/726976",
+      "photoUrl": "https://mm.digikey.com/Volume0/opasdata/d220001/medias/images/4848/13_0603-%281608-metric%29.jpg",
+      "parameters": [
+        {
+          "ParameterId": 2085,
+          "ParameterText": "Resistance",
+          "ParameterType": "UnitOfMeasure",
+          "ValueId": "165 Ohms",
+          "ValueText": "165 Ohms"
+        },
+        {
+          "ParameterId": 3,
+          "ParameterText": "Tolerance",
+          "ParameterType": "String",
+          "ValueId": "1131",
+          "ValueText": "±1%"
+        },
+        {
+          "ParameterId": 2,
+          "ParameterText": "Power (Watts)",
+          "ParameterType": "String",
+          "ValueId": "14064",
+          "ValueText": "0.1W, 1/10W"
+        },
+        {
+          "ParameterId": 174,
+          "ParameterText": "Composition",
+          "ParameterType": "String",
+          "ValueId": "411742",
+          "ValueText": "Thick Film"
+        },
+        {
+          "ParameterId": 5,
+          "ParameterText": "Features",
+          "ParameterType": "String",
+          "ValueId": "376928",
+          "ValueText": "Moisture Resistant"
+        },
+        {
+          "ParameterId": 17,
+          "ParameterText": "Temperature Coefficient",
+          "ParameterType": "String",
+          "ValueId": "1378",
+          "ValueText": "±100ppm/°C"
+        },
+        {
+          "ParameterId": 252,
+          "ParameterText": "Operating Temperature",
+          "ParameterType": "String",
+          "ValueId": "242934",
+          "ValueText": "-55°C ~ 155°C"
+        },
+        {
+          "ParameterId": 16,
+          "ParameterText": "Package / Case",
+          "ParameterType": "String",
+          "ValueId": "39246",
+          "ValueText": "0603 (1608 Metric)"
+        },
+        {
+          "ParameterId": 1291,
+          "ParameterText": "Supplier Device Package",
+          "ParameterType": "String",
+          "ValueId": "39245",
+          "ValueText": "0603"
+        },
+        {
+          "ParameterId": 46,
+          "ParameterText": "Size / Dimension",
+          "ParameterType": "String",
+          "ValueId": "7802",
+          "ValueText": "0.063\" L x 0.031\" W (1.60mm x 0.80mm)"
+        },
+        {
+          "ParameterId": 1500,
+          "ParameterText": "Height - Seated (Max)",
+          "ParameterType": "String",
+          "ValueId": "5314",
+          "ValueText": "0.022\" (0.55mm)"
+        },
+        {
+          "ParameterId": 1127,
+          "ParameterText": "Number of Terminations",
+          "ParameterType": "Double",
+          "ValueId": "2",
+          "ValueText": "2"
+        },
+        {
+          "ParameterId": 1531,
+          "ParameterText": "Failure Rate",
+          "ParameterType": "String",
+          "ValueId": "1",
+          "ValueText": "-"
+        }
+      ]
     }
   },
   {
-    "Line": "29",
-    "Quantity": "4",
-    "MPN": "RK73H1JTTD1003F",
-    "Description": "RES 100K OHM 1% 1/10W 0603",
-    "Part Class": "SMT 0603",
-    "Classification Reason": "Matched 0603 size rule",
-    "No of Leads": "",
+    "Description": "IC REG LINEAR 5V 300MA SOT-223-3",
+    "Designator": "U1, U2, U4, U5, U6",
+    "Quantity": "5",
+    "MPN": "LT1521CST-5#PBF",
+    "Line": 18,
+    "Part Class": "Active IC",
+    "Classification Reason": "Matched IC rule",
     "Install": true,
     "Purchase": true,
-    "DigiKey Photo": "",
-    "DigiKey Description": "",
-    "DigiKey Package": "",
-    "DigiKey Mounting": "",
-    "DigiKey Manufacturer": "",
-    "DigiKey Part Number": "",
-    "DigiKey MPN": "",
-    "DigiKey URL": "",
+    "No of Leads": "",
     "Validation Notes": "",
-    "Designator": "R5, R8, R16, R20",
-    "Comments": "100k",
-    "Manufacturer": "KOA",
-    "Footprint": "0603",
-    "LIBREF": "RESISTOR_0603",
     "__customerIssues": [],
     "__errorFlags": {
       "mpn": false,
       "qty": false,
       "designator": false,
       "leads": false
+    },
+    "__digikey": {
+      "digikeyPartNumber": "LT1521CST-5#PBF-ND",
+      "manufacturerPartNumber": "LT1521CST-5#PBF",
+      "manufacturer": "Analog Devices Inc.",
+      "description": "IC REG LINEAR 5V 300MA SOT-223-3",
+      "packageType": "Tube",
+      "mountingType": "Surface Mount",
+      "quantityAvailable": 269,
+      "unitPrice": 6.76,
+      "productUrl": "https://www.digikey.com/en/products/detail/analog-devices-inc/LT1521CST-5-PBF/890451",
+      "photoUrl": "https://mm.digikey.com/Volume0/opasdata/d220001/medias/images/5061/505%7E05-08-1630%7EST%7E4.JPG",
+      "parameters": [
+        {
+          "ParameterId": 255,
+          "ParameterText": "Output Configuration",
+          "ParameterType": "String",
+          "ValueId": "389019",
+          "ValueText": "Positive"
+        },
+        {
+          "ParameterId": 41,
+          "ParameterText": "Output Type",
+          "ParameterType": "String",
+          "ValueId": "347431",
+          "ValueText": "Fixed"
+        },
+        {
+          "ParameterId": 1065,
+          "ParameterText": "Number of Regulators",
+          "ParameterType": "Double",
+          "ValueId": "1",
+          "ValueText": "1"
+        },
+        {
+          "ParameterId": 573,
+          "ParameterText": "Voltage - Input (Max)",
+          "ParameterType": "String",
+          "ValueId": "143803",
+          "ValueText": "20V"
+        },
+        {
+          "ParameterId": 1779,
+          "ParameterText": "Voltage - Output (Min/Fixed)",
+          "ParameterType": "String",
+          "ValueId": "249171",
+          "ValueText": "5V"
+        },
+        {
+          "ParameterId": 1429,
+          "ParameterText": "Voltage - Output (Max)",
+          "ParameterType": "String",
+          "ValueId": "1",
+          "ValueText": "-"
+        },
+        {
+          "ParameterId": 2065,
+          "ParameterText": "Voltage Dropout (Max)",
+          "ParameterType": "String",
+          "ValueId": "33142",
+          "ValueText": "0.75V @ 300mA"
+        },
+        {
+          "ParameterId": 129,
+          "ParameterText": "Current - Output",
+          "ParameterType": "String",
+          "ValueId": "182276",
+          "ValueText": "300mA"
+        },
+        {
+          "ParameterId": 477,
+          "ParameterText": "Current - Quiescent (Iq)",
+          "ParameterType": "UnitOfMeasure",
+          "ValueId": "25 µA",
+          "ValueText": "25 µA"
+        },
+        {
+          "ParameterId": 2196,
+          "ParameterText": "Current - Supply (Max)",
+          "ParameterType": "UnitOfMeasure",
+          "ValueId": "12 mA",
+          "ValueText": "12 mA"
+        },
+        {
+          "ParameterId": 2064,
+          "ParameterText": "PSRR",
+          "ParameterType": "String",
+          "ValueId": "246857",
+          "ValueText": "58dB (120Hz)"
+        },
+        {
+          "ParameterId": 1880,
+          "ParameterText": "Control Features",
+          "ParameterType": "String",
+          "ValueId": "1",
+          "ValueText": "-"
+        },
+        {
+          "ParameterId": 2066,
+          "ParameterText": "Protection Features",
+          "ParameterType": "String",
+          "ValueId": "382838",
+          "ValueText": "Over Current, Over Temperature, Reverse Polarity"
+        },
+        {
+          "ParameterId": 252,
+          "ParameterText": "Operating Temperature",
+          "ParameterType": "String",
+          "ValueId": "38908",
+          "ValueText": "0°C ~ 125°C"
+        },
+        {
+          "ParameterId": 69,
+          "ParameterText": "Mounting Type",
+          "ParameterType": "String",
+          "ValueId": "409393",
+          "ValueText": "Surface Mount"
+        },
+        {
+          "ParameterId": 16,
+          "ParameterText": "Package / Case",
+          "ParameterType": "String",
+          "ValueId": "413435",
+          "ValueText": "TO-261-4, TO-261AA"
+        },
+        {
+          "ParameterId": 1291,
+          "ParameterText": "Supplier Device Package",
+          "ParameterType": "String",
+          "ValueId": "405382",
+          "ValueText": "SOT-223-3"
+        }
+      ]
     }
   },
   {
-    "Line": "30",
-    "Quantity": "2",
-    "MPN": "RMCF1206FT1K00",
-    "Description": "RMCF1206FT1K00  RES 1K OHM 1% 1/4W 1206",
-    "Part Class": "SMT 1206",
-    "Classification Reason": "Matched 1206 size rule",
-    "No of Leads": "",
-    "Install": true,
-    "Purchase": true,
-    "DigiKey Photo": "",
-    "DigiKey Description": "",
-    "DigiKey Package": "",
-    "DigiKey Mounting": "",
-    "DigiKey Manufacturer": "",
-    "DigiKey Part Number": "",
-    "DigiKey MPN": "",
-    "DigiKey URL": "",
-    "Validation Notes": "",
-    "Designator": "R6, R9",
-    "Comments": "1k 1/4W 1206",
-    "Manufacturer": "STACKPOLE",
-    "Footprint": "1206",
-    "LIBREF": "RESISTOR_1206",
-    "__customerIssues": [],
-    "__errorFlags": {
-      "mpn": false,
-      "qty": false,
-      "designator": false,
-      "leads": false
-    }
-  },
-  {
-    "Line": "31",
-    "Quantity": "6",
-    "MPN": "RK73H1JTTD1002F",
-    "Description": "RES 10K OHM 1% 1/10W 0603",
-    "Part Class": "SMT 0603",
-    "Classification Reason": "Matched 0603 size rule",
-    "No of Leads": "",
-    "Install": true,
-    "Purchase": true,
-    "DigiKey Photo": "",
-    "DigiKey Description": "",
-    "DigiKey Package": "",
-    "DigiKey Mounting": "",
-    "DigiKey Manufacturer": "",
-    "DigiKey Part Number": "",
-    "DigiKey MPN": "",
-    "DigiKey URL": "",
-    "Validation Notes": "",
-    "Designator": "R7, R12, R13, R15, R17, R18",
-    "Comments": "10k",
-    "Manufacturer": "KOA",
-    "Footprint": "0603",
-    "LIBREF": "RESISTOR_0603",
-    "__customerIssues": [],
-    "__errorFlags": {
-      "mpn": false,
-      "qty": false,
-      "designator": false,
-      "leads": false
-    }
-  },
-  {
-    "Line": "32",
-    "Quantity": "1",
-    "MPN": "RK73H1JTTD2002F",
-    "Description": "RES 20K OHM 1% 1/10W 0603",
-    "Part Class": "SMT 0603",
-    "Classification Reason": "Matched 0603 size rule",
-    "No of Leads": "",
-    "Install": true,
-    "Purchase": true,
-    "DigiKey Photo": "",
-    "DigiKey Description": "",
-    "DigiKey Package": "",
-    "DigiKey Mounting": "",
-    "DigiKey Manufacturer": "",
-    "DigiKey Part Number": "",
-    "DigiKey MPN": "",
-    "DigiKey URL": "",
-    "Validation Notes": "",
-    "Designator": "R11",
-    "Comments": "20k",
-    "Manufacturer": "KOA",
-    "Footprint": "0603",
-    "LIBREF": "RESISTOR_0603",
-    "__customerIssues": [],
-    "__errorFlags": {
-      "mpn": false,
-      "qty": false,
-      "designator": false,
-      "leads": false
-    }
-  },
-  {
-    "Line": "33",
-    "Quantity": "1",
-    "MPN": "",
-    "Description": "0603",
-    "Part Class": "SMT 0603",
-    "Classification Reason": "Matched 0603 size rule",
-    "No of Leads": "",
-    "Install": true,
-    "Purchase": true,
-    "DigiKey Photo": "",
-    "DigiKey Description": "",
-    "DigiKey Package": "",
-    "DigiKey Mounting": "",
-    "DigiKey Manufacturer": "",
-    "DigiKey Part Number": "",
-    "DigiKey MPN": "",
-    "DigiKey URL": "",
-    "Validation Notes": "Possible Other DO NOT PLACE",
-    "Designator": "R14",
-    "Comments": "100k N.I.",
-    "Manufacturer": "",
-    "Footprint": "0603",
-    "LIBREF": "RESISTOR_0603",
-    "__customerIssues": [
-      {
-        "type": "missing_mpn",
-        "message": "Missing MPN. Description: 0603"
-      }
-    ],
-    "__errorFlags": {
-      "mpn": true,
-      "qty": false,
-      "designator": false,
-      "leads": false
-    }
-  },
-  {
-    "Line": "34",
-    "Quantity": "1",
-    "MPN": "RC0603JR-070RL",
-    "Description": "RES 0 OHM JUMPER 1/10W 0603",
-    "Part Class": "SMT 0603",
-    "Classification Reason": "Matched 0603 size rule",
-    "No of Leads": "",
-    "Install": true,
-    "Purchase": true,
-    "DigiKey Photo": "",
-    "DigiKey Description": "",
-    "DigiKey Package": "",
-    "DigiKey Mounting": "",
-    "DigiKey Manufacturer": "",
-    "DigiKey Part Number": "",
-    "DigiKey MPN": "",
-    "DigiKey URL": "",
-    "Validation Notes": "",
-    "Designator": "R19",
-    "Comments": "0 Ohm",
-    "Manufacturer": "YAGEO",
-    "Footprint": "0603",
-    "LIBREF": "RESISTOR_0603",
-    "__customerIssues": [],
-    "__errorFlags": {
-      "mpn": false,
-      "qty": false,
-      "designator": false,
-      "leads": false
-    }
-  },
-  {
-    "Line": "35",
-    "Quantity": "4",
-    "MPN": "RC2512FK-0747KL",
-    "Description": "RES 47K OHM 1% 1W 2512",
-    "Part Class": "SMT 2512",
-    "Classification Reason": "Matched 2512 size rule",
-    "No of Leads": "",
-    "Install": true,
-    "Purchase": true,
-    "DigiKey Photo": "",
-    "DigiKey Description": "",
-    "DigiKey Package": "",
-    "DigiKey Mounting": "",
-    "DigiKey Manufacturer": "",
-    "DigiKey Part Number": "",
-    "DigiKey MPN": "",
-    "DigiKey URL": "",
-    "Validation Notes": "",
-    "Designator": "R21, R22, R23, R24",
-    "Comments": "47k",
-    "Manufacturer": "YAGEO",
-    "Footprint": "2512 RESC6331X06N",
-    "LIBREF": "RESISTOR_2512",
-    "__customerIssues": [],
-    "__errorFlags": {
-      "mpn": false,
-      "qty": false,
-      "designator": false,
-      "leads": false
-    }
-  },
-  {
-    "Line": "36",
-    "Quantity": "4",
-    "MPN": "J115F11CH12VDCSH1.5U",
-    "Description": "RELAY GEN PURPOSE SPDT 50A 12V",
-    "Part Class": "Review",
-    "Classification Reason": "No matching rule found",
-    "No of Leads": "",
-    "Install": true,
-    "Purchase": true,
-    "DigiKey Photo": "",
-    "DigiKey Description": "",
-    "DigiKey Package": "",
-    "DigiKey Mounting": "",
-    "DigiKey Manufacturer": "",
-    "DigiKey Part Number": "",
-    "DigiKey MPN": "",
-    "DigiKey URL": "",
-    "Validation Notes": "Part Class needs review",
-    "Designator": "REL1, REL2, REL3, REL4",
-    "Comments": "J115F11CH12VDCSH1.5U",
-    "Manufacturer": "CIT RELAY",
-    "Footprint": "RELAY-J115F11CH12VDCSH1.5U",
-    "LIBREF": "SWITCH_RELAY_J115F11CH12VDCSH1.5U",
-    "__customerIssues": [],
-    "__errorFlags": {
-      "mpn": false,
-      "qty": false,
-      "designator": false,
-      "leads": false
-    }
-  },
-  {
-    "Line": "37",
-    "Quantity": "1",
-    "MPN": "IRM-60-12",
-    "Description": "AC/DC CONVERTER 12V 60W",
-    "Part Class": "Review",
-    "Classification Reason": "No matching rule found",
-    "No of Leads": "",
-    "Install": true,
-    "Purchase": true,
-    "DigiKey Photo": "",
-    "DigiKey Description": "",
-    "DigiKey Package": "",
-    "DigiKey Mounting": "",
-    "DigiKey Manufacturer": "",
-    "DigiKey Part Number": "",
-    "DigiKey MPN": "",
-    "DigiKey URL": "",
-    "Validation Notes": "Part Class needs review",
-    "Designator": "U1",
-    "Comments": "IRM-60-12",
-    "Manufacturer": "MEAN WELL",
-    "Footprint": "POWER-BRICK-IRM-60-12",
-    "LIBREF": "REGULATOR-IRM-60-12",
-    "__customerIssues": [],
-    "__errorFlags": {
-      "mpn": false,
-      "qty": false,
-      "designator": false,
-      "leads": false
-    }
-  },
-  {
-    "Line": "38",
-    "Quantity": "1",
-    "MPN": "CPC1114NTR",
-    "Description": "SSR RELAY SPST-NC 400MA 0-60V",
-    "Part Class": "Review",
-    "Classification Reason": "No matching rule found",
-    "No of Leads": "",
-    "Install": true,
-    "Purchase": true,
-    "DigiKey Photo": "",
-    "DigiKey Description": "",
-    "DigiKey Package": "",
-    "DigiKey Mounting": "",
-    "DigiKey Manufacturer": "",
-    "DigiKey Part Number": "",
-    "DigiKey MPN": "",
-    "DigiKey URL": "",
-    "Validation Notes": "Part Class needs review",
-    "Designator": "U2",
-    "Comments": "CPC1114NTR",
-    "Manufacturer": "IXYS",
-    "Footprint": "SOP-4",
-    "LIBREF": "IC OPTO-MOS_CPC1114NTR",
-    "__customerIssues": [],
-    "__errorFlags": {
-      "mpn": false,
-      "qty": false,
-      "designator": false,
-      "leads": false
-    }
-  },
-  {
-    "Line": "39",
-    "Quantity": "1",
-    "MPN": "VO1400AEFTR",
-    "Description": "SSR RELAY SPST-NO 100MA 0-60V",
-    "Part Class": "Review",
-    "Classification Reason": "No matching rule found",
-    "No of Leads": "",
-    "Install": true,
-    "Purchase": true,
-    "DigiKey Photo": "",
-    "DigiKey Description": "",
-    "DigiKey Package": "",
-    "DigiKey Mounting": "",
-    "DigiKey Manufacturer": "",
-    "DigiKey Part Number": "",
-    "DigiKey MPN": "",
-    "DigiKey URL": "",
-    "Validation Notes": "Part Class needs review",
-    "Designator": "U3",
-    "Comments": "VO1400AEFTR",
-    "Manufacturer": "VISHAY",
-    "Footprint": "SOP-4",
-    "LIBREF": "IC OPTO-MOS_VO1400AEFTR",
-    "__customerIssues": [],
-    "__errorFlags": {
-      "mpn": false,
-      "qty": false,
-      "designator": false,
-      "leads": false
-    }
-  },
-  {
-    "Line": "40",
-    "Quantity": "2",
-    "MPN": "LTV-816S",
-    "Description": "OPTOISOLATR 5KV TRANSISTOR 4-SMD",
-    "Part Class": "Review",
-    "Classification Reason": "No matching rule found",
-    "No of Leads": "",
-    "Install": true,
-    "Purchase": true,
-    "DigiKey Photo": "",
-    "DigiKey Description": "",
-    "DigiKey Package": "",
-    "DigiKey Mounting": "",
-    "DigiKey Manufacturer": "",
-    "DigiKey Part Number": "",
-    "DigiKey MPN": "",
-    "DigiKey URL": "",
-    "Validation Notes": "Part Class needs review",
-    "Designator": "U4, U5",
-    "Comments": "LTV-816S",
-    "Manufacturer": "LITE ON",
-    "Footprint": "OPTO LTV-816S",
-    "LIBREF": "IC LTV-816S",
-    "__customerIssues": [],
-    "__errorFlags": {
-      "mpn": false,
-      "qty": false,
-      "designator": false,
-      "leads": false
-    }
-  },
-  {
-    "Line": "41",
-    "Quantity": "1",
-    "MPN": "5HT 6.3-R",
-    "Description": "FUSE CERAMIC 6.3A 250VAC 5X20MM",
-    "Part Class": "Review",
-    "Classification Reason": "No matching rule found",
-    "No of Leads": "",
-    "Install": true,
-    "Purchase": true,
-    "DigiKey Photo": "",
-    "DigiKey Description": "",
-    "DigiKey Package": "",
-    "DigiKey Mounting": "",
-    "DigiKey Manufacturer": "",
-    "DigiKey Part Number": "",
-    "DigiKey MPN": "",
-    "DigiKey URL": "",
-    "Validation Notes": "Part Class needs review",
-    "Designator": "FUSE FOR FUSE HOLDER F1",
-    "Comments": "5HT 6.3-R",
-    "Manufacturer": "BEL FUSE",
-    "Footprint": "",
-    "LIBREF": "",
-    "__customerIssues": [],
-    "__errorFlags": {
-      "mpn": false,
-      "qty": false,
-      "designator": false,
-      "leads": false
-    }
-  },
-  {
-    "Line": "42",
-    "Quantity": "1",
-    "MPN": "0650C9120-11",
-    "Description": "CERAMIC TUBE FUSE, 5X20 MM SIZE,",
-    "Part Class": "Review",
-    "Classification Reason": "No matching rule found",
-    "No of Leads": "",
-    "Install": true,
-    "Purchase": true,
-    "DigiKey Photo": "",
-    "DigiKey Description": "",
-    "DigiKey Package": "",
-    "DigiKey Mounting": "",
-    "DigiKey Manufacturer": "",
-    "DigiKey Part Number": "",
-    "DigiKey MPN": "",
-    "DigiKey URL": "",
-    "Validation Notes": "Part Class needs review",
-    "Designator": "FUSE FOR FUSE HOLDER F2",
-    "Comments": "0650C9120-11",
-    "Manufacturer": "BEL FUSE",
-    "Footprint": "",
-    "LIBREF": "",
-    "__customerIssues": [],
-    "__errorFlags": {
-      "mpn": false,
-      "qty": false,
-      "designator": false,
-      "leads": false
-    }
-  },
-  {
-    "Line": "43",
-    "Quantity": "1",
-    "MPN": "NPC02SXON-RC",
-    "Description": "CONN JUMPER SHORTING .100\" GOLD",
-    "Part Class": "Review",
-    "Classification Reason": "Connector / Through-hole hint detected from designator/footprint; confirm manually",
-    "No of Leads": "",
-    "Install": true,
-    "Purchase": true,
-    "DigiKey Photo": "",
-    "DigiKey Description": "",
-    "DigiKey Package": "",
-    "DigiKey Mounting": "",
-    "DigiKey Manufacturer": "",
-    "DigiKey Part Number": "",
-    "DigiKey MPN": "",
-    "DigiKey URL": "",
-    "Validation Notes": "Part Class needs review",
-    "Designator": "JUMPER FOR CN_17",
-    "Comments": "NPC02SXON-RC",
-    "Manufacturer": "SULLINS",
-    "Footprint": "",
-    "LIBREF": "",
-    "__customerIssues": [],
-    "__errorFlags": {
-      "mpn": false,
-      "qty": false,
-      "designator": false,
-      "leads": false
-    }
-  },
-  {
-    "Line": "44",
-    "Quantity": "1",
-    "MPN": "NPC02SXON-RC",
-    "Description": "CONN JUMPER SHORTING .100\" GOLD",
-    "Part Class": "Review",
-    "Classification Reason": "Connector / Through-hole hint detected from designator/footprint; confirm manually",
-    "No of Leads": "",
-    "Install": true,
-    "Purchase": true,
-    "DigiKey Photo": "",
-    "DigiKey Description": "",
-    "DigiKey Package": "",
-    "DigiKey Mounting": "",
-    "DigiKey Manufacturer": "",
-    "DigiKey Part Number": "",
-    "DigiKey MPN": "",
-    "DigiKey URL": "",
-    "Validation Notes": "Part Class needs review",
-    "Designator": "JUMPER FOR CN_18",
-    "Comments": "NPC02SXON-RC",
-    "Manufacturer": "SULLINS",
-    "Footprint": "",
-    "LIBREF": "",
-    "__customerIssues": [],
-    "__errorFlags": {
-      "mpn": false,
-      "qty": false,
-      "designator": false,
-      "leads": false
-    }
-  },
-  {
-    "Line": "45",
-    "Quantity": "1",
-    "MPN": "NPC02SXON-RC",
-    "Description": "CONN JUMPER SHORTING .100\" GOLD",
-    "Part Class": "Review",
-    "Classification Reason": "Connector / Through-hole hint detected from designator/footprint; confirm manually",
-    "No of Leads": "",
-    "Install": true,
-    "Purchase": true,
-    "DigiKey Photo": "",
-    "DigiKey Description": "",
-    "DigiKey Package": "",
-    "DigiKey Mounting": "",
-    "DigiKey Manufacturer": "",
-    "DigiKey Part Number": "",
-    "DigiKey MPN": "",
-    "DigiKey URL": "",
-    "Validation Notes": "Part Class needs review",
-    "Designator": "JUMPER FOR CN_19",
-    "Comments": "NPC02SXON-RC",
-    "Manufacturer": "SULLINS",
-    "Footprint": "",
-    "LIBREF": "",
-    "__customerIssues": [],
-    "__errorFlags": {
-      "mpn": false,
-      "qty": false,
-      "designator": false,
-      "leads": false
-    }
-  },
-  {
-    "Line": "46",
-    "Quantity": "1",
-    "MPN": "PCB",
+    "Line": 19,
+    "Quantity": 1,
+    "Designator": "PCB",
     "Description": "PCB",
+    "MPN": "PCB",
     "Part Class": "PCB PCB",
     "Classification Reason": "Added automatically as production support item",
-    "No of Leads": "",
     "Install": false,
     "Purchase": false,
-    "DigiKey Photo": "",
-    "DigiKey Description": "",
-    "DigiKey Package": "",
-    "DigiKey Mounting": "",
-    "DigiKey Manufacturer": "",
-    "DigiKey Part Number": "",
-    "DigiKey MPN": "",
-    "DigiKey URL": "",
+    "No of Leads": "",
+    "__isAddedRow": true,
     "Validation Notes": "",
-    "Designator": "PCB",
-    "Comments": "",
-    "Manufacturer": "",
-    "Footprint": "",
-    "LIBREF": "",
     "__customerIssues": [],
     "__errorFlags": {
       "mpn": false,
@@ -1788,61 +2724,39 @@
     }
   },
   {
-    "Line": "47",
-    "Quantity": "1",
-    "MPN": "Top-Stencil",
-    "Description": "Top-Stencil",
-    "Part Class": "Stencil Stencil",
-    "Classification Reason": "Added automatically as production support item",
-    "No of Leads": "",
-    "Install": false,
-    "Purchase": false,
-    "DigiKey Photo": "",
-    "DigiKey Description": "",
-    "DigiKey Package": "",
-    "DigiKey Mounting": "",
-    "DigiKey Manufacturer": "",
-    "DigiKey Part Number": "",
-    "DigiKey MPN": "",
-    "DigiKey URL": "",
-    "Validation Notes": "",
+    "Line": 20,
+    "Quantity": 1,
     "Designator": "Top-Stencil",
-    "Comments": "",
-    "Manufacturer": "",
-    "Footprint": "",
-    "LIBREF": "",
-    "__customerIssues": [],
-    "__errorFlags": {
-      "mpn": false,
-      "qty": false,
-      "designator": false,
-      "leads": false
-    }
-  },
-  {
-    "Line": "48",
-    "Quantity": "1",
-    "MPN": "Bottom-Stencil",
-    "Description": "Bottom-Stencil",
+    "Description": "Top-Stencil",
+    "MPN": "Top-Stencil",
     "Part Class": "Stencil Stencil",
     "Classification Reason": "Added automatically as production support item",
-    "No of Leads": "",
     "Install": false,
     "Purchase": false,
-    "DigiKey Photo": "",
-    "DigiKey Description": "",
-    "DigiKey Package": "",
-    "DigiKey Mounting": "",
-    "DigiKey Manufacturer": "",
-    "DigiKey Part Number": "",
-    "DigiKey MPN": "",
-    "DigiKey URL": "",
+    "No of Leads": "",
+    "__isAddedRow": true,
     "Validation Notes": "",
+    "__customerIssues": [],
+    "__errorFlags": {
+      "mpn": false,
+      "qty": false,
+      "designator": false,
+      "leads": false
+    }
+  },
+  {
+    "Line": 21,
+    "Quantity": 1,
     "Designator": "Bottom-Stencil",
-    "Comments": "",
-    "Manufacturer": "",
-    "Footprint": "",
-    "LIBREF": "",
+    "Description": "Bottom-Stencil",
+    "MPN": "Bottom-Stencil",
+    "Part Class": "Stencil Stencil",
+    "Classification Reason": "Added automatically as production support item",
+    "Install": false,
+    "Purchase": false,
+    "No of Leads": "",
+    "__isAddedRow": true,
+    "Validation Notes": "",
     "__customerIssues": [],
     "__errorFlags": {
       "mpn": false,
@@ -1852,29 +2766,18 @@
     }
   },
   {
-    "Line": "49",
-    "Quantity": "1",
-    "MPN": "Solder Paste",
-    "Description": "Solder Paste",
-    "Part Class": "Other Other",
-    "Classification Reason": "Added automatically as production support item",
-    "No of Leads": "",
-    "Install": false,
-    "Purchase": false,
-    "DigiKey Photo": "",
-    "DigiKey Description": "",
-    "DigiKey Package": "",
-    "DigiKey Mounting": "",
-    "DigiKey Manufacturer": "",
-    "DigiKey Part Number": "",
-    "DigiKey MPN": "",
-    "DigiKey URL": "",
-    "Validation Notes": "",
+    "Line": 22,
+    "Quantity": 1,
     "Designator": "Solder Paste",
-    "Comments": "",
-    "Manufacturer": "",
-    "Footprint": "",
-    "LIBREF": "",
+    "Description": "Solder Paste",
+    "MPN": "Solder Paste",
+    "Part Class": "Other Other",
+    "Classification Reason": "Added automatically as production support item",
+    "Install": false,
+    "Purchase": false,
+    "No of Leads": "",
+    "__isAddedRow": true,
+    "Validation Notes": "",
     "__customerIssues": [],
     "__errorFlags": {
       "mpn": false,
@@ -1884,29 +2787,18 @@
     }
   },
   {
-    "Line": "50",
-    "Quantity": "1",
-    "MPN": "Solder-Wire",
-    "Description": "Solder-Wire",
-    "Part Class": "Other Other",
-    "Classification Reason": "Added automatically as production support item",
-    "No of Leads": "",
-    "Install": false,
-    "Purchase": false,
-    "DigiKey Photo": "",
-    "DigiKey Description": "",
-    "DigiKey Package": "",
-    "DigiKey Mounting": "",
-    "DigiKey Manufacturer": "",
-    "DigiKey Part Number": "",
-    "DigiKey MPN": "",
-    "DigiKey URL": "",
-    "Validation Notes": "",
+    "Line": 23,
+    "Quantity": 1,
     "Designator": "Solder-Wire",
-    "Comments": "",
-    "Manufacturer": "",
-    "Footprint": "",
-    "LIBREF": "",
+    "Description": "Solder-Wire",
+    "MPN": "Solder-Wire",
+    "Part Class": "Other Other",
+    "Classification Reason": "Added automatically as production support item",
+    "Install": false,
+    "Purchase": false,
+    "No of Leads": "",
+    "__isAddedRow": true,
+    "Validation Notes": "",
     "__customerIssues": [],
     "__errorFlags": {
       "mpn": false,
@@ -1916,29 +2808,18 @@
     }
   },
   {
-    "Line": "51",
-    "Quantity": "1",
-    "MPN": "ESD-Bag",
-    "Description": "ESD-Bag",
-    "Part Class": "Other Other",
-    "Classification Reason": "Added automatically as production support item",
-    "No of Leads": "",
-    "Install": false,
-    "Purchase": false,
-    "DigiKey Photo": "",
-    "DigiKey Description": "",
-    "DigiKey Package": "",
-    "DigiKey Mounting": "",
-    "DigiKey Manufacturer": "",
-    "DigiKey Part Number": "",
-    "DigiKey MPN": "",
-    "DigiKey URL": "",
-    "Validation Notes": "",
+    "Line": 24,
+    "Quantity": 1,
     "Designator": "ESD-Bag",
-    "Comments": "",
-    "Manufacturer": "",
-    "Footprint": "",
-    "LIBREF": "",
+    "Description": "ESD-Bag",
+    "MPN": "ESD-Bag",
+    "Part Class": "Other Other",
+    "Classification Reason": "Added automatically as production support item",
+    "Install": false,
+    "Purchase": false,
+    "No of Leads": "",
+    "__isAddedRow": true,
+    "Validation Notes": "",
     "__customerIssues": [],
     "__errorFlags": {
       "mpn": false,
@@ -1948,29 +2829,18 @@
     }
   },
   {
-    "Line": "52",
-    "Quantity": "1",
-    "MPN": "Boxes",
+    "Line": 25,
+    "Quantity": 1,
+    "Designator": "Boxes",
     "Description": "Boxes",
+    "MPN": "Boxes",
     "Part Class": "Other Other",
     "Classification Reason": "Added automatically as production support item",
-    "No of Leads": "",
     "Install": false,
     "Purchase": false,
-    "DigiKey Photo": "",
-    "DigiKey Description": "",
-    "DigiKey Package": "",
-    "DigiKey Mounting": "",
-    "DigiKey Manufacturer": "",
-    "DigiKey Part Number": "",
-    "DigiKey MPN": "",
-    "DigiKey URL": "",
+    "No of Leads": "",
+    "__isAddedRow": true,
     "Validation Notes": "",
-    "Designator": "Boxes",
-    "Comments": "",
-    "Manufacturer": "",
-    "Footprint": "",
-    "LIBREF": "",
     "__customerIssues": [],
     "__errorFlags": {
       "mpn": false,

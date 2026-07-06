@@ -118,6 +118,7 @@
             <table>
               <thead>
                 <tr>
+                  <th class="delete-col">X</th>
                   <% tableColumns.forEach((column) => { %>
                     <th class="
                       <%= column === 'Line' ? 'line-col' : '' %>
@@ -161,6 +162,29 @@
                     data-mpn="<%= columns.mpn ? (row[columns.mpn] || '') : (row['MPN'] || '') %>"
                     data-designator="<%= columns.designator ? (row[columns.designator] || '') : (row['Designator'] || '') %>"
                   >
+                   <td class="delete-col">
+  <span
+    class="delete-row-action"
+    onclick="markRowForDelete(this)"
+    title="Delete row"
+    aria-label="Delete row"
+  >
+    <svg viewBox="0 0 24 24" class="delete-icon" aria-hidden="true">
+      <path d="M9 3h6l1 2h4v2H4V5h4l1-2z"></path>
+      <path d="M6 9h12l-1 12H7L6 9z"></path>
+    </svg>
+  </span>
+
+  <input
+    type="hidden"
+    name="delete_<%= rowIndex %>"
+    value="false"
+  >
+</td>
+
+
+
+
                     <% tableColumns.forEach((key) => { %>
                       <td class="
                         <%= key === 'Line' ? 'line-col' : '' %>
@@ -328,6 +352,19 @@
         element.addEventListener("input", applyFilters);
         element.addEventListener("change", applyFilters);
       });
+
+function markRowForDelete(element) {
+  const row = element.closest("tr");
+  const deleteInput = row.querySelector('input[name^="delete_"]');
+
+  if (!deleteInput) return;
+
+  deleteInput.value = "true";
+  row.style.display = "none";
+}
+
+
+
 
     function showLoadingOverlay() {
       const overlay = document.getElementById("loadingOverlay");

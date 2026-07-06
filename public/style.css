@@ -966,3 +966,39 @@ td.digikey-photo-col img {
     transform: rotate(360deg);
   }
 }
+.delete-col {
+  width: 20px;
+  min-width: 20px;
+  max-width: 20px;
+  padding: 0 !important;
+  text-align: center;
+  vertical-align: middle;
+}
+
+.delete-row-action {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 16px;
+  height: 16px;
+
+  margin: 0;
+  padding: 0;
+
+  color: #8a8f98;
+  cursor: pointer;
+  border-radius: 3px;
+}
+
+.delete-icon {
+  width: 12px;
+  height: 12px;
+  fill: currentColor;
+  display: block;
+}
+
+.delete-row-action:hover {
+  color: #c62828;
+  background: rgba(198, 40, 40, 0.08);
+}
